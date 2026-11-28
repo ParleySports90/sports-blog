@@ -24871,9 +24871,9 @@
       "pick_label": "RMA ML",
       "pick_team": "Real Madrid",
       "confidence": 85,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "lost",
+      "home_score": 1,
+      "away_score": 2
     },
     {
       "id": "2026-11-28_Premier League_United_vs_Brentford",
@@ -24935,9 +24935,9 @@
       "pick_label": "INT ML",
       "pick_team": "Internazionale",
       "confidence": 85,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 4,
+      "away_score": 0
     },
     {
       "id": "2026-11-28_Ligue 1_AC_vs_Strasbourg",
@@ -24951,9 +24951,9 @@
       "pick_label": "STR ML",
       "pick_team": "Strasbourg",
       "confidence": 85,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 1,
+      "away_score": 3
     },
     {
       "id": "2026-11-28_Ligue 1_Mans_vs_Lille",
@@ -24967,9 +24967,9 @@
       "pick_label": "LILL ML",
       "pick_team": "Lille",
       "confidence": 85,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "lost",
+      "home_score": 2,
+      "away_score": 1
     },
     {
       "id": "2026-11-28_Ligue 1_Saint-Germain_vs_Lorient",
@@ -24983,9 +24983,9 @@
       "pick_label": "PSG ML",
       "pick_team": "Paris Saint-Germain",
       "confidence": 85,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 2,
+      "away_score": 0
     },
     {
       "id": "2026-11-28_Bundesliga_Cologne_vs_Elversberg",
@@ -25015,17 +25015,17 @@
       "pick_label": "NICE ML",
       "pick_team": "Nice",
       "confidence": 75,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 4,
+      "away_score": 1
     }
   ],
   "stats": {
-    "total": 1349,
-    "wins": 756,
-    "losses": 593,
-    "pending": 12,
-    "win_pct": 56.0,
+    "total": 1355,
+    "wins": 760,
+    "losses": 595,
+    "pending": 6,
+    "win_pct": 56.1,
     "current_streak": "L1",
     "by_sport": {
       "basketball": {
@@ -25041,8 +25041,8 @@
         "l": 106
       },
       "futbol": {
-        "w": 283,
-        "l": 161
+        "w": 287,
+        "l": 163
       }
     }
   }
