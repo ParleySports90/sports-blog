@@ -24823,9 +24823,9 @@
       "pick_label": "BET ML",
       "pick_team": "Real Betis",
       "confidence": 85,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "lost",
+      "home_score": 0,
+      "away_score": 1
     },
     {
       "id": "2026-11-28_La Liga_Málaga_vs_Club",
@@ -24839,9 +24839,9 @@
       "pick_label": "ATH ML",
       "pick_team": "Athletic Club",
       "confidence": 85,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 3,
+      "away_score": 4
     },
     {
       "id": "2026-11-28_La Liga_Elche_vs_Madrid",
@@ -24855,9 +24855,9 @@
       "pick_label": "ATM ML",
       "pick_team": "Atlético Madrid",
       "confidence": 85,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 2,
+      "away_score": 3
     },
     {
       "id": "2026-11-28_La Liga_Madrid_vs_Alavés",
@@ -24887,9 +24887,9 @@
       "pick_label": "BRE ML",
       "pick_team": "Brentford",
       "confidence": 85,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 0,
+      "away_score": 4
     },
     {
       "id": "2026-11-28_Serie A_Frosinone_vs_Parma",
@@ -24903,9 +24903,9 @@
       "pick_label": "FRO ML",
       "pick_team": "Frosinone",
       "confidence": 85,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 3,
+      "away_score": 0
     },
     {
       "id": "2026-11-28_Serie A_Torino_vs_Lazio",
@@ -24919,9 +24919,9 @@
       "pick_label": "LAZ ML",
       "pick_team": "Lazio",
       "confidence": 85,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 1,
+      "away_score": 2
     },
     {
       "id": "2026-11-28_Serie A_Internazionale_vs_Genoa",
@@ -24999,18 +24999,34 @@
       "pick_label": "ELV ML",
       "pick_team": "SV Elversberg",
       "confidence": 78,
+      "status": "lost",
+      "home_score": 5,
+      "away_score": 0
+    },
+    {
+      "id": "2026-11-28_Ligue 1_Nice_vs_Troyes",
+      "date": "2026-11-28",
+      "league": "Ligue 1",
+      "sport": "futbol",
+      "home_team": "Nice",
+      "away_team": "Troyes",
+      "home_abbr": "NICE",
+      "away_abbr": "TRY",
+      "pick_label": "NICE ML",
+      "pick_team": "Nice",
+      "confidence": 75,
       "status": "pending",
       "home_score": null,
       "away_score": null
     }
   ],
   "stats": {
-    "total": 1342,
-    "wins": 751,
-    "losses": 591,
-    "pending": 18,
+    "total": 1349,
+    "wins": 756,
+    "losses": 593,
+    "pending": 12,
     "win_pct": 56.0,
-    "current_streak": "W3",
+    "current_streak": "L1",
     "by_sport": {
       "basketball": {
         "w": 94,
@@ -25025,8 +25041,8 @@
         "l": 106
       },
       "futbol": {
-        "w": 278,
-        "l": 159
+        "w": 283,
+        "l": 161
       }
     }
   }
