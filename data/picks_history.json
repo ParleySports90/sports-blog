@@ -25111,9 +25111,9 @@
       "pick_label": "BAR ML",
       "pick_team": "Barcelona",
       "confidence": 85,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 1,
+      "away_score": 5
     },
     {
       "id": "2026-11-29_Premier League_Albion_vs_United",
@@ -25127,9 +25127,9 @@
       "pick_label": "BHA ML",
       "pick_team": "Brighton & Hove Albion",
       "confidence": 85,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "lost",
+      "home_score": 0,
+      "away_score": 1
     },
     {
       "id": "2026-11-29_Premier League_Fulham_vs_Bournemouth",
@@ -25143,9 +25143,9 @@
       "pick_label": "BOU ML",
       "pick_team": "AFC Bournemouth",
       "confidence": 85,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 1,
+      "away_score": 2
     },
     {
       "id": "2026-11-29_Serie A_Sassuolo_vs_Napoli",
@@ -25159,9 +25159,9 @@
       "pick_label": "NAP ML",
       "pick_team": "Napoli",
       "confidence": 85,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "push",
+      "home_score": 0,
+      "away_score": 0
     },
     {
       "id": "2026-11-29_Serie A_Roma_vs_Monza",
@@ -25191,9 +25191,9 @@
       "pick_label": "OLM ML",
       "pick_team": "Marseille",
       "confidence": 85,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 0,
+      "away_score": 2
     },
     {
       "id": "2026-11-29_Premier League_Everton_vs_Liverpool",
@@ -25207,9 +25207,9 @@
       "pick_label": "LIV ML",
       "pick_team": "Liverpool",
       "confidence": 75,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "push",
+      "home_score": 1,
+      "away_score": 1
     },
     {
       "id": "2026-11-29_Premier League_Sunderland_vs_Hotspur",
@@ -25223,9 +25223,9 @@
       "pick_label": "TOT ML",
       "pick_team": "Tottenham Hotspur",
       "confidence": 75,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 0,
+      "away_score": 2
     },
     {
       "id": "2026-11-29_Premier League_Arsenal_vs_City",
@@ -25255,9 +25255,9 @@
       "pick_label": "REN ML",
       "pick_team": "Stade Rennais",
       "confidence": 75,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "lost",
+      "home_score": 3,
+      "away_score": 2
     },
     {
       "id": "2026-11-29_Ligue 1_Lyon_vs_Monaco",
@@ -25290,15 +25290,79 @@
       "status": "pending",
       "home_score": null,
       "away_score": null
+    },
+    {
+      "id": "2026-11-29_La Liga_Vigo_vs_Villarreal",
+      "date": "2026-11-29",
+      "league": "La Liga",
+      "sport": "futbol",
+      "home_team": "Celta Vigo",
+      "away_team": "Villarreal",
+      "home_abbr": "CEL",
+      "away_abbr": "VIL",
+      "pick_label": "VIL ML",
+      "pick_team": "Villarreal",
+      "confidence": 71,
+      "status": "pending",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "id": "2026-11-29_La Liga_Sociedad_vs_Sevilla",
+      "date": "2026-11-29",
+      "league": "La Liga",
+      "sport": "futbol",
+      "home_team": "Real Sociedad",
+      "away_team": "Sevilla",
+      "home_abbr": "RSO",
+      "away_abbr": "SEV",
+      "pick_label": "RSO ML",
+      "pick_team": "Real Sociedad",
+      "confidence": 71,
+      "status": "pending",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "id": "2026-11-29_Bundesliga_Hoffenheim_vs_Augsburg",
+      "date": "2026-11-29",
+      "league": "Bundesliga",
+      "sport": "futbol",
+      "home_team": "TSG Hoffenheim",
+      "away_team": "FC Augsburg",
+      "home_abbr": "TSG",
+      "away_abbr": "FCA",
+      "pick_label": "TSG ML",
+      "pick_team": "TSG Hoffenheim",
+      "confidence": 64,
+      "status": "pending",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "id": "2026-11-29_Bundesliga_Dortmund_vs_Leverkusen",
+      "date": "2026-11-29",
+      "league": "Bundesliga",
+      "sport": "futbol",
+      "home_team": "Borussia Dortmund",
+      "away_team": "Bayer Leverkusen",
+      "home_abbr": "DOR",
+      "away_abbr": "B04",
+      "pick_label": "DOR ML",
+      "pick_team": "Borussia Dortmund",
+      "confidence": 64,
+      "status": "pending",
+      "home_score": null,
+      "away_score": null
     }
   ],
   "stats": {
-    "total": 1361,
-    "wins": 765,
-    "losses": 596,
-    "pending": 17,
-    "win_pct": 56.2,
-    "current_streak": "W3",
+    "total": 1367,
+    "wins": 769,
+    "losses": 598,
+    "pending": 13,
+    "win_pct": 56.3,
+    "current_streak": "W1",
     "by_sport": {
       "basketball": {
         "w": 97,
@@ -25313,8 +25377,8 @@
         "l": 107
       },
       "futbol": {
-        "w": 287,
-        "l": 163
+        "w": 291,
+        "l": 165
       }
     }
   }
