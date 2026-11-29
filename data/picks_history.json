@@ -24727,9 +24727,9 @@
       "pick_label": "OKC 12.5",
       "pick_team": "Oklahoma City Thunder",
       "confidence": 88,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 119,
+      "away_score": 111
     },
     {
       "id": "2026-11-28_NBA_Wizards_vs_Magic",
@@ -24775,9 +24775,9 @@
       "pick_label": "NSH -1.5",
       "pick_team": "Nashville Predators",
       "confidence": 72,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "lost",
+      "home_score": 2,
+      "away_score": 3
     },
     {
       "id": "2026-11-28_NHL_Avalanche_vs_Sharks",
@@ -25293,15 +25293,15 @@
     }
   ],
   "stats": {
-    "total": 1356,
-    "wins": 761,
-    "losses": 595,
-    "pending": 22,
+    "total": 1358,
+    "wins": 762,
+    "losses": 596,
+    "pending": 20,
     "win_pct": 56.1,
-    "current_streak": "W1",
+    "current_streak": "W2",
     "by_sport": {
       "basketball": {
-        "w": 95,
+        "w": 96,
         "l": 65
       },
       "baseball": {
@@ -25310,7 +25310,7 @@
       },
       "hockey": {
         "w": 98,
-        "l": 106
+        "l": 107
       },
       "futbol": {
         "w": 287,
