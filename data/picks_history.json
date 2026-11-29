@@ -24759,9 +24759,9 @@
       "pick_label": "HOU ML",
       "pick_team": "Houston Rockets",
       "confidence": 56,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 131,
+      "away_score": 93
     },
     {
       "id": "2026-11-28_NHL_Wings_vs_Predators",
@@ -24791,9 +24791,9 @@
       "pick_label": "COL -1.5",
       "pick_team": "Colorado Avalanche",
       "confidence": 72,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 6,
+      "away_score": 3
     },
     {
       "id": "2026-11-28_NHL_Kraken_vs_Oilers",
@@ -24807,9 +24807,9 @@
       "pick_label": "EDM 1.5",
       "pick_team": "Edmonton Oilers",
       "confidence": 71,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 2,
+      "away_score": 3
     },
     {
       "id": "2026-11-28_La Liga_Betis_vs_Vallecano",
@@ -25293,15 +25293,15 @@
     }
   ],
   "stats": {
-    "total": 1358,
-    "wins": 762,
+    "total": 1361,
+    "wins": 765,
     "losses": 596,
-    "pending": 20,
-    "win_pct": 56.1,
-    "current_streak": "W2",
+    "pending": 17,
+    "win_pct": 56.2,
+    "current_streak": "W3",
     "by_sport": {
       "basketball": {
-        "w": 96,
+        "w": 97,
         "l": 65
       },
       "baseball": {
@@ -25309,7 +25309,7 @@
         "l": 261
       },
       "hockey": {
-        "w": 98,
+        "w": 100,
         "l": 107
       },
       "futbol": {
