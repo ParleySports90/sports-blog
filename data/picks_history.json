@@ -25175,9 +25175,9 @@
       "pick_label": "ROMA ML",
       "pick_team": "AS Roma",
       "confidence": 85,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 4,
+      "away_score": 0
     },
     {
       "id": "2026-11-29_Ligue 1_Auxerre_vs_Marseille",
@@ -25239,9 +25239,9 @@
       "pick_label": "ARS ML",
       "pick_team": "Arsenal",
       "confidence": 75,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "push",
+      "home_score": 2,
+      "away_score": 2
     },
     {
       "id": "2026-11-29_Ligue 1_Toulouse_vs_Rennais",
@@ -25303,9 +25303,9 @@
       "pick_label": "VIL ML",
       "pick_team": "Villarreal",
       "confidence": 71,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 1,
+      "away_score": 2
     },
     {
       "id": "2026-11-29_La Liga_Sociedad_vs_Sevilla",
@@ -25335,9 +25335,9 @@
       "pick_label": "TSG ML",
       "pick_team": "TSG Hoffenheim",
       "confidence": 64,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "lost",
+      "home_score": 0,
+      "away_score": 4
     },
     {
       "id": "2026-11-29_Bundesliga_Dortmund_vs_Leverkusen",
@@ -25351,17 +25351,17 @@
       "pick_label": "DOR ML",
       "pick_team": "Borussia Dortmund",
       "confidence": 64,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "lost",
+      "home_score": 1,
+      "away_score": 2
     }
   ],
   "stats": {
-    "total": 1367,
-    "wins": 769,
-    "losses": 598,
-    "pending": 13,
-    "win_pct": 56.3,
+    "total": 1371,
+    "wins": 771,
+    "losses": 600,
+    "pending": 8,
+    "win_pct": 56.2,
     "current_streak": "W1",
     "by_sport": {
       "basketball": {
@@ -25377,8 +25377,8 @@
         "l": 107
       },
       "futbol": {
-        "w": 291,
-        "l": 165
+        "w": 293,
+        "l": 167
       }
     }
   }
