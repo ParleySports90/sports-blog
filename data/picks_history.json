@@ -25031,9 +25031,9 @@
       "pick_label": "PHX ML",
       "pick_team": "Phoenix Suns",
       "confidence": 95,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "lost",
+      "home_score": 112,
+      "away_score": 105
     },
     {
       "id": "2026-11-29_NBA_Raptors_vs_Nuggets",
@@ -25047,9 +25047,9 @@
       "pick_label": "DEN 3.5",
       "pick_team": "Denver Nuggets",
       "confidence": 95,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "lost",
+      "home_score": 118,
+      "away_score": 105
     },
     {
       "id": "2026-11-29_NBA_Blazers_vs_Pelicans",
@@ -25095,9 +25095,9 @@
       "pick_label": "BOS -1.5",
       "pick_team": "Boston Bruins",
       "confidence": 75,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "lost",
+      "home_score": 4,
+      "away_score": 3
     },
     {
       "id": "2026-11-29_La Liga_Deportivo_vs_Barcelona",
@@ -25354,19 +25354,147 @@
       "status": "lost",
       "home_score": 1,
       "away_score": 2
+    },
+    {
+      "id": "2026-11-30_NBA_Bucks_vs_Spurs",
+      "date": "2026-11-30",
+      "league": "NBA",
+      "sport": "basketball",
+      "home_team": "Milwaukee Bucks",
+      "away_team": "San Antonio Spurs",
+      "home_abbr": "MIL",
+      "away_abbr": "SA",
+      "pick_label": "SA ML",
+      "pick_team": "San Antonio Spurs",
+      "confidence": 95,
+      "status": "pending",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "id": "2026-11-30_NBA_Nets_vs_Thunder",
+      "date": "2026-11-30",
+      "league": "NBA",
+      "sport": "basketball",
+      "home_team": "Brooklyn Nets",
+      "away_team": "Oklahoma City Thunder",
+      "home_abbr": "BKN",
+      "away_abbr": "OKC",
+      "pick_label": "OKC ML",
+      "pick_team": "Oklahoma City Thunder",
+      "confidence": 83,
+      "status": "pending",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "id": "2026-11-30_NBA_Kings_vs_Pelicans",
+      "date": "2026-11-30",
+      "league": "NBA",
+      "sport": "basketball",
+      "home_team": "Sacramento Kings",
+      "away_team": "New Orleans Pelicans",
+      "home_abbr": "SAC",
+      "away_abbr": "NO",
+      "pick_label": "NO ML",
+      "pick_team": "New Orleans Pelicans",
+      "confidence": 76,
+      "status": "pending",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "id": "2026-11-30_NHL_Rangers_vs_Hurricanes",
+      "date": "2026-11-30",
+      "league": "NHL",
+      "sport": "hockey",
+      "home_team": "New York Rangers",
+      "away_team": "Carolina Hurricanes",
+      "home_abbr": "NYR",
+      "away_abbr": "CAR",
+      "pick_label": "CAR 1.5",
+      "pick_team": "Carolina Hurricanes",
+      "confidence": 75,
+      "status": "pending",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "id": "2026-11-30_NHL_Jets_vs_Blackhawks",
+      "date": "2026-11-30",
+      "league": "NHL",
+      "sport": "hockey",
+      "home_team": "Winnipeg Jets",
+      "away_team": "Chicago Blackhawks",
+      "home_abbr": "WPG",
+      "away_abbr": "CHI",
+      "pick_label": "WPG -1.5",
+      "pick_team": "Winnipeg Jets",
+      "confidence": 64,
+      "status": "pending",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "id": "2026-11-30_Serie A_Cagliari_vs_Milan",
+      "date": "2026-11-30",
+      "league": "Serie A",
+      "sport": "futbol",
+      "home_team": "Cagliari",
+      "away_team": "AC Milan",
+      "home_abbr": "CAG",
+      "away_abbr": "MIL",
+      "pick_label": "MIL ML",
+      "pick_team": "AC Milan",
+      "confidence": 85,
+      "status": "pending",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "id": "2026-11-30_Serie A_Lecce_vs_Atalanta",
+      "date": "2026-11-30",
+      "league": "Serie A",
+      "sport": "futbol",
+      "home_team": "Lecce",
+      "away_team": "Atalanta",
+      "home_abbr": "LEC",
+      "away_abbr": "ATA",
+      "pick_label": "ATA ML",
+      "pick_team": "Atalanta",
+      "confidence": 61,
+      "status": "pending",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "id": "2026-11-30_La Liga_Espanyol_vs_Getafe",
+      "date": "2026-11-30",
+      "league": "La Liga",
+      "sport": "futbol",
+      "home_team": "Espanyol",
+      "away_team": "Getafe",
+      "home_abbr": "ESP",
+      "away_abbr": "GET",
+      "pick_label": "ESP ML",
+      "pick_team": "Espanyol",
+      "confidence": 60,
+      "status": "pending",
+      "home_score": null,
+      "away_score": null
     }
   ],
   "stats": {
-    "total": 1375,
+    "total": 1378,
     "wins": 773,
-    "losses": 602,
-    "pending": 4,
-    "win_pct": 56.2,
-    "current_streak": "W2",
+    "losses": 605,
+    "pending": 9,
+    "win_pct": 56.1,
+    "current_streak": "L2",
     "by_sport": {
       "basketball": {
         "w": 97,
-        "l": 65
+        "l": 67
       },
       "baseball": {
         "w": 281,
@@ -25374,7 +25502,7 @@
       },
       "hockey": {
         "w": 101,
-        "l": 107
+        "l": 108
       },
       "futbol": {
         "w": 294,
