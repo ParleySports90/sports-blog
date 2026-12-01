@@ -25399,9 +25399,9 @@
       "pick_label": "NO ML",
       "pick_team": "New Orleans Pelicans",
       "confidence": 76,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 105,
+      "away_score": 113
     },
     {
       "id": "2026-11-30_NHL_Rangers_vs_Hurricanes",
@@ -25613,15 +25613,15 @@
     }
   ],
   "stats": {
-    "total": 1385,
-    "wins": 778,
+    "total": 1386,
+    "wins": 779,
     "losses": 607,
-    "pending": 9,
+    "pending": 8,
     "win_pct": 56.2,
     "current_streak": "L1",
     "by_sport": {
       "basketball": {
-        "w": 99,
+        "w": 100,
         "l": 68
       },
       "baseball": {
