@@ -25703,9 +25703,9 @@
       "pick_label": "RMA ML",
       "pick_team": "Real Madrid",
       "confidence": 85,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 0,
+      "away_score": 4
     },
     {
       "id": "2026-12-02_Premier League_Chelsea_vs_Palace",
@@ -25719,9 +25719,9 @@
       "pick_label": "CHE ML",
       "pick_team": "Chelsea",
       "confidence": 85,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 2,
+      "away_score": 1
     },
     {
       "id": "2026-12-02_Premier League_Liverpool_vs_Sunderland",
@@ -25735,9 +25735,9 @@
       "pick_label": "LIV ML",
       "pick_team": "Liverpool",
       "confidence": 85,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 2,
+      "away_score": 1
     },
     {
       "id": "2026-12-02_Premier League_Brentford_vs_Arsenal",
@@ -25751,9 +25751,9 @@
       "pick_label": "ARS ML",
       "pick_team": "Arsenal",
       "confidence": 85,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "push",
+      "home_score": 1,
+      "away_score": 1
     },
     {
       "id": "2026-12-02_Premier League_United_vs_United",
@@ -25767,9 +25767,9 @@
       "pick_label": "NEW ML",
       "pick_team": "Newcastle United",
       "confidence": 85,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 2,
+      "away_score": 1
     },
     {
       "id": "2026-12-02_Premier League_City_vs_United",
@@ -25783,9 +25783,9 @@
       "pick_label": "MNC ML",
       "pick_team": "Manchester City",
       "confidence": 73,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 2,
+      "away_score": 0
     },
     {
       "id": "2026-12-02_La Liga_Barcelona_vs_Madrid",
@@ -25799,9 +25799,9 @@
       "pick_label": "BAR ML",
       "pick_team": "Barcelona",
       "confidence": 70,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 2,
+      "away_score": 1
     },
     {
       "id": "2026-12-02_Premier League_City_vs_Forest",
@@ -25815,9 +25815,9 @@
       "pick_label": "HUL ML",
       "pick_team": "Hull City",
       "confidence": 61,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "push",
+      "home_score": 1,
+      "away_score": 1
     },
     {
       "id": "2026-12-02_Premier League_Bournemouth_vs_Albion",
@@ -25831,9 +25831,9 @@
       "pick_label": "BHA ML",
       "pick_team": "Brighton & Hove Albion",
       "confidence": 61,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "push",
+      "home_score": 0,
+      "away_score": 0
     },
     {
       "id": "2026-12-02_Premier League_Villa_vs_Everton",
@@ -25847,9 +25847,9 @@
       "pick_label": "EVE ML",
       "pick_team": "Everton",
       "confidence": 61,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "lost",
+      "home_score": 2,
+      "away_score": 1
     },
     {
       "id": "2026-12-02_NBA_Thunder_vs_Nets",
@@ -25869,12 +25869,12 @@
     }
   ],
   "stats": {
-    "total": 1394,
-    "wins": 784,
-    "losses": 610,
-    "pending": 16,
-    "win_pct": 56.2,
-    "current_streak": "W1",
+    "total": 1401,
+    "wins": 790,
+    "losses": 611,
+    "pending": 6,
+    "win_pct": 56.4,
+    "current_streak": "W6",
     "by_sport": {
       "basketball": {
         "w": 101,
@@ -25889,8 +25889,8 @@
         "l": 109
       },
       "futbol": {
-        "w": 297,
-        "l": 169
+        "w": 303,
+        "l": 170
       }
     }
   }
