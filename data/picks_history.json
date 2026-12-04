@@ -25879,9 +25879,9 @@
       "pick_label": "MIA -10.5",
       "pick_team": "Miami Heat",
       "confidence": 95,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "lost",
+      "home_score": 125,
+      "away_score": 121
     },
     {
       "id": "2026-12-03_NBA_Blazers_vs_Jazz",
@@ -25895,9 +25895,9 @@
       "pick_label": "POR -10.5",
       "pick_team": "Portland Trail Blazers",
       "confidence": 95,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "lost",
+      "home_score": 118,
+      "away_score": 109
     },
     {
       "id": "2026-12-03_NBA_Bulls_vs_Cavaliers",
@@ -25911,9 +25911,9 @@
       "pick_label": "CHI +4.5",
       "pick_team": "Chicago Bulls",
       "confidence": 68,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "lost",
+      "home_score": 104,
+      "away_score": 116
     },
     {
       "id": "2026-12-03_NHL_Wings_vs_Avalanche",
@@ -25959,9 +25959,9 @@
       "pick_label": "MIN +1.5",
       "pick_team": "Minnesota Wild",
       "confidence": 77,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 3,
+      "away_score": 5
     },
     {
       "id": "2026-12-03_Premier League_Hotspur_vs_Fulham",
@@ -26122,26 +26122,42 @@
       "status": "pending",
       "home_score": null,
       "away_score": null
+    },
+    {
+      "id": "2026-12-04_NHL_Ducks_vs_Kraken",
+      "date": "2026-12-04",
+      "league": "NHL",
+      "sport": "hockey",
+      "home_team": "Anaheim Ducks",
+      "away_team": "Seattle Kraken",
+      "home_abbr": "ANA",
+      "away_abbr": "SEA",
+      "pick_label": "SEA -1.5",
+      "pick_team": "Seattle Kraken",
+      "confidence": 64,
+      "status": "pending",
+      "home_score": null,
+      "away_score": null
     }
   ],
   "stats": {
-    "total": 1409,
-    "wins": 792,
-    "losses": 617,
-    "pending": 13,
-    "win_pct": 56.2,
-    "current_streak": "W1",
+    "total": 1413,
+    "wins": 793,
+    "losses": 620,
+    "pending": 10,
+    "win_pct": 56.1,
+    "current_streak": "L3",
     "by_sport": {
       "basketball": {
         "w": 102,
-        "l": 74
+        "l": 77
       },
       "baseball": {
         "w": 281,
         "l": 261
       },
       "hockey": {
-        "w": 106,
+        "w": 107,
         "l": 112
       },
       "futbol": {
