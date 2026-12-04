@@ -26071,9 +26071,9 @@
       "pick_label": "MUN ML",
       "pick_team": "Bayern Munich",
       "confidence": 85,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 1,
+      "away_score": 0
     },
     {
       "id": "2026-12-04_Serie A_Bologna_vs_Roma",
@@ -26087,9 +26087,9 @@
       "pick_label": "ROMA ML",
       "pick_team": "AS Roma",
       "confidence": 85,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "lost",
+      "home_score": 1,
+      "away_score": 0
     },
     {
       "id": "2026-12-04_Ligue 1_Toulouse_vs_Saint-Germain",
@@ -26103,9 +26103,9 @@
       "pick_label": "PSG ML",
       "pick_team": "Paris Saint-Germain",
       "confidence": 85,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 0,
+      "away_score": 2
     },
     {
       "id": "2026-12-04_La Liga_Alavés_vs_Espanyol",
@@ -26141,12 +26141,12 @@
     }
   ],
   "stats": {
-    "total": 1413,
-    "wins": 793,
-    "losses": 620,
-    "pending": 10,
+    "total": 1416,
+    "wins": 795,
+    "losses": 621,
+    "pending": 7,
     "win_pct": 56.1,
-    "current_streak": "L3",
+    "current_streak": "W1",
     "by_sport": {
       "basketball": {
         "w": 102,
@@ -26161,8 +26161,8 @@
         "l": 112
       },
       "futbol": {
-        "w": 303,
-        "l": 170
+        "w": 305,
+        "l": 171
       }
     }
   }
