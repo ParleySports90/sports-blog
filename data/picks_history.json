@@ -26119,9 +26119,9 @@
       "pick_label": "ALA ML",
       "pick_team": "Alavés",
       "confidence": 60,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "push",
+      "home_score": 2,
+      "away_score": 2
     },
     {
       "id": "2026-12-04_NHL_Ducks_vs_Kraken",
@@ -26144,7 +26144,7 @@
     "total": 1416,
     "wins": 795,
     "losses": 621,
-    "pending": 7,
+    "pending": 6,
     "win_pct": 56.1,
     "current_streak": "W1",
     "by_sport": {
