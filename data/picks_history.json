@@ -26231,9 +26231,9 @@
       "pick_label": "BAR ML",
       "pick_team": "Barcelona",
       "confidence": 85,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 4,
+      "away_score": 1
     },
     {
       "id": "2026-12-05_Premier League_United_vs_City",
@@ -26423,9 +26423,9 @@
       "pick_label": "MNC ML",
       "pick_team": "Manchester City",
       "confidence": 82,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "push",
+      "home_score": 1,
+      "away_score": 1
     },
     {
       "id": "2026-12-05_Serie A_Frosinone_vs_Internazionale",
@@ -26493,12 +26493,12 @@
     }
   ],
   "stats": {
-    "total": 1432,
-    "wins": 801,
+    "total": 1433,
+    "wins": 802,
     "losses": 631,
-    "pending": 7,
-    "win_pct": 55.9,
-    "current_streak": "L1",
+    "pending": 5,
+    "win_pct": 56.0,
+    "current_streak": "W1",
     "by_sport": {
       "basketball": {
         "w": 103,
@@ -26513,7 +26513,7 @@
         "l": 114
       },
       "futbol": {
-        "w": 308,
+        "w": 309,
         "l": 178
       }
     }
