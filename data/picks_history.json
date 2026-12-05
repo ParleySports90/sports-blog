@@ -26247,9 +26247,9 @@
       "pick_label": "COV ML",
       "pick_team": "Coventry City",
       "confidence": 85,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "lost",
+      "home_score": 3,
+      "away_score": 1
     },
     {
       "id": "2026-12-05_Premier League_Forest_vs_Albion",
@@ -26279,9 +26279,9 @@
       "pick_label": "HSV ML",
       "pick_team": "Hamburg SV",
       "confidence": 85,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 1,
+      "away_score": 2
     },
     {
       "id": "2026-12-05_Bundesliga_Leverkusen_vs_Mönchengladbach",
@@ -26295,9 +26295,9 @@
       "pick_label": "B04 ML",
       "pick_team": "Bayer Leverkusen",
       "confidence": 85,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 3,
+      "away_score": 1
     },
     {
       "id": "2026-12-05_Bundesliga_Leipzig_vs_Mainz",
@@ -26311,9 +26311,9 @@
       "pick_label": "RBL ML",
       "pick_team": "RB Leipzig",
       "confidence": 85,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "lost",
+      "home_score": 1,
+      "away_score": 3
     },
     {
       "id": "2026-12-05_Bundesliga_Freiburg_vs_Hoffenheim",
@@ -26327,9 +26327,9 @@
       "pick_label": "SCF ML",
       "pick_team": "SC Freiburg",
       "confidence": 85,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "push",
+      "home_score": 1,
+      "away_score": 1
     },
     {
       "id": "2026-12-05_Serie A_Monza_vs_Como",
@@ -26343,9 +26343,9 @@
       "pick_label": "COMO ML",
       "pick_team": "Como",
       "confidence": 85,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "lost",
+      "home_score": 2,
+      "away_score": 0
     },
     {
       "id": "2026-12-05_Ligue 1_Lille_vs_Auxerre",
@@ -26359,9 +26359,9 @@
       "pick_label": "LILL ML",
       "pick_team": "Lille",
       "confidence": 85,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "push",
+      "home_score": 1,
+      "away_score": 1
     },
     {
       "id": "2026-12-05_Ligue 1_Monaco_vs_Angers",
@@ -26410,15 +26410,95 @@
       "status": "pending",
       "home_score": null,
       "away_score": null
+    },
+    {
+      "id": "2026-12-05_Premier League_Brentford_vs_City",
+      "date": "2026-12-05",
+      "league": "Premier League",
+      "sport": "futbol",
+      "home_team": "Brentford",
+      "away_team": "Manchester City",
+      "home_abbr": "BRE",
+      "away_abbr": "MNC",
+      "pick_label": "MNC ML",
+      "pick_team": "Manchester City",
+      "confidence": 82,
+      "status": "pending",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "id": "2026-12-05_Serie A_Frosinone_vs_Internazionale",
+      "date": "2026-12-05",
+      "league": "Serie A",
+      "sport": "futbol",
+      "home_team": "Frosinone",
+      "away_team": "Internazionale",
+      "home_abbr": "FRO",
+      "away_abbr": "INT",
+      "pick_label": "INT ML",
+      "pick_team": "Internazionale",
+      "confidence": 82,
+      "status": "pending",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "id": "2026-12-05_Serie A_Napoli_vs_Lecce",
+      "date": "2026-12-05",
+      "league": "Serie A",
+      "sport": "futbol",
+      "home_team": "Napoli",
+      "away_team": "Lecce",
+      "home_abbr": "NAP",
+      "away_abbr": "LEC",
+      "pick_label": "NAP ML",
+      "pick_team": "Napoli",
+      "confidence": 71,
+      "status": "pending",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "id": "2026-12-05_La Liga_Villarreal_vs_Sociedad",
+      "date": "2026-12-05",
+      "league": "La Liga",
+      "sport": "futbol",
+      "home_team": "Villarreal",
+      "away_team": "Real Sociedad",
+      "home_abbr": "VIL",
+      "away_abbr": "RSO",
+      "pick_label": "RSO ML",
+      "pick_team": "Real Sociedad",
+      "confidence": 65,
+      "status": "pending",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "id": "2026-12-05_Bundesliga_Frankfurt_vs_Bremen",
+      "date": "2026-12-05",
+      "league": "Bundesliga",
+      "sport": "futbol",
+      "home_team": "Eintracht Frankfurt",
+      "away_team": "Werder Bremen",
+      "home_abbr": "SGE",
+      "away_abbr": "SVW",
+      "pick_label": "SVW ML",
+      "pick_team": "Werder Bremen",
+      "confidence": 62,
+      "status": "pending",
+      "home_score": null,
+      "away_score": null
     }
   ],
   "stats": {
-    "total": 1422,
-    "wins": 798,
-    "losses": 624,
-    "pending": 17,
+    "total": 1427,
+    "wins": 800,
+    "losses": 627,
+    "pending": 15,
     "win_pct": 56.1,
-    "current_streak": "W1",
+    "current_streak": "L1",
     "by_sport": {
       "basketball": {
         "w": 103,
@@ -26433,8 +26513,8 @@
         "l": 114
       },
       "futbol": {
-        "w": 305,
-        "l": 171
+        "w": 307,
+        "l": 174
       }
     }
   }
