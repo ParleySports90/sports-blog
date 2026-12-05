@@ -25991,9 +25991,9 @@
       "pick_label": "SA +8.5",
       "pick_team": "San Antonio Spurs",
       "confidence": 92,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 122,
+      "away_score": 129
     },
     {
       "id": "2026-12-04_NBA_Hawks_vs_76ers",
@@ -26023,9 +26023,9 @@
       "pick_label": "BUF +1.5",
       "pick_team": "Buffalo Sabres",
       "confidence": 77,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 4,
+      "away_score": 6
     },
     {
       "id": "2026-12-04_NHL_Islanders_vs_Sharks",
@@ -26135,9 +26135,9 @@
       "pick_label": "SEA -1.5",
       "pick_team": "Seattle Kraken",
       "confidence": 64,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "lost",
+      "home_score": 7,
+      "away_score": 4
     },
     {
       "id": "2026-12-05_NBA_Pistons_vs_Celtics",
@@ -26413,15 +26413,15 @@
     }
   ],
   "stats": {
-    "total": 1419,
-    "wins": 796,
-    "losses": 623,
-    "pending": 20,
+    "total": 1422,
+    "wins": 798,
+    "losses": 624,
+    "pending": 17,
     "win_pct": 56.1,
-    "current_streak": "L2",
+    "current_streak": "W1",
     "by_sport": {
       "basketball": {
-        "w": 102,
+        "w": 103,
         "l": 78
       },
       "baseball": {
@@ -26429,8 +26429,8 @@
         "l": 261
       },
       "hockey": {
-        "w": 108,
-        "l": 113
+        "w": 109,
+        "l": 114
       },
       "futbol": {
         "w": 305,
