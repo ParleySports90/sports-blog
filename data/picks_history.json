@@ -26599,9 +26599,9 @@
       "pick_label": "RMA ML",
       "pick_team": "Real Madrid",
       "confidence": 85,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "push",
+      "home_score": 1,
+      "away_score": 1
     },
     {
       "id": "2026-12-06_Premier League_Hotspur_vs_Arsenal",
@@ -26615,9 +26615,9 @@
       "pick_label": "ARS ML",
       "pick_team": "Arsenal",
       "confidence": 85,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "push",
+      "home_score": 1,
+      "away_score": 1
     },
     {
       "id": "2026-12-06_Bundesliga_04_vs_Dortmund",
@@ -26631,9 +26631,9 @@
       "pick_label": "DOR ML",
       "pick_team": "Borussia Dortmund",
       "confidence": 85,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 0,
+      "away_score": 1
     },
     {
       "id": "2026-12-06_Serie A_Lazio_vs_Atalanta",
@@ -26647,9 +26647,9 @@
       "pick_label": "LAZ ML",
       "pick_team": "Lazio",
       "confidence": 85,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "push",
+      "home_score": 2,
+      "away_score": 2
     },
     {
       "id": "2026-12-06_Serie A_Juventus_vs_Udinese",
@@ -26695,9 +26695,9 @@
       "pick_label": "LYON ML",
       "pick_team": "Lyon",
       "confidence": 85,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 1,
+      "away_score": 2
     },
     {
       "id": "2026-12-06_Premier League_United_vs_Sunderland",
@@ -26711,9 +26711,9 @@
       "pick_label": "NEW ML",
       "pick_team": "Newcastle United",
       "confidence": 82,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "lost",
+      "home_score": 0,
+      "away_score": 1
     },
     {
       "id": "2026-12-06_La Liga_Madrid_vs_Betis",
@@ -26743,9 +26743,9 @@
       "pick_label": "EVE ML",
       "pick_team": "Everton",
       "confidence": 71,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "push",
+      "home_score": 2,
+      "away_score": 2
     },
     {
       "id": "2026-12-06_La Liga_Osasuna_vs_Elche",
@@ -26759,9 +26759,9 @@
       "pick_label": "OSA ML",
       "pick_team": "Osasuna",
       "confidence": 70,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 2,
+      "away_score": 0
     },
     {
       "id": "2026-12-06_Ligue 1_Rennais_vs_Brest",
@@ -26775,9 +26775,9 @@
       "pick_label": "BRE ML",
       "pick_team": "Brest",
       "confidence": 61,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "lost",
+      "home_score": 4,
+      "away_score": 3
     },
     {
       "id": "2026-12-06_NBA_Nuggets_vs_Kings",
@@ -26794,15 +26794,31 @@
       "status": "pending",
       "home_score": null,
       "away_score": null
+    },
+    {
+      "id": "2026-12-06_Ligue 1_Marseille_vs_Nice",
+      "date": "2026-12-06",
+      "league": "Ligue 1",
+      "sport": "futbol",
+      "home_team": "Marseille",
+      "away_team": "Nice",
+      "home_abbr": "OLM",
+      "away_abbr": "NICE",
+      "pick_label": "OLM ML",
+      "pick_team": "Marseille",
+      "confidence": 61,
+      "status": "pending",
+      "home_score": null,
+      "away_score": null
     }
   ],
   "stats": {
-    "total": 1438,
-    "wins": 803,
-    "losses": 635,
-    "pending": 19,
-    "win_pct": 55.8,
-    "current_streak": "L2",
+    "total": 1443,
+    "wins": 806,
+    "losses": 637,
+    "pending": 11,
+    "win_pct": 55.9,
+    "current_streak": "W2",
     "by_sport": {
       "basketball": {
         "w": 103,
@@ -26817,8 +26833,8 @@
         "l": 116
       },
       "futbol": {
-        "w": 309,
-        "l": 178
+        "w": 312,
+        "l": 180
       }
     }
   }
