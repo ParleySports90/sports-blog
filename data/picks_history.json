@@ -26663,9 +26663,9 @@
       "pick_label": "JUV ML",
       "pick_team": "Juventus",
       "confidence": 85,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 4,
+      "away_score": 0
     },
     {
       "id": "2026-12-06_Serie A_Milan_vs_Parma",
@@ -26813,12 +26813,12 @@
     }
   ],
   "stats": {
-    "total": 1443,
-    "wins": 806,
+    "total": 1444,
+    "wins": 807,
     "losses": 637,
-    "pending": 11,
+    "pending": 10,
     "win_pct": 55.9,
-    "current_streak": "W2",
+    "current_streak": "W3",
     "by_sport": {
       "basketball": {
         "w": 103,
@@ -26833,7 +26833,7 @@
         "l": 116
       },
       "futbol": {
-        "w": 312,
+        "w": 313,
         "l": 180
       }
     }
