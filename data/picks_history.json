@@ -26167,9 +26167,9 @@
       "pick_label": "POR -3.5",
       "pick_team": "Portland Trail Blazers",
       "confidence": 61,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "lost",
+      "home_score": 88,
+      "away_score": 102
     },
     {
       "id": "2026-12-05_NHL_Penguins_vs_Devils",
@@ -26797,16 +26797,16 @@
     }
   ],
   "stats": {
-    "total": 1437,
+    "total": 1438,
     "wins": 803,
-    "losses": 634,
-    "pending": 20,
-    "win_pct": 55.9,
-    "current_streak": "L1",
+    "losses": 635,
+    "pending": 19,
+    "win_pct": 55.8,
+    "current_streak": "L2",
     "by_sport": {
       "basketball": {
         "w": 103,
-        "l": 79
+        "l": 80
       },
       "baseball": {
         "w": 281,
