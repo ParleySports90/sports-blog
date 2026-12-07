@@ -26791,9 +26791,9 @@
       "pick_label": "DEN -13.5",
       "pick_team": "Denver Nuggets",
       "confidence": 93,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "lost",
+      "home_score": 115,
+      "away_score": 102
     },
     {
       "id": "2026-12-06_Ligue 1_Marseille_vs_Nice",
@@ -26941,16 +26941,16 @@
     }
   ],
   "stats": {
-    "total": 1453,
+    "total": 1454,
     "wins": 811,
-    "losses": 642,
-    "pending": 9,
+    "losses": 643,
+    "pending": 8,
     "win_pct": 55.8,
     "current_streak": "W1",
     "by_sport": {
       "basketball": {
         "w": 104,
-        "l": 82
+        "l": 83
       },
       "baseball": {
         "w": 281,
