@@ -26503,9 +26503,9 @@
       "pick_label": "HOU -9.5",
       "pick_team": "Houston Rockets",
       "confidence": 95,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 121,
+      "away_score": 110
     },
     {
       "id": "2026-12-06_NBA_Knicks_vs_Wizards",
@@ -26519,9 +26519,9 @@
       "pick_label": "NY -10.5",
       "pick_team": "New York Knicks",
       "confidence": 95,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "lost",
+      "home_score": 112,
+      "away_score": 115
     },
     {
       "id": "2026-12-06_NBA_Timberwolves_vs_Clippers",
@@ -26567,9 +26567,9 @@
       "pick_label": "NSH -1.5",
       "pick_team": "Nashville Predators",
       "confidence": 62,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "lost",
+      "home_score": 5,
+      "away_score": 4
     },
     {
       "id": "2026-12-06_NHL_Canadiens_vs_Senators",
@@ -26679,9 +26679,9 @@
       "pick_label": "MIL ML",
       "pick_team": "AC Milan",
       "confidence": 85,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 1,
+      "away_score": 0
     },
     {
       "id": "2026-12-06_Ligue 1_Troyes_vs_Lyon",
@@ -26727,9 +26727,9 @@
       "pick_label": "ATM ML",
       "pick_team": "Atlético Madrid",
       "confidence": 72,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "lost",
+      "home_score": 5,
+      "away_score": 6
     },
     {
       "id": "2026-12-06_Premier League_Everton_vs_Fulham",
@@ -26807,22 +26807,150 @@
       "pick_label": "OLM ML",
       "pick_team": "Marseille",
       "confidence": 61,
+      "status": "won",
+      "home_score": 1,
+      "away_score": 0
+    },
+    {
+      "id": "2026-12-07_NBA_Pacers_vs_Heat",
+      "date": "2026-12-07",
+      "league": "NBA",
+      "sport": "basketball",
+      "home_team": "Indiana Pacers",
+      "away_team": "Miami Heat",
+      "home_abbr": "IND",
+      "away_abbr": "MIA",
+      "pick_label": "MIA -1.5",
+      "pick_team": "Miami Heat",
+      "confidence": 93,
+      "status": "pending",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "id": "2026-12-07_NBA_Raptors_vs_Hornets",
+      "date": "2026-12-07",
+      "league": "NBA",
+      "sport": "basketball",
+      "home_team": "Toronto Raptors",
+      "away_team": "Charlotte Hornets",
+      "home_abbr": "TOR",
+      "away_abbr": "CHA",
+      "pick_label": "TOR -5.5",
+      "pick_team": "Toronto Raptors",
+      "confidence": 83,
+      "status": "pending",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "id": "2026-12-07_NBA_Pelicans_vs_Warriors",
+      "date": "2026-12-07",
+      "league": "NBA",
+      "sport": "basketball",
+      "home_team": "New Orleans Pelicans",
+      "away_team": "Golden State Warriors",
+      "home_abbr": "NO",
+      "away_abbr": "GS",
+      "pick_label": "NO +3.5",
+      "pick_team": "New Orleans Pelicans",
+      "confidence": 82,
+      "status": "pending",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "id": "2026-12-07_NHL_Canucks_vs_Capitals",
+      "date": "2026-12-07",
+      "league": "NHL",
+      "sport": "hockey",
+      "home_team": "Vancouver Canucks",
+      "away_team": "Washington Capitals",
+      "home_abbr": "VAN",
+      "away_abbr": "WSH",
+      "pick_label": "WSH +1.5",
+      "pick_team": "Washington Capitals",
+      "confidence": 77,
+      "status": "pending",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "id": "2026-12-07_NHL_Lightning_vs_Jackets",
+      "date": "2026-12-07",
+      "league": "NHL",
+      "sport": "hockey",
+      "home_team": "Tampa Bay Lightning",
+      "away_team": "Columbus Blue Jackets",
+      "home_abbr": "TB",
+      "away_abbr": "CBJ",
+      "pick_label": "TB -1.5",
+      "pick_team": "Tampa Bay Lightning",
+      "confidence": 71,
+      "status": "pending",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "id": "2026-12-07_NHL_Rangers_vs_Devils",
+      "date": "2026-12-07",
+      "league": "NHL",
+      "sport": "hockey",
+      "home_team": "New York Rangers",
+      "away_team": "New Jersey Devils",
+      "home_abbr": "NYR",
+      "away_abbr": "NJ",
+      "pick_label": "NJ +1.5",
+      "pick_team": "New Jersey Devils",
+      "confidence": 70,
+      "status": "pending",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "id": "2026-12-07_La Liga_Sevilla_vs_Málaga",
+      "date": "2026-12-07",
+      "league": "La Liga",
+      "sport": "futbol",
+      "home_team": "Sevilla",
+      "away_team": "Málaga",
+      "home_abbr": "SEV",
+      "away_abbr": "MCF",
+      "pick_label": "SEV ML",
+      "pick_team": "Sevilla",
+      "confidence": 85,
+      "status": "pending",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "id": "2026-12-07_Serie A_Fiorentina_vs_Cagliari",
+      "date": "2026-12-07",
+      "league": "Serie A",
+      "sport": "futbol",
+      "home_team": "Fiorentina",
+      "away_team": "Cagliari",
+      "home_abbr": "FIO",
+      "away_abbr": "CAG",
+      "pick_label": "CAG ML",
+      "pick_team": "Cagliari",
+      "confidence": 82,
       "status": "pending",
       "home_score": null,
       "away_score": null
     }
   ],
   "stats": {
-    "total": 1444,
-    "wins": 807,
-    "losses": 637,
-    "pending": 10,
+    "total": 1450,
+    "wins": 810,
+    "losses": 640,
+    "pending": 12,
     "win_pct": 55.9,
-    "current_streak": "W3",
+    "current_streak": "W1",
     "by_sport": {
       "basketball": {
-        "w": 103,
-        "l": 80
+        "w": 104,
+        "l": 81
       },
       "baseball": {
         "w": 281,
@@ -26830,11 +26958,11 @@
       },
       "hockey": {
         "w": 110,
-        "l": 116
+        "l": 117
       },
       "futbol": {
-        "w": 313,
-        "l": 180
+        "w": 315,
+        "l": 181
       }
     }
   }
