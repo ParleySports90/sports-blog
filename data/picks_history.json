@@ -26153,7 +26153,8 @@
       "confidence": 61,
       "status": "lost",
       "home_score": 103,
-      "away_score": 117
+      "away_score": 117,
+      "ig_posted": true
     },
     {
       "id": "2026-12-05_NBA_Blazers_vs_Grizzlies",
@@ -26169,7 +26170,8 @@
       "confidence": 61,
       "status": "lost",
       "home_score": 88,
-      "away_score": 102
+      "away_score": 102,
+      "ig_posted": true
     },
     {
       "id": "2026-12-05_NHL_Penguins_vs_Devils",
@@ -26185,7 +26187,8 @@
       "confidence": 77,
       "status": "won",
       "home_score": 4,
-      "away_score": 7
+      "away_score": 7,
+      "ig_posted": true
     },
     {
       "id": "2026-12-05_NHL_Hurricanes_vs_Leafs",
@@ -26201,7 +26204,8 @@
       "confidence": 77,
       "status": "lost",
       "home_score": 4,
-      "away_score": 3
+      "away_score": 3,
+      "ig_posted": true
     },
     {
       "id": "2026-12-05_NHL_Wild_vs_Flyers",
@@ -26217,7 +26221,8 @@
       "confidence": 77,
       "status": "lost",
       "home_score": 2,
-      "away_score": 1
+      "away_score": 1,
+      "ig_posted": true
     },
     {
       "id": "2026-12-05_La Liga_Barcelona_vs_Vigo",
@@ -26233,7 +26238,8 @@
       "confidence": 85,
       "status": "won",
       "home_score": 4,
-      "away_score": 1
+      "away_score": 1,
+      "ig_posted": true
     },
     {
       "id": "2026-12-05_Premier League_United_vs_City",
@@ -26249,7 +26255,8 @@
       "confidence": 85,
       "status": "lost",
       "home_score": 3,
-      "away_score": 1
+      "away_score": 1,
+      "ig_posted": true
     },
     {
       "id": "2026-12-05_Premier League_Forest_vs_Albion",
@@ -26281,7 +26288,8 @@
       "confidence": 85,
       "status": "won",
       "home_score": 1,
-      "away_score": 2
+      "away_score": 2,
+      "ig_posted": true
     },
     {
       "id": "2026-12-05_Bundesliga_Leverkusen_vs_Mönchengladbach",
@@ -26297,7 +26305,8 @@
       "confidence": 85,
       "status": "won",
       "home_score": 3,
-      "away_score": 1
+      "away_score": 1,
+      "ig_posted": true
     },
     {
       "id": "2026-12-05_Bundesliga_Leipzig_vs_Mainz",
@@ -26313,7 +26322,8 @@
       "confidence": 85,
       "status": "lost",
       "home_score": 1,
-      "away_score": 3
+      "away_score": 3,
+      "ig_posted": true
     },
     {
       "id": "2026-12-05_Bundesliga_Freiburg_vs_Hoffenheim",
@@ -26345,7 +26355,8 @@
       "confidence": 85,
       "status": "lost",
       "home_score": 2,
-      "away_score": 0
+      "away_score": 0,
+      "ig_posted": true
     },
     {
       "id": "2026-12-05_Ligue 1_Lille_vs_Auxerre",
@@ -26377,7 +26388,8 @@
       "confidence": 85,
       "status": "won",
       "home_score": 2,
-      "away_score": 1
+      "away_score": 1,
+      "ig_posted": true
     },
     {
       "id": "2026-12-05_Ligue 1_Lens_vs_AC",
@@ -26393,7 +26405,8 @@
       "confidence": 85,
       "status": "lost",
       "home_score": 0,
-      "away_score": 1
+      "away_score": 1,
+      "ig_posted": true
     },
     {
       "id": "2026-12-05_Ligue 1_FC_vs_Mans",
@@ -26457,7 +26470,8 @@
       "confidence": 71,
       "status": "lost",
       "home_score": 0,
-      "away_score": 1
+      "away_score": 1,
+      "ig_posted": true
     },
     {
       "id": "2026-12-05_La Liga_Villarreal_vs_Sociedad",
@@ -26473,7 +26487,8 @@
       "confidence": 65,
       "status": "lost",
       "home_score": 3,
-      "away_score": 1
+      "away_score": 1,
+      "ig_posted": true
     },
     {
       "id": "2026-12-05_Bundesliga_Frankfurt_vs_Bremen",
@@ -26489,7 +26504,8 @@
       "confidence": 62,
       "status": "lost",
       "home_score": 2,
-      "away_score": 1
+      "away_score": 1,
+      "ig_posted": true
     },
     {
       "id": "2026-12-06_NBA_Rockets_vs_Suns",
@@ -26505,7 +26521,8 @@
       "confidence": 95,
       "status": "won",
       "home_score": 121,
-      "away_score": 110
+      "away_score": 110,
+      "ig_posted": true
     },
     {
       "id": "2026-12-06_NBA_Knicks_vs_Wizards",
@@ -26521,7 +26538,8 @@
       "confidence": 95,
       "status": "lost",
       "home_score": 112,
-      "away_score": 115
+      "away_score": 115,
+      "ig_posted": true
     },
     {
       "id": "2026-12-06_NBA_Timberwolves_vs_Clippers",
@@ -26537,7 +26555,8 @@
       "confidence": 95,
       "status": "lost",
       "home_score": 105,
-      "away_score": 104
+      "away_score": 104,
+      "ig_posted": true
     },
     {
       "id": "2026-12-06_NHL_Blackhawks_vs_Oilers",
@@ -26553,7 +26572,8 @@
       "confidence": 77,
       "status": "won",
       "home_score": 2,
-      "away_score": 4
+      "away_score": 4,
+      "ig_posted": true
     },
     {
       "id": "2026-12-06_NHL_Blues_vs_Predators",
@@ -26569,7 +26589,8 @@
       "confidence": 62,
       "status": "lost",
       "home_score": 5,
-      "away_score": 4
+      "away_score": 4,
+      "ig_posted": true
     },
     {
       "id": "2026-12-06_NHL_Canadiens_vs_Senators",
@@ -26585,7 +26606,8 @@
       "confidence": 62,
       "status": "lost",
       "home_score": 1,
-      "away_score": 2
+      "away_score": 2,
+      "ig_posted": true
     },
     {
       "id": "2026-12-06_La Liga_Club_vs_Madrid",
@@ -26633,7 +26655,8 @@
       "confidence": 85,
       "status": "won",
       "home_score": 0,
-      "away_score": 1
+      "away_score": 1,
+      "ig_posted": true
     },
     {
       "id": "2026-12-06_Serie A_Lazio_vs_Atalanta",
@@ -26665,7 +26688,8 @@
       "confidence": 85,
       "status": "won",
       "home_score": 4,
-      "away_score": 0
+      "away_score": 0,
+      "ig_posted": true
     },
     {
       "id": "2026-12-06_Serie A_Milan_vs_Parma",
@@ -26681,7 +26705,8 @@
       "confidence": 85,
       "status": "won",
       "home_score": 1,
-      "away_score": 0
+      "away_score": 0,
+      "ig_posted": true
     },
     {
       "id": "2026-12-06_Ligue 1_Troyes_vs_Lyon",
@@ -26697,7 +26722,8 @@
       "confidence": 85,
       "status": "won",
       "home_score": 1,
-      "away_score": 2
+      "away_score": 2,
+      "ig_posted": true
     },
     {
       "id": "2026-12-06_Premier League_United_vs_Sunderland",
@@ -26713,7 +26739,8 @@
       "confidence": 82,
       "status": "lost",
       "home_score": 0,
-      "away_score": 1
+      "away_score": 1,
+      "ig_posted": true
     },
     {
       "id": "2026-12-06_La Liga_Madrid_vs_Betis",
@@ -26729,7 +26756,8 @@
       "confidence": 72,
       "status": "lost",
       "home_score": 5,
-      "away_score": 6
+      "away_score": 6,
+      "ig_posted": true
     },
     {
       "id": "2026-12-06_Premier League_Everton_vs_Fulham",
@@ -26761,7 +26789,8 @@
       "confidence": 70,
       "status": "won",
       "home_score": 2,
-      "away_score": 0
+      "away_score": 0,
+      "ig_posted": true
     },
     {
       "id": "2026-12-06_Ligue 1_Rennais_vs_Brest",
@@ -26777,7 +26806,8 @@
       "confidence": 61,
       "status": "lost",
       "home_score": 4,
-      "away_score": 3
+      "away_score": 3,
+      "ig_posted": true
     },
     {
       "id": "2026-12-06_NBA_Nuggets_vs_Kings",
@@ -26793,7 +26823,8 @@
       "confidence": 93,
       "status": "lost",
       "home_score": 115,
-      "away_score": 102
+      "away_score": 102,
+      "ig_posted": true
     },
     {
       "id": "2026-12-06_Ligue 1_Marseille_vs_Nice",
@@ -26809,7 +26840,8 @@
       "confidence": 61,
       "status": "won",
       "home_score": 1,
-      "away_score": 0
+      "away_score": 0,
+      "ig_posted": true
     },
     {
       "id": "2026-12-07_NBA_Pacers_vs_Heat",
@@ -26919,9 +26951,10 @@
       "pick_label": "SEV ML",
       "pick_team": "Sevilla",
       "confidence": 85,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 6,
+      "away_score": 1,
+      "ig_posted": true
     },
     {
       "id": "2026-12-07_Serie A_Fiorentina_vs_Cagliari",
@@ -26935,16 +26968,17 @@
       "pick_label": "CAG ML",
       "pick_team": "Cagliari",
       "confidence": 82,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "lost",
+      "home_score": 3,
+      "away_score": 1,
+      "ig_posted": true
     }
   ],
   "stats": {
-    "total": 1454,
-    "wins": 811,
-    "losses": 643,
-    "pending": 8,
+    "total": 1456,
+    "wins": 812,
+    "losses": 644,
+    "pending": 6,
     "win_pct": 55.8,
     "current_streak": "W1",
     "by_sport": {
@@ -26961,8 +26995,8 @@
         "l": 118
       },
       "futbol": {
-        "w": 315,
-        "l": 181
+        "w": 316,
+        "l": 182
       }
     }
   }
