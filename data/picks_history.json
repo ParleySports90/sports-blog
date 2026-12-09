@@ -27065,9 +27065,9 @@
       "pick_label": "GAL ML",
       "pick_team": "Galatasaray",
       "confidence": 85,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "push",
+      "home_score": 3,
+      "away_score": 3
     },
     {
       "id": "2026-12-08_Champions League_Roma_vs_CP",
@@ -27081,9 +27081,9 @@
       "pick_label": "SCP ML",
       "pick_team": "Sporting CP",
       "confidence": 85,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "push",
+      "home_score": 0,
+      "away_score": 0
     },
     {
       "id": "2026-12-08_Champions League_Munich_vs_Prague",
@@ -27097,9 +27097,9 @@
       "pick_label": "MUN ML",
       "pick_team": "Bayern Munich",
       "confidence": 85,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "lost",
+      "home_score": 3,
+      "away_score": 5
     },
     {
       "id": "2026-12-08_Champions League_Napoli_vs_Brugge",
@@ -27113,9 +27113,9 @@
       "pick_label": "BRU ML",
       "pick_team": "Club Brugge",
       "confidence": 85,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "lost",
+      "home_score": 2,
+      "away_score": 1
     },
     {
       "id": "2026-12-08_Champions League_Villarreal_vs_FK",
@@ -27145,9 +27145,9 @@
       "pick_label": "PSG ML",
       "pick_team": "Paris Saint-Germain",
       "confidence": 78,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "push",
+      "home_score": 1,
+      "away_score": 1
     },
     {
       "id": "2026-12-08_Champions League_Barcelona_vs_City",
@@ -27161,18 +27161,162 @@
       "pick_label": "BAR ML",
       "pick_team": "Barcelona",
       "confidence": 78,
+      "status": "won",
+      "home_score": 2,
+      "away_score": 1
+    },
+    {
+      "id": "2026-12-09_NHL_Devils_vs_Wings",
+      "date": "2026-12-09",
+      "league": "NHL",
+      "sport": "hockey",
+      "home_team": "New Jersey Devils",
+      "away_team": "Detroit Red Wings",
+      "home_abbr": "NJ",
+      "away_abbr": "DET",
+      "pick_label": "NJ -1.5",
+      "pick_team": "New Jersey Devils",
+      "confidence": 77,
+      "status": "pending",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "id": "2026-12-09_NHL_Stars_vs_Leafs",
+      "date": "2026-12-09",
+      "league": "NHL",
+      "sport": "hockey",
+      "home_team": "Dallas Stars",
+      "away_team": "Toronto Maple Leafs",
+      "home_abbr": "DAL",
+      "away_abbr": "TOR",
+      "pick_label": "DAL -1.5",
+      "pick_team": "Dallas Stars",
+      "confidence": 76,
+      "status": "pending",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "id": "2026-12-09_NHL_Kings_vs_Sharks",
+      "date": "2026-12-09",
+      "league": "NHL",
+      "sport": "hockey",
+      "home_team": "Los Angeles Kings",
+      "away_team": "San Jose Sharks",
+      "home_abbr": "LA",
+      "away_abbr": "SJ",
+      "pick_label": "LA -1.5",
+      "pick_team": "Los Angeles Kings",
+      "confidence": 56,
+      "status": "pending",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "id": "2026-12-09_Champions League_Arsenal_vs_Madrid",
+      "date": "2026-12-09",
+      "league": "Champions League",
+      "sport": "futbol",
+      "home_team": "Arsenal",
+      "away_team": "Real Madrid",
+      "home_abbr": "ARS",
+      "away_abbr": "RMA",
+      "pick_label": "RMA ML",
+      "pick_team": "Real Madrid",
+      "confidence": 85,
+      "status": "pending",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "id": "2026-12-09_Champions League_Liverpool_vs_Porto",
+      "date": "2026-12-09",
+      "league": "Champions League",
+      "sport": "futbol",
+      "home_team": "Liverpool",
+      "away_team": "FC Porto",
+      "home_abbr": "LIV",
+      "away_abbr": "FCP",
+      "pick_label": "LIV ML",
+      "pick_team": "Liverpool",
+      "confidence": 85,
+      "status": "pending",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "id": "2026-12-09_Champions League_Bratislava_vs_Donetsk",
+      "date": "2026-12-09",
+      "league": "Champions League",
+      "sport": "futbol",
+      "home_team": "Slovan Bratislava",
+      "away_team": "Shakhtar Donetsk",
+      "home_abbr": "SLB",
+      "away_abbr": "SHK",
+      "pick_label": "SHK ML",
+      "pick_team": "Shakhtar Donetsk",
+      "confidence": 78,
+      "status": "pending",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "id": "2026-12-09_Champions League_Lens_vs_Bodo/Glimt",
+      "date": "2026-12-09",
+      "league": "Champions League",
+      "sport": "futbol",
+      "home_team": "Lens",
+      "away_team": "Bodo/Glimt",
+      "home_abbr": "RCL",
+      "away_abbr": "BODO",
+      "pick_label": "BODO ML",
+      "pick_team": "Bodo/Glimt",
+      "confidence": 78,
+      "status": "pending",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "id": "2026-12-09_Champions League_Eindhoven_vs_Madrid",
+      "date": "2026-12-09",
+      "league": "Champions League",
+      "sport": "futbol",
+      "home_team": "PSV Eindhoven",
+      "away_team": "Atlético Madrid",
+      "home_abbr": "PSV",
+      "away_abbr": "ATM",
+      "pick_label": "ATM ML",
+      "pick_team": "Atlético Madrid",
+      "confidence": 78,
+      "status": "pending",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "id": "2026-12-09_Champions League_Stuttgart_vs_Lille",
+      "date": "2026-12-09",
+      "league": "Champions League",
+      "sport": "futbol",
+      "home_team": "VfB Stuttgart",
+      "away_team": "Lille",
+      "home_abbr": "VFB",
+      "away_abbr": "LILL",
+      "pick_label": "VFB ML",
+      "pick_team": "VfB Stuttgart",
+      "confidence": 78,
       "status": "pending",
       "home_score": null,
       "away_score": null
     }
   ],
   "stats": {
-    "total": 1463,
-    "wins": 817,
-    "losses": 646,
-    "pending": 11,
+    "total": 1466,
+    "wins": 818,
+    "losses": 648,
+    "pending": 14,
     "win_pct": 55.8,
-    "current_streak": "W1",
+    "current_streak": "L2",
     "by_sport": {
       "basketball": {
         "w": 106,
@@ -27187,8 +27331,8 @@
         "l": 119
       },
       "futbol": {
-        "w": 317,
-        "l": 182
+        "w": 318,
+        "l": 184
       }
     }
   }
