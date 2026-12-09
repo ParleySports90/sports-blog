@@ -27001,9 +27001,9 @@
       "pick_label": "ATL +5.5",
       "pick_team": "Atlanta Hawks",
       "confidence": 61,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "lost",
+      "home_score": 97,
+      "away_score": 111
     },
     {
       "id": "2026-12-08_NHL_Hurricanes_vs_Rangers",
@@ -27017,9 +27017,9 @@
       "pick_label": "CAR -1.5",
       "pick_team": "Carolina Hurricanes",
       "confidence": 77,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 6,
+      "away_score": 0
     },
     {
       "id": "2026-12-08_NHL_Flames_vs_Predators",
@@ -27033,9 +27033,9 @@
       "pick_label": "NSH +1.5",
       "pick_team": "Nashville Predators",
       "confidence": 76,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 6,
+      "away_score": 5
     },
     {
       "id": "2026-12-08_NHL_Senators_vs_Ducks",
@@ -27049,9 +27049,9 @@
       "pick_label": "OTT -1.5",
       "pick_team": "Ottawa Senators",
       "confidence": 72,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 6,
+      "away_score": 1
     },
     {
       "id": "2026-12-08_Champions League_Athens_vs_Galatasaray",
@@ -27311,23 +27311,23 @@
     }
   ],
   "stats": {
-    "total": 1466,
-    "wins": 818,
-    "losses": 648,
-    "pending": 14,
-    "win_pct": 55.8,
-    "current_streak": "L2",
+    "total": 1470,
+    "wins": 821,
+    "losses": 649,
+    "pending": 10,
+    "win_pct": 55.9,
+    "current_streak": "L1",
     "by_sport": {
       "basketball": {
         "w": 106,
-        "l": 84
+        "l": 85
       },
       "baseball": {
         "w": 281,
         "l": 261
       },
       "hockey": {
-        "w": 113,
+        "w": 116,
         "l": 119
       },
       "futbol": {
