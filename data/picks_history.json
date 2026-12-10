@@ -27177,9 +27177,9 @@
       "pick_label": "NJ -1.5",
       "pick_team": "New Jersey Devils",
       "confidence": 77,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 7,
+      "away_score": 1
     },
     {
       "id": "2026-12-09_NHL_Stars_vs_Leafs",
@@ -27193,9 +27193,9 @@
       "pick_label": "DAL -1.5",
       "pick_team": "Dallas Stars",
       "confidence": 76,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 3,
+      "away_score": 0
     },
     {
       "id": "2026-12-09_NHL_Kings_vs_Sharks",
@@ -27615,12 +27615,12 @@
     }
   ],
   "stats": {
-    "total": 1476,
-    "wins": 824,
+    "total": 1478,
+    "wins": 826,
     "losses": 652,
-    "pending": 22,
-    "win_pct": 55.8,
-    "current_streak": "W1",
+    "pending": 20,
+    "win_pct": 55.9,
+    "current_streak": "W3",
     "by_sport": {
       "basketball": {
         "w": 107,
@@ -27631,7 +27631,7 @@
         "l": 261
       },
       "hockey": {
-        "w": 116,
+        "w": 118,
         "l": 119
       },
       "futbol": {
