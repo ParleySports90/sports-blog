@@ -27209,9 +27209,9 @@
       "pick_label": "LA -1.5",
       "pick_team": "Los Angeles Kings",
       "confidence": 56,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 6,
+      "away_score": 3
     },
     {
       "id": "2026-12-09_Champions League_Arsenal_vs_Madrid",
@@ -27615,12 +27615,12 @@
     }
   ],
   "stats": {
-    "total": 1478,
-    "wins": 826,
+    "total": 1479,
+    "wins": 827,
     "losses": 652,
-    "pending": 20,
+    "pending": 19,
     "win_pct": 55.9,
-    "current_streak": "W3",
+    "current_streak": "W4",
     "by_sport": {
       "basketball": {
         "w": 107,
@@ -27631,7 +27631,7 @@
         "l": 261
       },
       "hockey": {
-        "w": 118,
+        "w": 119,
         "l": 119
       },
       "futbol": {
