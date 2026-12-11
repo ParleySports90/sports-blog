@@ -27329,9 +27329,9 @@
       "pick_label": "LAL ML",
       "pick_team": "Los Angeles Lakers",
       "confidence": 95,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "lost",
+      "home_score": 119,
+      "away_score": 120
     },
     {
       "id": "2026-12-10_NBA_Kings_vs_Timberwolves",
@@ -27345,9 +27345,9 @@
       "pick_label": "MIN ML",
       "pick_team": "Minnesota Timberwolves",
       "confidence": 95,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "lost",
+      "home_score": 109,
+      "away_score": 106
     },
     {
       "id": "2026-12-10_NBA_Clippers_vs_Rockets",
@@ -27361,9 +27361,9 @@
       "pick_label": "HOU +9.5",
       "pick_team": "Houston Rockets",
       "confidence": 95,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 113,
+      "away_score": 127
     },
     {
       "id": "2026-12-10_NHL_Jackets_vs_Wild",
@@ -27394,9 +27394,9 @@
       "pick_label": "NSH +1.5",
       "pick_team": "Nashville Predators",
       "confidence": 77,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 1,
+      "away_score": 5
     },
     {
       "id": "2026-12-10_NHL_Sabres_vs_Oilers",
@@ -27763,23 +27763,23 @@
     }
   ],
   "stats": {
-    "total": 1491,
-    "wins": 835,
-    "losses": 656,
-    "pending": 12,
+    "total": 1495,
+    "wins": 837,
+    "losses": 658,
+    "pending": 8,
     "win_pct": 56.0,
-    "current_streak": "L1",
+    "current_streak": "L2",
     "by_sport": {
       "basketball": {
-        "w": 108,
-        "l": 85
+        "w": 109,
+        "l": 87
       },
       "baseball": {
         "w": 281,
         "l": 261
       },
       "hockey": {
-        "w": 120,
+        "w": 121,
         "l": 120
       },
       "futbol": {
