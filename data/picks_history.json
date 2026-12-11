@@ -27179,7 +27179,8 @@
       "confidence": 77,
       "status": "won",
       "home_score": 7,
-      "away_score": 1
+      "away_score": 1,
+      "ig_posted": true
     },
     {
       "id": "2026-12-09_NHL_Stars_vs_Leafs",
@@ -27195,7 +27196,8 @@
       "confidence": 76,
       "status": "won",
       "home_score": 3,
-      "away_score": 0
+      "away_score": 0,
+      "ig_posted": true
     },
     {
       "id": "2026-12-09_NHL_Kings_vs_Sharks",
@@ -27211,7 +27213,8 @@
       "confidence": 56,
       "status": "won",
       "home_score": 6,
-      "away_score": 3
+      "away_score": 3,
+      "ig_posted": true
     },
     {
       "id": "2026-12-09_Champions League_Arsenal_vs_Madrid",
@@ -27227,7 +27230,8 @@
       "confidence": 85,
       "status": "won",
       "home_score": 2,
-      "away_score": 4
+      "away_score": 4,
+      "ig_posted": true
     },
     {
       "id": "2026-12-09_Champions League_Liverpool_vs_Porto",
@@ -27243,7 +27247,8 @@
       "confidence": 85,
       "status": "lost",
       "home_score": 1,
-      "away_score": 2
+      "away_score": 2,
+      "ig_posted": true
     },
     {
       "id": "2026-12-09_Champions League_Bratislava_vs_Donetsk",
@@ -27259,7 +27264,8 @@
       "confidence": 78,
       "status": "won",
       "home_score": 0,
-      "away_score": 3
+      "away_score": 3,
+      "ig_posted": true
     },
     {
       "id": "2026-12-09_Champions League_Lens_vs_Bodo/Glimt",
@@ -27275,7 +27281,8 @@
       "confidence": 78,
       "status": "lost",
       "home_score": 4,
-      "away_score": 0
+      "away_score": 0,
+      "ig_posted": true
     },
     {
       "id": "2026-12-09_Champions League_Eindhoven_vs_Madrid",
@@ -27307,7 +27314,8 @@
       "confidence": 78,
       "status": "lost",
       "home_score": 0,
-      "away_score": 1
+      "away_score": 1,
+      "ig_posted": true
     },
     {
       "id": "2026-12-10_NBA_Lakers_vs_Jazz",
@@ -27369,9 +27377,10 @@
       "pick_label": "MIN +1.5",
       "pick_team": "Minnesota Wild",
       "confidence": 77,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "lost",
+      "home_score": 7,
+      "away_score": 4,
+      "ig_posted": true
     },
     {
       "id": "2026-12-10_NHL_Canucks_vs_Predators",
@@ -27401,9 +27410,10 @@
       "pick_label": "EDM +1.5",
       "pick_team": "Edmonton Oilers",
       "confidence": 76,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 1,
+      "away_score": 3,
+      "ig_posted": true
     },
     {
       "id": "2026-12-10_Europa League_Ararat-Armenia_vs_Nijmegen",
@@ -27417,9 +27427,10 @@
       "pick_label": "NEC ML",
       "pick_team": "NEC Nijmegen",
       "confidence": 85,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 2,
+      "away_score": 3,
+      "ig_posted": true
     },
     {
       "id": "2026-12-10_Europa League_Alkmaar_vs_Graz",
@@ -27433,9 +27444,10 @@
       "pick_label": "AZ ML",
       "pick_team": "AZ Alkmaar",
       "confidence": 85,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 1,
+      "away_score": 0,
+      "ig_posted": true
     },
     {
       "id": "2026-12-10_Europa League_Be'er_vs_Juventus",
@@ -27449,9 +27461,10 @@
       "pick_label": "JUV ML",
       "pick_team": "Juventus",
       "confidence": 85,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 1,
+      "away_score": 5,
+      "ig_posted": true
     },
     {
       "id": "2026-12-10_Europa League_Celje_vs_Olympiacos",
@@ -27465,9 +27478,9 @@
       "pick_label": "OLY ML",
       "pick_team": "Olympiacos",
       "confidence": 85,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "push",
+      "home_score": 1,
+      "away_score": 1
     },
     {
       "id": "2026-12-10_Europa League_Bournemouth_vs_Plzen",
@@ -27481,9 +27494,10 @@
       "pick_label": "BOU ML",
       "pick_team": "AFC Bournemouth",
       "confidence": 85,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "lost",
+      "home_score": 2,
+      "away_score": 3,
+      "ig_posted": true
     },
     {
       "id": "2026-12-10_Europa League_Benfica_vs_Crete",
@@ -27497,9 +27511,10 @@
       "pick_label": "SLB ML",
       "pick_team": "Benfica",
       "confidence": 85,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 6,
+      "away_score": 1,
+      "ig_posted": true
     },
     {
       "id": "2026-12-10_Europa League_Poznan_vs_Ferencvaros",
@@ -27513,9 +27528,10 @@
       "pick_label": "FER ML",
       "pick_team": "Ferencvaros",
       "confidence": 85,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "lost",
+      "home_score": 2,
+      "away_score": 1,
+      "ig_posted": true
     },
     {
       "id": "2026-12-10_Europa League_Sofia_vs_Lillestrom",
@@ -27529,9 +27545,9 @@
       "pick_label": "LEV ML",
       "pick_team": "Levski Sofia",
       "confidence": 85,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "push",
+      "home_score": 3,
+      "away_score": 3
     },
     {
       "id": "2026-12-10_Conference League_Almaty_vs_Craiova",
@@ -27545,9 +27561,10 @@
       "pick_label": "CRA ML",
       "pick_team": "Universitatea Craiova",
       "confidence": 85,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 0,
+      "away_score": 3,
+      "ig_posted": true
     },
     {
       "id": "2026-12-10_Conference League_København_vs_Lugano",
@@ -27561,9 +27578,9 @@
       "pick_label": "LUG ML",
       "pick_team": "FC Lugano",
       "confidence": 85,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "push",
+      "home_score": 1,
+      "away_score": 1
     },
     {
       "id": "2026-12-10_Conference League_Getafe_vs_D'Escaldes",
@@ -27577,9 +27594,10 @@
       "pick_label": "IDE ML",
       "pick_team": "Inter D'Escaldes",
       "confidence": 85,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "lost",
+      "home_score": 4,
+      "away_score": 1,
+      "ig_posted": true
     },
     {
       "id": "2026-12-10_Conference League_FC_vs_Atalanta",
@@ -27593,9 +27611,10 @@
       "pick_label": "ATA ML",
       "pick_team": "Atalanta",
       "confidence": 85,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 1,
+      "away_score": 6,
+      "ig_posted": true
     },
     {
       "id": "2026-12-10_NBA_Heat_vs_Cavaliers",
@@ -27609,21 +27628,150 @@
       "pick_label": "MIA -1.5",
       "pick_team": "Miami Heat",
       "confidence": 90,
+      "status": "won",
+      "home_score": 139,
+      "away_score": 89,
+      "ig_posted": true
+    },
+    {
+      "id": "2026-12-11_NBA_Celtics_vs_Spurs",
+      "date": "2026-12-11",
+      "league": "NBA",
+      "sport": "basketball",
+      "home_team": "Boston Celtics",
+      "away_team": "San Antonio Spurs",
+      "home_abbr": "BOS",
+      "away_abbr": "SA",
+      "pick_label": "SA +1.5",
+      "pick_team": "San Antonio Spurs",
+      "confidence": 68,
+      "status": "pending",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "id": "2026-12-11_NHL_Hurricanes_vs_Islanders",
+      "date": "2026-12-11",
+      "league": "NHL",
+      "sport": "hockey",
+      "home_team": "Carolina Hurricanes",
+      "away_team": "New York Islanders",
+      "home_abbr": "CAR",
+      "away_abbr": "NYI",
+      "pick_label": "CAR -1.5",
+      "pick_team": "Carolina Hurricanes",
+      "confidence": 77,
+      "status": "pending",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "id": "2026-12-11_NHL_Wings_vs_Rangers",
+      "date": "2026-12-11",
+      "league": "NHL",
+      "sport": "hockey",
+      "home_team": "Detroit Red Wings",
+      "away_team": "New York Rangers",
+      "home_abbr": "DET",
+      "away_abbr": "NYR",
+      "pick_label": "NYR -1.5",
+      "pick_team": "New York Rangers",
+      "confidence": 69,
+      "status": "pending",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "id": "2026-12-11_NHL_Flyers_vs_Flames",
+      "date": "2026-12-11",
+      "league": "NHL",
+      "sport": "hockey",
+      "home_team": "Philadelphia Flyers",
+      "away_team": "Calgary Flames",
+      "home_abbr": "PHI",
+      "away_abbr": "CGY",
+      "pick_label": "CGY -1.5",
+      "pick_team": "Calgary Flames",
+      "confidence": 63,
+      "status": "pending",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "id": "2026-12-11_La Liga_Elche_vs_Sevilla",
+      "date": "2026-12-11",
+      "league": "La Liga",
+      "sport": "futbol",
+      "home_team": "Elche",
+      "away_team": "Sevilla",
+      "home_abbr": "ELC",
+      "away_abbr": "SEV",
+      "pick_label": "SEV ML",
+      "pick_team": "Sevilla",
+      "confidence": 85,
+      "status": "pending",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "id": "2026-12-11_Bundesliga_SV_vs_04",
+      "date": "2026-12-11",
+      "league": "Bundesliga",
+      "sport": "futbol",
+      "home_team": "Hamburg SV",
+      "away_team": "Schalke 04",
+      "home_abbr": "HSV",
+      "away_abbr": "S04",
+      "pick_label": "HSV ML",
+      "pick_team": "Hamburg SV",
+      "confidence": 85,
+      "status": "pending",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "id": "2026-12-11_Serie A_Udinese_vs_Frosinone",
+      "date": "2026-12-11",
+      "league": "Serie A",
+      "sport": "futbol",
+      "home_team": "Udinese",
+      "away_team": "Frosinone",
+      "home_abbr": "UDI",
+      "away_abbr": "FRO",
+      "pick_label": "FRO ML",
+      "pick_team": "Frosinone",
+      "confidence": 85,
+      "status": "pending",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "id": "2026-12-11_Ligue 1_Auxerre_vs_Toulouse",
+      "date": "2026-12-11",
+      "league": "Ligue 1",
+      "sport": "futbol",
+      "home_team": "AJ Auxerre",
+      "away_team": "Toulouse",
+      "home_abbr": "AUX",
+      "away_abbr": "TOU",
+      "pick_label": "TOU ML",
+      "pick_team": "Toulouse",
+      "confidence": 60,
       "status": "pending",
       "home_score": null,
       "away_score": null
     }
   ],
   "stats": {
-    "total": 1479,
-    "wins": 827,
-    "losses": 652,
-    "pending": 19,
-    "win_pct": 55.9,
-    "current_streak": "W4",
+    "total": 1491,
+    "wins": 835,
+    "losses": 656,
+    "pending": 12,
+    "win_pct": 56.0,
+    "current_streak": "L1",
     "by_sport": {
       "basketball": {
-        "w": 107,
+        "w": 108,
         "l": 85
       },
       "baseball": {
@@ -27631,12 +27779,12 @@
         "l": 261
       },
       "hockey": {
-        "w": 119,
-        "l": 119
+        "w": 120,
+        "l": 120
       },
       "futbol": {
-        "w": 320,
-        "l": 187
+        "w": 326,
+        "l": 190
       }
     }
   }
