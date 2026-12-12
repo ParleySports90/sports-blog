@@ -27894,9 +27894,9 @@
       "pick_label": "DOR ML",
       "pick_team": "Borussia Dortmund",
       "confidence": 85,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 4,
+      "away_score": 2
     },
     {
       "id": "2026-12-12_Bundesliga_Cologne_vs_Leipzig",
@@ -27910,9 +27910,9 @@
       "pick_label": "RBL ML",
       "pick_team": "RB Leipzig",
       "confidence": 85,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "lost",
+      "home_score": 4,
+      "away_score": 1
     },
     {
       "id": "2026-12-12_Bundesliga_Stuttgart_vs_Berlin",
@@ -27926,9 +27926,9 @@
       "pick_label": "VFB ML",
       "pick_team": "VfB Stuttgart",
       "confidence": 85,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 2,
+      "away_score": 1
     },
     {
       "id": "2026-12-12_Bundesliga_Mönchengladbach_vs_Frankfurt",
@@ -28022,9 +28022,9 @@
       "pick_label": "ALA ML",
       "pick_team": "Alavés",
       "confidence": 78,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "push",
+      "home_score": 3,
+      "away_score": 3
     },
     {
       "id": "2026-12-12_La Liga_Betis_vs_Santander",
@@ -28054,18 +28054,98 @@
       "pick_label": "ELV ML",
       "pick_team": "SV Elversberg",
       "confidence": 73,
+      "status": "won",
+      "home_score": 1,
+      "away_score": 4
+    },
+    {
+      "id": "2026-12-12_Ligue 1_Angers_vs_Strasbourg",
+      "date": "2026-12-12",
+      "league": "Ligue 1",
+      "sport": "futbol",
+      "home_team": "Angers",
+      "away_team": "Strasbourg",
+      "home_abbr": "ANG",
+      "away_abbr": "STR",
+      "pick_label": "STR ML",
+      "pick_team": "Strasbourg",
+      "confidence": 71,
+      "status": "pending",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "id": "2026-12-12_Ligue 1_AC_vs_Mans",
+      "date": "2026-12-12",
+      "league": "Ligue 1",
+      "sport": "futbol",
+      "home_team": "Le Havre AC",
+      "away_team": "Le Mans",
+      "home_abbr": "HAC",
+      "away_abbr": "MNS",
+      "pick_label": "MNS ML",
+      "pick_team": "Le Mans",
+      "confidence": 71,
+      "status": "pending",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "id": "2026-12-12_Premier League_Town_vs_United",
+      "date": "2026-12-12",
+      "league": "Premier League",
+      "sport": "futbol",
+      "home_team": "Ipswich Town",
+      "away_team": "Newcastle United",
+      "home_abbr": "IPS",
+      "away_abbr": "NEW",
+      "pick_label": "NEW ML",
+      "pick_team": "Newcastle United",
+      "confidence": 70,
+      "status": "pending",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "id": "2026-12-12_Serie A_Lecce_vs_Sassuolo",
+      "date": "2026-12-12",
+      "league": "Serie A",
+      "sport": "futbol",
+      "home_team": "Lecce",
+      "away_team": "Sassuolo",
+      "home_abbr": "LEC",
+      "away_abbr": "SAS",
+      "pick_label": "LEC ML",
+      "pick_team": "Lecce",
+      "confidence": 70,
+      "status": "pending",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "id": "2026-12-12_Premier League_Liverpool_vs_United",
+      "date": "2026-12-12",
+      "league": "Premier League",
+      "sport": "futbol",
+      "home_team": "Liverpool",
+      "away_team": "Leeds United",
+      "home_abbr": "LIV",
+      "away_abbr": "LEE",
+      "pick_label": "LIV ML",
+      "pick_team": "Liverpool",
+      "confidence": 60,
       "status": "pending",
       "home_score": null,
       "away_score": null
     }
   ],
   "stats": {
-    "total": 1501,
-    "wins": 838,
-    "losses": 663,
+    "total": 1505,
+    "wins": 841,
+    "losses": 664,
     "pending": 18,
-    "win_pct": 55.8,
-    "current_streak": "L5",
+    "win_pct": 55.9,
+    "current_streak": "W1",
     "by_sport": {
       "basketball": {
         "w": 109,
@@ -28080,8 +28160,8 @@
         "l": 123
       },
       "futbol": {
-        "w": 327,
-        "l": 191
+        "w": 330,
+        "l": 192
       }
     }
   }
