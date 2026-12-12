@@ -27649,9 +27649,9 @@
       "pick_label": "SA +1.5",
       "pick_team": "San Antonio Spurs",
       "confidence": 68,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "lost",
+      "home_score": 94,
+      "away_score": 84
     },
     {
       "id": "2026-12-11_NHL_Hurricanes_vs_Islanders",
@@ -28060,16 +28060,16 @@
     }
   ],
   "stats": {
-    "total": 1500,
+    "total": 1501,
     "wins": 838,
-    "losses": 662,
-    "pending": 19,
-    "win_pct": 55.9,
-    "current_streak": "L4",
+    "losses": 663,
+    "pending": 18,
+    "win_pct": 55.8,
+    "current_streak": "L5",
     "by_sport": {
       "basketball": {
         "w": 109,
-        "l": 87
+        "l": 88
       },
       "baseball": {
         "w": 281,
