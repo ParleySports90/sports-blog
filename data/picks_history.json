@@ -28261,9 +28261,9 @@
       "pick_label": "ATM ML",
       "pick_team": "Atlético Madrid",
       "confidence": 85,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "push",
+      "home_score": 2,
+      "away_score": 2
     },
     {
       "id": "2026-12-13_La Liga_Madrid_vs_Osasuna",
@@ -28469,6 +28469,22 @@
       "pick_label": "TB +1.5",
       "pick_team": "Tampa Bay Lightning",
       "confidence": 58,
+      "status": "pending",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "id": "2026-12-13_Serie A_Parma_vs_Fiorentina",
+      "date": "2026-12-13",
+      "league": "Serie A",
+      "sport": "futbol",
+      "home_team": "Parma",
+      "away_team": "Fiorentina",
+      "home_abbr": "PAR",
+      "away_abbr": "FIO",
+      "pick_label": "FIO ML",
+      "pick_team": "Fiorentina",
+      "confidence": 60,
       "status": "pending",
       "home_score": null,
       "away_score": null
