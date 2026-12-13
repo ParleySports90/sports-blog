@@ -27800,9 +27800,9 @@
       "pick_label": "DEN +6.5",
       "pick_team": "Denver Nuggets",
       "confidence": 95,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 123,
+      "away_score": 137
     },
     {
       "id": "2026-12-12_NBA_Suns_vs_Timberwolves",
@@ -27816,9 +27816,9 @@
       "pick_label": "MIN +2.5",
       "pick_team": "Minnesota Timberwolves",
       "confidence": 92,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 119,
+      "away_score": 131
     },
     {
       "id": "2026-12-12_NHL_Leafs_vs_Knights",
@@ -27832,9 +27832,9 @@
       "pick_label": "VGK +1.5",
       "pick_team": "Vegas Golden Knights",
       "confidence": 77,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 4,
+      "away_score": 3
     },
     {
       "id": "2026-12-12_NHL_Wings_vs_Panthers",
@@ -27848,9 +27848,9 @@
       "pick_label": "FLA +1.5",
       "pick_team": "Florida Panthers",
       "confidence": 77,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 4,
+      "away_score": 5
     },
     {
       "id": "2026-12-12_NHL_Kings_vs_Canucks",
@@ -28456,18 +28456,34 @@
       "status": "pending",
       "home_score": null,
       "away_score": null
+    },
+    {
+      "id": "2026-12-13_NHL_Blues_vs_Lightning",
+      "date": "2026-12-13",
+      "league": "NHL",
+      "sport": "hockey",
+      "home_team": "St. Louis Blues",
+      "away_team": "Tampa Bay Lightning",
+      "home_abbr": "STL",
+      "away_abbr": "TB",
+      "pick_label": "TB +1.5",
+      "pick_team": "Tampa Bay Lightning",
+      "confidence": 58,
+      "status": "pending",
+      "home_score": null,
+      "away_score": null
     }
   ],
   "stats": {
-    "total": 1515,
-    "wins": 847,
+    "total": 1519,
+    "wins": 851,
     "losses": 668,
-    "pending": 24,
-    "win_pct": 55.9,
-    "current_streak": "W3",
+    "pending": 21,
+    "win_pct": 56.0,
+    "current_streak": "W7",
     "by_sport": {
       "basketball": {
-        "w": 110,
+        "w": 112,
         "l": 88
       },
       "baseball": {
@@ -28475,7 +28491,7 @@
         "l": 261
       },
       "hockey": {
-        "w": 121,
+        "w": 123,
         "l": 123
       },
       "futbol": {
