@@ -27864,9 +27864,9 @@
       "pick_label": "LA -1.5",
       "pick_team": "Los Angeles Kings",
       "confidence": 77,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "lost",
+      "home_score": 2,
+      "away_score": 3
     },
     {
       "id": "2026-12-12_La Liga_Málaga_vs_Barcelona",
@@ -28475,12 +28475,12 @@
     }
   ],
   "stats": {
-    "total": 1519,
+    "total": 1520,
     "wins": 851,
-    "losses": 668,
-    "pending": 21,
+    "losses": 669,
+    "pending": 20,
     "win_pct": 56.0,
-    "current_streak": "W7",
+    "current_streak": "W5",
     "by_sport": {
       "basketball": {
         "w": 112,
@@ -28492,7 +28492,7 @@
       },
       "hockey": {
         "w": 123,
-        "l": 123
+        "l": 124
       },
       "futbol": {
         "w": 335,
