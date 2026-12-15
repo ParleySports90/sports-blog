@@ -28240,7 +28240,8 @@
       "confidence": 62,
       "status": "lost",
       "home_score": 3,
-      "away_score": 4
+      "away_score": 4,
+      "ig_posted": true
     },
     {
       "id": "2026-12-13_NHL_Rangers_vs_Jackets",
@@ -28256,7 +28257,8 @@
       "confidence": 57,
       "status": "lost",
       "home_score": 2,
-      "away_score": 1
+      "away_score": 1,
+      "ig_posted": true
     },
     {
       "id": "2026-12-13_La Liga_Madrid_vs_Valencia",
@@ -28472,7 +28474,8 @@
       "confidence": 95,
       "status": "lost",
       "home_score": 111,
-      "away_score": 106
+      "away_score": 106,
+      "ig_posted": true
     },
     {
       "id": "2026-12-13_NHL_Blues_vs_Lightning",
@@ -28488,7 +28491,8 @@
       "confidence": 58,
       "status": "won",
       "home_score": 2,
-      "away_score": 7
+      "away_score": 7,
+      "ig_posted": true
     },
     {
       "id": "2026-12-13_Serie A_Parma_vs_Fiorentina",
@@ -28519,9 +28523,10 @@
       "pick_label": "DAL ML",
       "pick_team": "Dallas Mavericks",
       "confidence": 95,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 119,
+      "away_score": 104,
+      "ig_posted": true
     },
     {
       "id": "2026-12-14_NBA_Jazz_vs_Timberwolves",
@@ -28535,9 +28540,10 @@
       "pick_label": "MIN ML",
       "pick_team": "Minnesota Timberwolves",
       "confidence": 95,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 115,
+      "away_score": 119,
+      "ig_posted": true
     },
     {
       "id": "2026-12-14_NBA_Lakers_vs_Pelicans",
@@ -28551,9 +28557,10 @@
       "pick_label": "LAL ML",
       "pick_team": "Los Angeles Lakers",
       "confidence": 95,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 111,
+      "away_score": 103,
+      "ig_posted": true
     },
     {
       "id": "2026-12-14_NHL_Flyers_vs_Panthers",
@@ -28567,9 +28574,10 @@
       "pick_label": "FLA +1.5",
       "pick_team": "Florida Panthers",
       "confidence": 77,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 4,
+      "away_score": 3,
+      "ig_posted": true
     },
     {
       "id": "2026-12-14_NHL_Sharks_vs_Canucks",
@@ -28583,9 +28591,10 @@
       "pick_label": "SJ -1.5",
       "pick_team": "San Jose Sharks",
       "confidence": 76,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 5,
+      "away_score": 2,
+      "ig_posted": true
     },
     {
       "id": "2026-12-14_NHL_Canadiens_vs_Oilers",
@@ -28599,9 +28608,10 @@
       "pick_label": "EDM -1.5",
       "pick_team": "Edmonton Oilers",
       "confidence": 75,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "lost",
+      "home_score": 4,
+      "away_score": 1,
+      "ig_posted": true
     },
     {
       "id": "2026-12-14_Serie A_Juventus_vs_Monza",
@@ -28615,9 +28625,10 @@
       "pick_label": "JUV ML",
       "pick_team": "Juventus",
       "confidence": 80,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "lost",
+      "home_score": 1,
+      "away_score": 2,
+      "ig_posted": true
     },
     {
       "id": "2026-12-14_La Liga_Espanyol_vs_Vigo",
@@ -28631,9 +28642,9 @@
       "pick_label": "ESP ML",
       "pick_team": "Espanyol",
       "confidence": 68,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "push",
+      "home_score": 1,
+      "away_score": 1
     },
     {
       "id": "2026-12-14_NBA_Celtics_vs_Wizards",
@@ -28647,21 +28658,102 @@
       "pick_label": "BOS -11.5",
       "pick_team": "Boston Celtics",
       "confidence": 94,
+      "status": "won",
+      "home_score": 134,
+      "away_score": 103,
+      "ig_posted": true
+    },
+    {
+      "id": "2026-12-15_NBA_Cavaliers_vs_Spurs",
+      "date": "2026-12-15",
+      "league": "NBA",
+      "sport": "basketball",
+      "home_team": "Cleveland Cavaliers",
+      "away_team": "San Antonio Spurs",
+      "home_abbr": "CLE",
+      "away_abbr": "SA",
+      "pick_label": "SA +4.5",
+      "pick_team": "San Antonio Spurs",
+      "confidence": 95,
+      "status": "pending",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "id": "2026-12-15_NBA_Blazers_vs_Nuggets",
+      "date": "2026-12-15",
+      "league": "NBA",
+      "sport": "basketball",
+      "home_team": "Portland Trail Blazers",
+      "away_team": "Denver Nuggets",
+      "home_abbr": "POR",
+      "away_abbr": "DEN",
+      "pick_label": "POR +1.5",
+      "pick_team": "Portland Trail Blazers",
+      "confidence": 60,
+      "status": "pending",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "id": "2026-12-15_NHL_Jackets_vs_Hurricanes",
+      "date": "2026-12-15",
+      "league": "NHL",
+      "sport": "hockey",
+      "home_team": "Columbus Blue Jackets",
+      "away_team": "Carolina Hurricanes",
+      "home_abbr": "CBJ",
+      "away_abbr": "CAR",
+      "pick_label": "CAR +1.5",
+      "pick_team": "Carolina Hurricanes",
+      "confidence": 77,
+      "status": "pending",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "id": "2026-12-15_NHL_Wild_vs_Leafs",
+      "date": "2026-12-15",
+      "league": "NHL",
+      "sport": "hockey",
+      "home_team": "Minnesota Wild",
+      "away_team": "Toronto Maple Leafs",
+      "home_abbr": "MIN",
+      "away_abbr": "TOR",
+      "pick_label": "MIN -1.5",
+      "pick_team": "Minnesota Wild",
+      "confidence": 77,
+      "status": "pending",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "id": "2026-12-15_NHL_Penguins_vs_Lightning",
+      "date": "2026-12-15",
+      "league": "NHL",
+      "sport": "hockey",
+      "home_team": "Pittsburgh Penguins",
+      "away_team": "Tampa Bay Lightning",
+      "home_abbr": "PIT",
+      "away_abbr": "TB",
+      "pick_label": "TB +1.5",
+      "pick_team": "Tampa Bay Lightning",
+      "confidence": 74,
       "status": "pending",
       "home_score": null,
       "away_score": null
     }
   ],
   "stats": {
-    "total": 1537,
-    "wins": 861,
-    "losses": 676,
-    "pending": 9,
-    "win_pct": 56.0,
-    "current_streak": "W1",
+    "total": 1545,
+    "wins": 867,
+    "losses": 678,
+    "pending": 5,
+    "win_pct": 56.1,
+    "current_streak": "W5",
     "by_sport": {
       "basketball": {
-        "w": 114,
+        "w": 118,
         "l": 90
       },
       "baseball": {
@@ -28669,12 +28761,12 @@
         "l": 261
       },
       "hockey": {
-        "w": 125,
-        "l": 126
+        "w": 127,
+        "l": 127
       },
       "futbol": {
         "w": 341,
-        "l": 199
+        "l": 200
       }
     }
   }
