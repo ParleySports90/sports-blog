@@ -28694,7 +28694,8 @@
       "confidence": 60,
       "status": "lost",
       "home_score": 111,
-      "away_score": 120
+      "away_score": 120,
+      "ig_posted": true
     },
     {
       "id": "2026-12-15_NHL_Jackets_vs_Hurricanes",
