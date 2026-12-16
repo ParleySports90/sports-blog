@@ -28692,9 +28692,9 @@
       "pick_label": "POR +1.5",
       "pick_team": "Portland Trail Blazers",
       "confidence": 60,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "lost",
+      "home_score": 111,
+      "away_score": 120
     },
     {
       "id": "2026-12-15_NHL_Jackets_vs_Hurricanes",
@@ -28845,16 +28845,16 @@
     }
   ],
   "stats": {
-    "total": 1549,
+    "total": 1550,
     "wins": 869,
-    "losses": 680,
-    "pending": 7,
+    "losses": 681,
+    "pending": 6,
     "win_pct": 56.1,
-    "current_streak": "W2",
+    "current_streak": "W1",
     "by_sport": {
       "basketball": {
         "w": 119,
-        "l": 90
+        "l": 91
       },
       "baseball": {
         "w": 281,
