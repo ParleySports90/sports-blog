@@ -28675,9 +28675,10 @@
       "pick_label": "SA +4.5",
       "pick_team": "San Antonio Spurs",
       "confidence": 95,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 113,
+      "away_score": 117,
+      "ig_posted": true
     },
     {
       "id": "2026-12-15_NBA_Blazers_vs_Nuggets",
@@ -28707,9 +28708,10 @@
       "pick_label": "CAR +1.5",
       "pick_team": "Carolina Hurricanes",
       "confidence": 77,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 2,
+      "away_score": 8,
+      "ig_posted": true
     },
     {
       "id": "2026-12-15_NHL_Wild_vs_Leafs",
@@ -28723,9 +28725,10 @@
       "pick_label": "MIN -1.5",
       "pick_team": "Minnesota Wild",
       "confidence": 77,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "lost",
+      "home_score": 3,
+      "away_score": 2,
+      "ig_posted": true
     },
     {
       "id": "2026-12-15_NHL_Penguins_vs_Lightning",
@@ -28739,21 +28742,118 @@
       "pick_label": "TB +1.5",
       "pick_team": "Tampa Bay Lightning",
       "confidence": 74,
+      "status": "lost",
+      "home_score": 6,
+      "away_score": 2,
+      "ig_posted": true
+    },
+    {
+      "id": "2026-12-16_NBA_Celtics_vs_Wizards",
+      "date": "2026-12-16",
+      "league": "NBA",
+      "sport": "basketball",
+      "home_team": "Boston Celtics",
+      "away_team": "Washington Wizards",
+      "home_abbr": "BOS",
+      "away_abbr": "WSH",
+      "pick_label": "BOS -11.5",
+      "pick_team": "Boston Celtics",
+      "confidence": 95,
+      "status": "pending",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "id": "2026-12-16_NBA_Raptors_vs_Spurs",
+      "date": "2026-12-16",
+      "league": "NBA",
+      "sport": "basketball",
+      "home_team": "Toronto Raptors",
+      "away_team": "San Antonio Spurs",
+      "home_abbr": "TOR",
+      "away_abbr": "SA",
+      "pick_label": "SA ML",
+      "pick_team": "San Antonio Spurs",
+      "confidence": 95,
+      "status": "pending",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "id": "2026-12-16_NBA_Thunder_vs_Kings",
+      "date": "2026-12-16",
+      "league": "NBA",
+      "sport": "basketball",
+      "home_team": "Oklahoma City Thunder",
+      "away_team": "Sacramento Kings",
+      "home_abbr": "OKC",
+      "away_abbr": "SAC",
+      "pick_label": "OKC -14.5",
+      "pick_team": "Oklahoma City Thunder",
+      "confidence": 95,
+      "status": "pending",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "id": "2026-12-16_NHL_Ducks_vs_Canucks",
+      "date": "2026-12-16",
+      "league": "NHL",
+      "sport": "hockey",
+      "home_team": "Anaheim Ducks",
+      "away_team": "Vancouver Canucks",
+      "home_abbr": "ANA",
+      "away_abbr": "VAN",
+      "pick_label": "ANA -1.5",
+      "pick_team": "Anaheim Ducks",
+      "confidence": 75,
+      "status": "pending",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "id": "2026-12-16_NHL_Knights_vs_Sharks",
+      "date": "2026-12-16",
+      "league": "NHL",
+      "sport": "hockey",
+      "home_team": "Vegas Golden Knights",
+      "away_team": "San Jose Sharks",
+      "home_abbr": "VGK",
+      "away_abbr": "SJ",
+      "pick_label": "VGK -1.5",
+      "pick_team": "Vegas Golden Knights",
+      "confidence": 73,
+      "status": "pending",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "id": "2026-12-16_NHL_Flyers_vs_Rangers",
+      "date": "2026-12-16",
+      "league": "NHL",
+      "sport": "hockey",
+      "home_team": "Philadelphia Flyers",
+      "away_team": "New York Rangers",
+      "home_abbr": "PHI",
+      "away_abbr": "NYR",
+      "pick_label": "NYR -1.5",
+      "pick_team": "New York Rangers",
+      "confidence": 64,
       "status": "pending",
       "home_score": null,
       "away_score": null
     }
   ],
   "stats": {
-    "total": 1545,
-    "wins": 867,
-    "losses": 678,
-    "pending": 5,
+    "total": 1549,
+    "wins": 869,
+    "losses": 680,
+    "pending": 7,
     "win_pct": 56.1,
-    "current_streak": "W5",
+    "current_streak": "W2",
     "by_sport": {
       "basketball": {
-        "w": 118,
+        "w": 119,
         "l": 90
       },
       "baseball": {
@@ -28761,8 +28861,8 @@
         "l": 261
       },
       "hockey": {
-        "w": 127,
-        "l": 127
+        "w": 128,
+        "l": 129
       },
       "futbol": {
         "w": 341,
