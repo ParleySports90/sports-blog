@@ -28958,9 +28958,9 @@
       "pick_label": "AJA ML",
       "pick_team": "Ajax Amsterdam",
       "confidence": 85,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "lost",
+      "home_score": 1,
+      "away_score": 2
     },
     {
       "id": "2026-12-17_Conference League_Monaco_vs_Imps",
@@ -28974,9 +28974,9 @@
       "pick_label": "MON ML",
       "pick_team": "AS Monaco",
       "confidence": 85,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 6,
+      "away_score": 0
     },
     {
       "id": "2026-12-17_Conference League_Nordsjælland_vs_Kuopio",
@@ -28990,9 +28990,9 @@
       "pick_label": "FCN ML",
       "pick_team": "FC Nordsjælland",
       "confidence": 85,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 5,
+      "away_score": 1
     },
     {
       "id": "2026-12-17_Conference League_Twente_vs_Almaty",
@@ -29006,9 +29006,9 @@
       "pick_label": "TWE ML",
       "pick_team": "FC Twente",
       "confidence": 85,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 1,
+      "away_score": 0
     },
     {
       "id": "2026-12-17_Conference League_Zalgiris_vs_Freiburg",
@@ -29022,9 +29022,9 @@
       "pick_label": "SCF ML",
       "pick_team": "SC Freiburg",
       "confidence": 85,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 0,
+      "away_score": 3
     },
     {
       "id": "2026-12-17_Conference League_Belgrade_vs_Trabzonspor",
@@ -29038,9 +29038,9 @@
       "pick_label": "TRAB ML",
       "pick_team": "Trabzonspor",
       "confidence": 85,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "lost",
+      "home_score": 2,
+      "away_score": 1
     },
     {
       "id": "2026-12-17_Conference League_Atalanta_vs_AIF",
@@ -29054,9 +29054,9 @@
       "pick_label": "ATA ML",
       "pick_team": "Atalanta",
       "confidence": 78,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 4,
+      "away_score": 0
     },
     {
       "id": "2026-12-17_Conference League_Luka_vs_FC",
@@ -29070,9 +29070,9 @@
       "pick_label": "BBL ML",
       "pick_team": "Borac Banja Luka",
       "confidence": 78,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "lost",
+      "home_score": 0,
+      "away_score": 6
     },
     {
       "id": "2026-12-17_Conference League_Lugano_vs_Sint-Truidense",
@@ -29086,9 +29086,9 @@
       "pick_label": "STVV ML",
       "pick_team": "Sint-Truidense",
       "confidence": 78,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "lost",
+      "home_score": 2,
+      "away_score": 0
     },
     {
       "id": "2026-12-17_Conference League_D'Escaldes_vs_AGF",
@@ -29102,9 +29102,9 @@
       "pick_label": "AGF ML",
       "pick_team": "AGF",
       "confidence": 78,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "push",
+      "home_score": 0,
+      "away_score": 0
     },
     {
       "id": "2026-12-17_Conference League_Gent_vs_Brann",
@@ -29118,9 +29118,9 @@
       "pick_label": "SKBR ML",
       "pick_team": "SK Brann",
       "confidence": 78,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "lost",
+      "home_score": 2,
+      "away_score": 0
     },
     {
       "id": "2026-12-17_Conference League_Craiova_vs_København",
@@ -29134,17 +29134,17 @@
       "pick_label": "CRA ML",
       "pick_team": "Universitatea Craiova",
       "confidence": 78,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "lost",
+      "home_score": 0,
+      "away_score": 3
     }
   ],
   "stats": {
-    "total": 1556,
-    "wins": 871,
-    "losses": 685,
-    "pending": 18,
-    "win_pct": 56.0,
+    "total": 1567,
+    "wins": 876,
+    "losses": 691,
+    "pending": 6,
+    "win_pct": 55.9,
     "current_streak": "L1",
     "by_sport": {
       "basketball": {
@@ -29160,8 +29160,8 @@
         "l": 131
       },
       "futbol": {
-        "w": 341,
-        "l": 200
+        "w": 346,
+        "l": 206
       }
     }
   }
