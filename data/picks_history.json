@@ -28760,9 +28760,9 @@
       "pick_label": "BOS -11.5",
       "pick_team": "Boston Celtics",
       "confidence": 95,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "lost",
+      "home_score": 119,
+      "away_score": 114
     },
     {
       "id": "2026-12-16_NBA_Raptors_vs_Spurs",
@@ -29134,16 +29134,16 @@
     }
   ],
   "stats": {
-    "total": 1550,
+    "total": 1551,
     "wins": 869,
-    "losses": 681,
-    "pending": 24,
-    "win_pct": 56.1,
-    "current_streak": "W1",
+    "losses": 682,
+    "pending": 23,
+    "win_pct": 56.0,
+    "current_streak": "L1",
     "by_sport": {
       "basketball": {
         "w": 119,
-        "l": 91
+        "l": 92
       },
       "baseball": {
         "w": 281,
