@@ -28776,9 +28776,9 @@
       "pick_label": "SA ML",
       "pick_team": "San Antonio Spurs",
       "confidence": 95,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 93,
+      "away_score": 106
     },
     {
       "id": "2026-12-16_NBA_Thunder_vs_Kings",
@@ -28792,9 +28792,9 @@
       "pick_label": "OKC -14.5",
       "pick_team": "Oklahoma City Thunder",
       "confidence": 95,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "lost",
+      "home_score": 113,
+      "away_score": 102
     },
     {
       "id": "2026-12-16_NHL_Ducks_vs_Canucks",
@@ -28808,9 +28808,9 @@
       "pick_label": "ANA -1.5",
       "pick_team": "Anaheim Ducks",
       "confidence": 75,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 4,
+      "away_score": 2
     },
     {
       "id": "2026-12-16_NHL_Knights_vs_Sharks",
@@ -28824,9 +28824,9 @@
       "pick_label": "VGK -1.5",
       "pick_team": "Vegas Golden Knights",
       "confidence": 73,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "lost",
+      "home_score": 3,
+      "away_score": 4
     },
     {
       "id": "2026-12-16_NHL_Flyers_vs_Rangers",
@@ -28840,9 +28840,9 @@
       "pick_label": "NYR -1.5",
       "pick_team": "New York Rangers",
       "confidence": 64,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "lost",
+      "home_score": 4,
+      "away_score": 2
     },
     {
       "id": "2026-12-17_NBA_Pacers_vs_Blazers",
@@ -29134,24 +29134,24 @@
     }
   ],
   "stats": {
-    "total": 1551,
-    "wins": 869,
-    "losses": 682,
-    "pending": 23,
+    "total": 1556,
+    "wins": 871,
+    "losses": 685,
+    "pending": 18,
     "win_pct": 56.0,
     "current_streak": "L1",
     "by_sport": {
       "basketball": {
-        "w": 119,
-        "l": 92
+        "w": 120,
+        "l": 93
       },
       "baseball": {
         "w": 281,
         "l": 261
       },
       "hockey": {
-        "w": 128,
-        "l": 129
+        "w": 129,
+        "l": 131
       },
       "futbol": {
         "w": 341,
