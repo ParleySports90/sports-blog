@@ -28762,7 +28762,8 @@
       "confidence": 95,
       "status": "lost",
       "home_score": 119,
-      "away_score": 114
+      "away_score": 114,
+      "ig_posted": true
     },
     {
       "id": "2026-12-16_NBA_Raptors_vs_Spurs",
@@ -28778,7 +28779,8 @@
       "confidence": 95,
       "status": "won",
       "home_score": 93,
-      "away_score": 106
+      "away_score": 106,
+      "ig_posted": true
     },
     {
       "id": "2026-12-16_NBA_Thunder_vs_Kings",
@@ -28794,7 +28796,8 @@
       "confidence": 95,
       "status": "lost",
       "home_score": 113,
-      "away_score": 102
+      "away_score": 102,
+      "ig_posted": true
     },
     {
       "id": "2026-12-16_NHL_Ducks_vs_Canucks",
@@ -28810,7 +28813,8 @@
       "confidence": 75,
       "status": "won",
       "home_score": 4,
-      "away_score": 2
+      "away_score": 2,
+      "ig_posted": true
     },
     {
       "id": "2026-12-16_NHL_Knights_vs_Sharks",
@@ -28826,7 +28830,8 @@
       "confidence": 73,
       "status": "lost",
       "home_score": 3,
-      "away_score": 4
+      "away_score": 4,
+      "ig_posted": true
     },
     {
       "id": "2026-12-16_NHL_Flyers_vs_Rangers",
@@ -28842,7 +28847,8 @@
       "confidence": 64,
       "status": "lost",
       "home_score": 4,
-      "away_score": 2
+      "away_score": 2,
+      "ig_posted": true
     },
     {
       "id": "2026-12-17_NBA_Pacers_vs_Blazers",
