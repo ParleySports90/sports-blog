@@ -29263,9 +29263,9 @@
       "pick_label": "LAZ ML",
       "pick_team": "Lazio",
       "confidence": 85,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 2,
+      "away_score": 6
     },
     {
       "id": "2026-12-18_Serie A_Lecce_vs_Internazionale",
@@ -29317,12 +29317,12 @@
     }
   ],
   "stats": {
-    "total": 1573,
-    "wins": 880,
+    "total": 1574,
+    "wins": 881,
     "losses": 693,
-    "pending": 10,
-    "win_pct": 55.9,
-    "current_streak": "W3",
+    "pending": 9,
+    "win_pct": 56.0,
+    "current_streak": "W4",
     "by_sport": {
       "basketball": {
         "w": 123,
@@ -29337,7 +29337,7 @@
         "l": 133
       },
       "futbol": {
-        "w": 346,
+        "w": 347,
         "l": 206
       }
     }
