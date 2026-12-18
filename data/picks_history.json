@@ -29215,9 +29215,9 @@
       "pick_label": "OTT -1.5",
       "pick_team": "Ottawa Senators",
       "confidence": 75,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "lost",
+      "home_score": 1,
+      "away_score": 5
     },
     {
       "id": "2026-12-18_NHL_Wild_vs_Ducks",
@@ -29279,9 +29279,9 @@
       "pick_label": "INT ML",
       "pick_team": "Internazionale",
       "confidence": 85,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 1,
+      "away_score": 5
     },
     {
       "id": "2026-12-18_Bundesliga_Munich_vs_Bremen",
@@ -29295,9 +29295,9 @@
       "pick_label": "MUN ML",
       "pick_team": "Bayern Munich",
       "confidence": 71,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 2,
+      "away_score": 0
     },
     {
       "id": "2026-12-18_NHL_Knights_vs_Islanders",
@@ -29317,12 +29317,12 @@
     }
   ],
   "stats": {
-    "total": 1574,
-    "wins": 881,
-    "losses": 693,
-    "pending": 9,
+    "total": 1577,
+    "wins": 883,
+    "losses": 694,
+    "pending": 6,
     "win_pct": 56.0,
-    "current_streak": "W4",
+    "current_streak": "L1",
     "by_sport": {
       "basketball": {
         "w": 123,
@@ -29334,10 +29334,10 @@
       },
       "hockey": {
         "w": 130,
-        "l": 133
+        "l": 134
       },
       "futbol": {
-        "w": 347,
+        "w": 349,
         "l": 206
       }
     }
