@@ -29417,9 +29417,9 @@
       "pick_label": "FLA -1.5",
       "pick_team": "Florida Panthers",
       "confidence": 72,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 4,
+      "away_score": 1
     },
     {
       "id": "2026-12-19_La Liga_Barcelona_vs_Sociedad",
@@ -29433,9 +29433,9 @@
       "pick_label": "BAR ML",
       "pick_team": "Barcelona",
       "confidence": 85,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 3,
+      "away_score": 0
     },
     {
       "id": "2026-12-19_Premier League_United_vs_Fulham",
@@ -29481,9 +29481,9 @@
       "pick_label": "ROMA ML",
       "pick_team": "AS Roma",
       "confidence": 78,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "lost",
+      "home_score": 0,
+      "away_score": 3
     },
     {
       "id": "2026-12-19_Bundesliga_Augsburg_vs_07",
@@ -29612,15 +29612,31 @@
       "status": "push",
       "home_score": 1,
       "away_score": 1
+    },
+    {
+      "id": "2026-12-19_NHL_Wild_vs_Canadiens",
+      "date": "2026-12-19",
+      "league": "NHL",
+      "sport": "hockey",
+      "home_team": "Minnesota Wild",
+      "away_team": "Montreal Canadiens",
+      "home_abbr": "MIN",
+      "away_abbr": "MTL",
+      "pick_label": "MIN -1.5",
+      "pick_team": "Minnesota Wild",
+      "confidence": 68,
+      "status": "pending",
+      "home_score": null,
+      "away_score": null
     }
   ],
   "stats": {
-    "total": 1590,
-    "wins": 892,
-    "losses": 698,
-    "pending": 8,
+    "total": 1593,
+    "wins": 894,
+    "losses": 699,
+    "pending": 6,
     "win_pct": 56.1,
-    "current_streak": "W3",
+    "current_streak": "W4",
     "by_sport": {
       "basketball": {
         "w": 125,
@@ -29631,12 +29647,12 @@
         "l": 261
       },
       "hockey": {
-        "w": 131,
+        "w": 132,
         "l": 136
       },
       "futbol": {
-        "w": 355,
-        "l": 207
+        "w": 356,
+        "l": 208
       }
     }
   }
