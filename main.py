@@ -14,6 +14,7 @@ Uso:
     python main.py ig-publish     - Publica el Pick del Dia en Instagram automaticamente
     python main.py ig-poll        - Publica encuesta del partido mas importante del dia
     python main.py ig-reel        - Genera y publica Reel educativo semanal
+    python main.py tiktok-publish - Publica los picks del dia en TikTok via Buffer
     python main.py telegram       - Genera y envia pronosticos a Telegram
     python main.py telegram-setup - Guia interactiva para configurar el bot
 """
@@ -163,6 +164,18 @@ def cmd_ig_stats():
         sys.exit(1)
 
 
+def cmd_tiktok_publish():
+    """Publica los picks del dia en TikTok via Buffer (apagado sin TIKTOK_PUBLICAR=1)."""
+    from tiktok_publisher import publish_tiktok
+    print("[*] Publicando picks del dia en TikTok...")
+    predictions = fetch_all_predictions(
+        min_picks=config.MIN_PICKS_PER_SPORT,
+        confidence_threshold=config.CONFIDENCE_THRESHOLD,
+    )
+    if not publish_tiktok(predictions):
+        sys.exit(1)
+
+
 def cmd_scores():
     """Solo obtiene resultados y regenera."""
     scores = fetch_all_scores()
@@ -297,6 +310,8 @@ def main():
         cmd_ig_poll()
     elif command == "ig-result":
         cmd_ig_result()
+    elif command == "tiktok-publish":
+        cmd_tiktok_publish()
     elif command == "ig-stats":
         cmd_ig_stats()
     elif command == "telegram":
