@@ -29167,9 +29167,9 @@
       "pick_label": "BOS -13.5",
       "pick_team": "Boston Celtics",
       "confidence": 95,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 144,
+      "away_score": 129
     },
     {
       "id": "2026-12-18_NBA_Heat_vs_Clippers",
@@ -29183,9 +29183,9 @@
       "pick_label": "MIA -10.5",
       "pick_team": "Miami Heat",
       "confidence": 95,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 117,
+      "away_score": 106
     },
     {
       "id": "2026-12-18_NBA_Spurs_vs_Bulls",
@@ -29199,9 +29199,9 @@
       "pick_label": "SA -13.5",
       "pick_team": "San Antonio Spurs",
       "confidence": 91,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "lost",
+      "home_score": 107,
+      "away_score": 111
     },
     {
       "id": "2026-12-18_NHL_Senators_vs_Blackhawks",
@@ -29231,9 +29231,9 @@
       "pick_label": "MIN -1.5",
       "pick_team": "Minnesota Wild",
       "confidence": 75,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "lost",
+      "home_score": 3,
+      "away_score": 2
     },
     {
       "id": "2026-12-18_NHL_Avalanche_vs_Hurricanes",
@@ -29247,9 +29247,9 @@
       "pick_label": "CAR 1.5",
       "pick_team": "Carolina Hurricanes",
       "confidence": 66,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 3,
+      "away_score": 4
     },
     {
       "id": "2026-12-18_Serie A_Frosinone_vs_Lazio",
@@ -29311,9 +29311,9 @@
       "pick_label": "VGK -1.5",
       "pick_team": "Vegas Golden Knights",
       "confidence": 64,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "lost",
+      "home_score": 2,
+      "away_score": 3
     },
     {
       "id": "2026-12-19_NBA_Hornets_vs_Blazers",
@@ -29605,24 +29605,24 @@
     }
   ],
   "stats": {
-    "total": 1577,
-    "wins": 883,
-    "losses": 694,
-    "pending": 24,
+    "total": 1583,
+    "wins": 886,
+    "losses": 697,
+    "pending": 18,
     "win_pct": 56.0,
-    "current_streak": "L1",
+    "current_streak": "W2",
     "by_sport": {
       "basketball": {
-        "w": 123,
-        "l": 93
+        "w": 125,
+        "l": 94
       },
       "baseball": {
         "w": 281,
         "l": 261
       },
       "hockey": {
-        "w": 130,
-        "l": 134
+        "w": 131,
+        "l": 136
       },
       "futbol": {
         "w": 349,
