@@ -29449,9 +29449,9 @@
       "pick_label": "LEE ML",
       "pick_team": "Leeds United",
       "confidence": 85,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 3,
+      "away_score": 0
     },
     {
       "id": "2026-12-19_Bundesliga_Leverkusen_vs_Frankfurt",
@@ -29465,9 +29465,9 @@
       "pick_label": "B04 ML",
       "pick_team": "Bayer Leverkusen",
       "confidence": 85,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 4,
+      "away_score": 1
     },
     {
       "id": "2026-12-19_Serie A_Roma_vs_Juventus",
@@ -29497,9 +29497,9 @@
       "pick_label": "FCA ML",
       "pick_team": "FC Augsburg",
       "confidence": 71,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 3,
+      "away_score": 2
     },
     {
       "id": "2026-12-19_Bundesliga_Leipzig_vs_Dortmund",
@@ -29529,9 +29529,9 @@
       "pick_label": "MNC ML",
       "pick_team": "Manchester City",
       "confidence": 68,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 2,
+      "away_score": 1
     },
     {
       "id": "2026-12-19_Premier League_Liverpool_vs_Hotspur",
@@ -29577,9 +29577,9 @@
       "pick_label": "M05 ML",
       "pick_team": "Mainz",
       "confidence": 60,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "push",
+      "home_score": 2,
+      "away_score": 2
     },
     {
       "id": "2026-12-19_Bundesliga_Elversberg_vs_SV",
@@ -29593,9 +29593,9 @@
       "pick_label": "ELV ML",
       "pick_team": "SV Elversberg",
       "confidence": 60,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "push",
+      "home_score": 1,
+      "away_score": 1
     },
     {
       "id": "2026-12-19_Premier League_Bournemouth_vs_City",
@@ -29609,18 +29609,18 @@
       "pick_label": "BOU ML",
       "pick_team": "AFC Bournemouth",
       "confidence": 59,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "push",
+      "home_score": 1,
+      "away_score": 1
     }
   ],
   "stats": {
-    "total": 1583,
-    "wins": 886,
+    "total": 1587,
+    "wins": 890,
     "losses": 697,
-    "pending": 18,
-    "win_pct": 56.0,
-    "current_streak": "W2",
+    "pending": 11,
+    "win_pct": 56.1,
+    "current_streak": "W6",
     "by_sport": {
       "basketball": {
         "w": 125,
@@ -29635,7 +29635,7 @@
         "l": 136
       },
       "futbol": {
-        "w": 349,
+        "w": 353,
         "l": 206
       }
     }
