@@ -29169,7 +29169,8 @@
       "confidence": 95,
       "status": "won",
       "home_score": 144,
-      "away_score": 129
+      "away_score": 129,
+      "ig_posted": true
     },
     {
       "id": "2026-12-18_NBA_Heat_vs_Clippers",
@@ -29185,7 +29186,8 @@
       "confidence": 95,
       "status": "won",
       "home_score": 117,
-      "away_score": 106
+      "away_score": 106,
+      "ig_posted": true
     },
     {
       "id": "2026-12-18_NBA_Spurs_vs_Bulls",
@@ -29201,7 +29203,8 @@
       "confidence": 91,
       "status": "lost",
       "home_score": 107,
-      "away_score": 111
+      "away_score": 111,
+      "ig_posted": true
     },
     {
       "id": "2026-12-18_NHL_Senators_vs_Blackhawks",
@@ -29217,7 +29220,8 @@
       "confidence": 75,
       "status": "lost",
       "home_score": 1,
-      "away_score": 5
+      "away_score": 5,
+      "ig_posted": true
     },
     {
       "id": "2026-12-18_NHL_Wild_vs_Ducks",
@@ -29233,7 +29237,8 @@
       "confidence": 75,
       "status": "lost",
       "home_score": 3,
-      "away_score": 2
+      "away_score": 2,
+      "ig_posted": true
     },
     {
       "id": "2026-12-18_NHL_Avalanche_vs_Hurricanes",
@@ -29249,7 +29254,8 @@
       "confidence": 66,
       "status": "won",
       "home_score": 3,
-      "away_score": 4
+      "away_score": 4,
+      "ig_posted": true
     },
     {
       "id": "2026-12-18_Serie A_Frosinone_vs_Lazio",
@@ -29265,7 +29271,8 @@
       "confidence": 85,
       "status": "won",
       "home_score": 2,
-      "away_score": 6
+      "away_score": 6,
+      "ig_posted": true
     },
     {
       "id": "2026-12-18_Serie A_Lecce_vs_Internazionale",
@@ -29281,7 +29288,8 @@
       "confidence": 85,
       "status": "won",
       "home_score": 1,
-      "away_score": 5
+      "away_score": 5,
+      "ig_posted": true
     },
     {
       "id": "2026-12-18_Bundesliga_Munich_vs_Bremen",
@@ -29297,7 +29305,8 @@
       "confidence": 71,
       "status": "won",
       "home_score": 2,
-      "away_score": 0
+      "away_score": 0,
+      "ig_posted": true
     },
     {
       "id": "2026-12-18_NHL_Knights_vs_Islanders",
@@ -29313,7 +29322,8 @@
       "confidence": 64,
       "status": "lost",
       "home_score": 2,
-      "away_score": 3
+      "away_score": 3,
+      "ig_posted": true
     },
     {
       "id": "2026-12-19_NBA_Hornets_vs_Blazers",
