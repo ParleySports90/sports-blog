@@ -29513,9 +29513,9 @@
       "pick_label": "DOR ML",
       "pick_team": "Borussia Dortmund",
       "confidence": 71,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "lost",
+      "home_score": 2,
+      "away_score": 0
     },
     {
       "id": "2026-12-19_Premier League_City_vs_City",
@@ -29545,9 +29545,9 @@
       "pick_label": "LIV ML",
       "pick_team": "Liverpool",
       "confidence": 68,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 2,
+      "away_score": 1
     },
     {
       "id": "2026-12-19_La Liga_Osasuna_vs_Villarreal",
@@ -29561,9 +29561,9 @@
       "pick_label": "VIL ML",
       "pick_team": "Villarreal",
       "confidence": 67,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 1,
+      "away_score": 3
     },
     {
       "id": "2026-12-19_Bundesliga_Mainz_vs_Cologne",
@@ -29615,12 +29615,12 @@
     }
   ],
   "stats": {
-    "total": 1587,
-    "wins": 890,
-    "losses": 697,
-    "pending": 11,
+    "total": 1590,
+    "wins": 892,
+    "losses": 698,
+    "pending": 8,
     "win_pct": 56.1,
-    "current_streak": "W6",
+    "current_streak": "W3",
     "by_sport": {
       "basketball": {
         "w": 125,
@@ -29635,8 +29635,8 @@
         "l": 136
       },
       "futbol": {
-        "w": 353,
-        "l": 206
+        "w": 355,
+        "l": 207
       }
     }
   }
