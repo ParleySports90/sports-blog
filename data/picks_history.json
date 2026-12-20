@@ -29753,9 +29753,9 @@
       "pick_label": "ATM ML",
       "pick_team": "Atlético Madrid",
       "confidence": 85,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 0,
+      "away_score": 2
     },
     {
       "id": "2026-12-20_La Liga_Deportivo_vs_Madrid",
@@ -29785,9 +29785,9 @@
       "pick_label": "BHA ML",
       "pick_team": "Brighton & Hove Albion",
       "confidence": 85,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 4,
+      "away_score": 0
     },
     {
       "id": "2026-12-20_Premier League_Arsenal_vs_United",
@@ -29833,9 +29833,9 @@
       "pick_label": "SCF ML",
       "pick_team": "SC Freiburg",
       "confidence": 82,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 2,
+      "away_score": 1
     },
     {
       "id": "2026-12-20_Serie A_Fiorentina_vs_Bologna",
@@ -29897,9 +29897,9 @@
       "pick_label": "MON ML",
       "pick_team": "Monza",
       "confidence": 68,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 1,
+      "away_score": 2
     },
     {
       "id": "2026-12-20_Bundesliga_04_vs_Mönchengladbach",
@@ -29929,9 +29929,9 @@
       "pick_label": "OTT ML",
       "pick_team": "Ottawa Senators",
       "confidence": 75,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 2,
+      "away_score": 5
     },
     {
       "id": "2026-12-20_Premier League_Forest_vs_Everton",
@@ -29945,9 +29945,9 @@
       "pick_label": "EVE ML",
       "pick_team": "Everton",
       "confidence": 59,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "lost",
+      "home_score": 2,
+      "away_score": 1
     },
     {
       "id": "2026-12-20_Serie A_Torino_vs_Cagliari",
@@ -29961,18 +29961,66 @@
       "pick_label": "CAG ML",
       "pick_team": "Cagliari",
       "confidence": 59,
+      "status": "lost",
+      "home_score": 1,
+      "away_score": 0
+    },
+    {
+      "id": "2026-12-20_NHL_Avalanche_vs_Kraken",
+      "date": "2026-12-20",
+      "league": "NHL",
+      "sport": "hockey",
+      "home_team": "Colorado Avalanche",
+      "away_team": "Seattle Kraken",
+      "home_abbr": "COL",
+      "away_abbr": "SEA",
+      "pick_label": "COL -1.5",
+      "pick_team": "Colorado Avalanche",
+      "confidence": 66,
+      "status": "pending",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "id": "2026-12-20_Serie A_Atalanta_vs_Napoli",
+      "date": "2026-12-20",
+      "league": "Serie A",
+      "sport": "futbol",
+      "home_team": "Atalanta",
+      "away_team": "Napoli",
+      "home_abbr": "ATA",
+      "away_abbr": "NAP",
+      "pick_label": "ATA ML",
+      "pick_team": "Atalanta",
+      "confidence": 59,
+      "status": "pending",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "id": "2026-12-20_La Liga_Getafe_vs_Levante",
+      "date": "2026-12-20",
+      "league": "La Liga",
+      "sport": "futbol",
+      "home_team": "Getafe",
+      "away_team": "Levante",
+      "home_abbr": "GET",
+      "away_abbr": "LEV",
+      "pick_label": "GET ML",
+      "pick_team": "Getafe",
+      "confidence": 58,
       "status": "pending",
       "home_score": null,
       "away_score": null
     }
   ],
   "stats": {
-    "total": 1601,
-    "wins": 901,
-    "losses": 700,
-    "pending": 19,
+    "total": 1608,
+    "wins": 906,
+    "losses": 702,
+    "pending": 15,
     "win_pct": 56.3,
-    "current_streak": "W11",
+    "current_streak": "W7",
     "by_sport": {
       "basketball": {
         "w": 128,
@@ -29983,12 +30031,12 @@
         "l": 261
       },
       "hockey": {
-        "w": 134,
+        "w": 135,
         "l": 137
       },
       "futbol": {
-        "w": 358,
-        "l": 208
+        "w": 362,
+        "l": 210
       }
     }
   }
