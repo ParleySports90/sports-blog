@@ -29769,9 +29769,9 @@
       "pick_label": "RMA ML",
       "pick_team": "Real Madrid",
       "confidence": 85,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 0,
+      "away_score": 3
     },
     {
       "id": "2026-12-20_Premier League_Albion_vs_Town",
@@ -29801,9 +29801,9 @@
       "pick_label": "ARS ML",
       "pick_team": "Arsenal",
       "confidence": 85,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 3,
+      "away_score": 2
     },
     {
       "id": "2026-12-20_Bundesliga_Berlin_vs_Hoffenheim",
@@ -29817,9 +29817,9 @@
       "pick_label": "TSG ML",
       "pick_team": "TSG Hoffenheim",
       "confidence": 85,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 1,
+      "away_score": 5
     },
     {
       "id": "2026-12-20_Bundesliga_Freiburg_vs_Stuttgart",
@@ -29865,9 +29865,9 @@
       "pick_label": "GEN ML",
       "pick_team": "Genoa",
       "confidence": 78,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "lost",
+      "home_score": 0,
+      "away_score": 2
     },
     {
       "id": "2026-12-20_La Liga_Alavés_vs_Elche",
@@ -29881,9 +29881,9 @@
       "pick_label": "ALA ML",
       "pick_team": "Alavés",
       "confidence": 76,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 2,
+      "away_score": 0
     },
     {
       "id": "2026-12-20_Serie A_Venezia_vs_Monza",
@@ -29913,9 +29913,9 @@
       "pick_label": "S04 ML",
       "pick_team": "Schalke 04",
       "confidence": 60,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 2,
+      "away_score": 1
     },
     {
       "id": "2026-12-20_NHL_Blackhawks_vs_Senators",
@@ -29993,9 +29993,9 @@
       "pick_label": "ATA ML",
       "pick_team": "Atalanta",
       "confidence": 59,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "push",
+      "home_score": 2,
+      "away_score": 2
     },
     {
       "id": "2026-12-20_La Liga_Getafe_vs_Levante",
@@ -30009,18 +30009,18 @@
       "pick_label": "GET ML",
       "pick_team": "Getafe",
       "confidence": 58,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 1,
+      "away_score": 0
     }
   ],
   "stats": {
-    "total": 1608,
-    "wins": 906,
-    "losses": 702,
-    "pending": 15,
-    "win_pct": 56.3,
-    "current_streak": "W7",
+    "total": 1615,
+    "wins": 912,
+    "losses": 703,
+    "pending": 7,
+    "win_pct": 56.5,
+    "current_streak": "W8",
     "by_sport": {
       "basketball": {
         "w": 128,
@@ -30035,8 +30035,8 @@
         "l": 137
       },
       "futbol": {
-        "w": 362,
-        "l": 210
+        "w": 368,
+        "l": 211
       }
     }
   }
