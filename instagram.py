@@ -9,6 +9,14 @@ from datetime import datetime
 OUTPUT_DIR = os.path.join(os.path.dirname(__file__), "output", "instagram")
 
 
+def _screenshot_png_y_jpg(page, out_path):
+    """Guarda la tarjeta en PNG (blog) y en JPG (Instagram solo acepta JPEG)."""
+    page.screenshot(path=out_path, full_page=True)
+    jpg_path = os.path.splitext(out_path)[0] + ".jpg"
+    page.screenshot(path=jpg_path, full_page=True, type="jpeg", quality=92)
+    return jpg_path
+
+
 def _logo_tag(url, cls="team-logo"):
     if not url:
         return ""
@@ -509,7 +517,7 @@ def generate_pick_del_dia_card(predictions, output_dir=OUTPUT_DIR):
         browser = pw.chromium.launch()
         page = browser.new_page(viewport={"width": 1080, "height": 1350})
         page.set_content(html, wait_until="networkidle")
-        page.screenshot(path=out_path, full_page=True)
+        _screenshot_png_y_jpg(page, out_path)
         browser.close()
 
     print(f"  [Instagram] Pick del Día: {out_path}")
@@ -927,7 +935,7 @@ def generate_poll_card(game, output_dir=OUTPUT_DIR):
         browser = pw.chromium.launch()
         page = browser.new_page(viewport={"width": 1080, "height": 1350})
         page.set_content(html, wait_until="networkidle")
-        page.screenshot(path=out_path, full_page=True)
+        _screenshot_png_y_jpg(page, out_path)
         browser.close()
 
     print(f"  [Instagram] Poll card: {out_path}")
@@ -956,7 +964,7 @@ def generate_results_card(results, stats, output_dir=OUTPUT_DIR):
         browser = pw.chromium.launch()
         page = browser.new_page(viewport={"width": 1080, "height": 1350})
         page.set_content(html, wait_until="networkidle")
-        page.screenshot(path=out_path, full_page=True)
+        _screenshot_png_y_jpg(page, out_path)
         browser.close()
 
     print(f"  [Instagram] Resultados card: {out_path}")
@@ -983,7 +991,7 @@ def generate_stats_card(tracking_data, output_dir=OUTPUT_DIR):
         browser = pw.chromium.launch()
         page = browser.new_page(viewport={"width": 1080, "height": 1350})
         page.set_content(html, wait_until="networkidle")
-        page.screenshot(path=out_path, full_page=True)
+        _screenshot_png_y_jpg(page, out_path)
         browser.close()
 
     print(f"  [Instagram] Stats card: {out_path}")

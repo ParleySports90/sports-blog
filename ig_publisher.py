@@ -8,8 +8,8 @@ import requests
 from datetime import datetime
 
 SITE_URL = "https://parleysports90.github.io/sports-blog"
-PICK_IMAGE_URL = f"{SITE_URL}/instagram/pick_del_dia.png"
-STATS_IMAGE_URL = f"{SITE_URL}/instagram/stats_card.png"
+PICK_IMAGE_URL = f"{SITE_URL}/instagram/pick_del_dia.jpg"
+STATS_IMAGE_URL = f"{SITE_URL}/instagram/stats_card.jpg"
 
 
 def _best_pick(predictions):
@@ -133,7 +133,7 @@ def publish_pick_del_dia(predictions):
     })
 
 
-POLL_IMAGE_URL = f"{SITE_URL}/instagram/poll.png"
+POLL_IMAGE_URL = f"{SITE_URL}/instagram/poll.jpg"
 
 
 def _best_game_for_poll(predictions):
@@ -254,7 +254,7 @@ Racha: {streak}
 
 #ParleySports #Resultados #PickDelDia #Pronosticos #Aciertos""".strip()
 
-    image_url = f"{SITE_URL}/instagram/resultados.png"
+    image_url = f"{SITE_URL}/instagram/resultados.jpg"
     print(f"  [IG] Publicando resultados: {day_wins}W-{day_losses}L")
 
     return _send_webhook(webhook_url, {

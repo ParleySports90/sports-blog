@@ -99,6 +99,17 @@ jobs:
           sleep 60
           python main.py ig-publish
 
+      - name: Publish Picks del Dia to TikTok
+        if: github.event_name == 'schedule' && github.event.schedule == '0 14 * * *'
+        continue-on-error: true
+        env:
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          BUFFER_ORG_ID: ${{ secrets.BUFFER_ORG_ID }}
+          BUFFER_CHANNEL_ID: ${{ secrets.BUFFER_CHANNEL_ID }}
+          TIKTOK_PUBLICAR: ${{ vars.TIKTOK_PUBLICAR }}
+        run: python main.py tiktok-publish
+
       - name: Publish Educational Reel to Instagram
         if: github.event_name == 'schedule' && github.event.schedule == '0 16 * * 3'
         continue-on-error: true
