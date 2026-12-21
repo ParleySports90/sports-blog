@@ -116,7 +116,10 @@ def publish_pick_del_dia(predictions):
     pick = best["pick"]
     sport_key = best["sport_key"]
     sport_data = best["sport_data"]
-    caption = _build_pick_caption(pick, sport_key, sport_data)
+    # Mismo texto que TikTok (sin "FIJO" ni #Apuestas), con los picks de la tarjeta "Picks del Dia"
+    from tiktok_publisher import top_picks, build_caption as build_picks_caption
+    picks = top_picks(predictions)
+    caption = build_picks_caption(picks) if picks else _build_pick_caption(pick, sport_key, sport_data)
 
     print(f"  [IG] Pick del Dia: {pick.get('pick_label')} — {pick.get('confidence')}%")
     print(f"  [IG] Enviando a Make.com...")
