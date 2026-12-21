@@ -30127,9 +30127,9 @@
       "pick_label": "WSH 1.5",
       "pick_team": "Washington Capitals",
       "confidence": 65,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 0,
+      "away_score": 3
     },
     {
       "id": "2026-12-21_NHL_Knights_vs_Hurricanes",
@@ -30178,15 +30178,31 @@
       "status": "pending",
       "home_score": null,
       "away_score": null
+    },
+    {
+      "id": "2026-12-21_NHL_Panthers_vs_Blues",
+      "date": "2026-12-21",
+      "league": "NHL",
+      "sport": "hockey",
+      "home_team": "Florida Panthers",
+      "away_team": "St. Louis Blues",
+      "home_abbr": "FLA",
+      "away_abbr": "STL",
+      "pick_label": "FLA -1.5",
+      "pick_team": "Florida Panthers",
+      "confidence": 60,
+      "status": "pending",
+      "home_score": null,
+      "away_score": null
     }
   ],
   "stats": {
-    "total": 1621,
-    "wins": 914,
+    "total": 1622,
+    "wins": 915,
     "losses": 707,
     "pending": 9,
     "win_pct": 56.4,
-    "current_streak": "L1",
+    "current_streak": "W1",
     "by_sport": {
       "basketball": {
         "w": 130,
@@ -30197,7 +30213,7 @@
         "l": 261
       },
       "hockey": {
-        "w": 135,
+        "w": 136,
         "l": 140
       },
       "futbol": {
