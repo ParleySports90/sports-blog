@@ -29977,9 +29977,9 @@
       "pick_label": "COL -1.5",
       "pick_team": "Colorado Avalanche",
       "confidence": 66,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "lost",
+      "home_score": 5,
+      "away_score": 4
     },
     {
       "id": "2026-12-20_Serie A_Atalanta_vs_Napoli",
@@ -30143,10 +30143,10 @@
     }
   ],
   "stats": {
-    "total": 1620,
+    "total": 1621,
     "wins": 914,
-    "losses": 706,
-    "pending": 10,
+    "losses": 707,
+    "pending": 9,
     "win_pct": 56.4,
     "current_streak": "L1",
     "by_sport": {
@@ -30160,7 +30160,7 @@
       },
       "hockey": {
         "w": 135,
-        "l": 139
+        "l": 140
       },
       "futbol": {
         "w": 368,
