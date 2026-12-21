@@ -75,8 +75,8 @@ def _texto_pick(p):
     return f"{corto} {linea}".upper().strip(), "HÁNDICAP"
 
 
-def build_html(picks):
-    """Tarjeta 'Picks del Dia' (modelo de PARLEYSPORTS90) en 1080x1920."""
+def build_html(picks, alto=1920):
+    """Tarjeta 'Picks del Dia' (modelo de PARLEYSPORTS90). alto=1920 para TikTok, 1350 para Instagram."""
     e = html.escape
     ahora = datetime.now(timezone(timedelta(hours=-4)))
     fecha = f"{MESES[ahora.month - 1]} {ahora.day}, {ahora.year}"
@@ -121,6 +121,14 @@ def build_html(picks):
     <div class="big">{media}<small>%</small></div>
     <div class="nota">dato informativo · no es una promesa de pago</div>"""
 
+    compacto = "" if alto >= 1920 else (
+        ".head{padding:40px 40px 30px}.head .gift{font-size:44px}.head h1{font-size:96px;margin-top:4px}"
+        ".head .sub{font-size:28px;margin-top:8px}.aviso{font-size:20px;padding:16px 20px}"
+        ".liga{font-size:36px;margin:30px 0 24px}.pick{padding:26px 34px;margin-bottom:20px}"
+        ".logo{flex-basis:96px;height:96px;font-size:38px}.eq{font-size:48px}.cuota b{font-size:60px}"
+        ".secc{font-size:32px;margin:18px 0 18px}.caja{padding:26px 30px}.caja .big{font-size:96px}"
+        ".disc,.legal{display:none}.pie{padding:26px 50px}"
+    )
     return f"""<!doctype html><html><head><meta charset="utf-8">
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Oswald:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -159,6 +167,7 @@ body{{width:1080px;height:1920px;background:#0b111c}}
 .fecha b{{display:block;font-family:Anton,sans-serif;font-size:34px;color:#f2c14e}}
 .fecha span{{font-size:22px;letter-spacing:3px;color:#9fb0cc}}
 .legal{{background:#0b111c;text-align:center;font-size:22px;letter-spacing:2px;color:#9fb0cc;padding:26px 20px}}
+{compacto}
 </style></head><body><div class="card">
 <div class="head"><div class="gift">🎯</div><h1>PICKS DEL DÍA</h1><div class="sub">{e(subtitulo)}</div></div>
 <div class="rainbow"></div>
@@ -193,13 +202,31 @@ def build_caption(picks):
     return texto
 
 
-def render(html_str, out_path):
+def render(html_str, out_path, alto=1920):
+    """Renderiza la tarjeta a 1080 x alto. Si el contenido no cabe, lo escala para que entre completo.
+    TikTok usa alto=1920; Instagram, alto=1350 (formato 4:5). Un .jpg sale en JPEG."""
     from playwright.sync_api import sync_playwright
     with sync_playwright() as pw:
         browser = pw.chromium.launch()
-        page = browser.new_page(viewport={"width": 1080, "height": 1920})
+        page = browser.new_page(viewport={"width": 1080, "height": alto})
         page.set_content(html_str, wait_until="networkidle")
-        page.locator(".card").screenshot(path=out_path)
+        page.evaluate(
+            """(alto) => {
+                const c = document.querySelector('.card');
+                document.body.style.height = alto + 'px';
+                document.body.style.overflow = 'hidden';
+                c.style.height = 'auto';
+                c.style.minHeight = alto + 'px';
+                const h = c.scrollHeight;
+                if (h > alto) {
+                    c.style.transformOrigin = 'top center';
+                    c.style.transform = 'scale(' + (alto / h) + ')';
+                }
+            }""",
+            alto,
+        )
+        extra = {"type": "jpeg", "quality": 92} if out_path.lower().endswith((".jpg", ".jpeg")) else {}
+        page.screenshot(path=out_path, clip={"x": 0, "y": 0, "width": 1080, "height": alto}, **extra)
         browser.close()
 
 

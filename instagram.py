@@ -517,8 +517,16 @@ def generate_pick_del_dia_card(predictions, output_dir=OUTPUT_DIR):
         browser = pw.chromium.launch()
         page = browser.new_page(viewport={"width": 1080, "height": 1350})
         page.set_content(html, wait_until="networkidle")
-        _screenshot_png_y_jpg(page, out_path)
+        page.screenshot(path=out_path, full_page=True)
         browser.close()
+
+    # Lo que se publica en Instagram: la tarjeta "Picks del Dia" (mismo diseno que TikTok) en 4:5 y JPG
+    from tiktok_publisher import top_picks, build_html as build_picks_html, render as render_picks
+    picks = top_picks(predictions)
+    if picks:
+        jpg_path = os.path.join(output_dir, "pick_del_dia.jpg")
+        render_picks(build_picks_html(picks, alto=1350), jpg_path, alto=1350)
+        print(f"  [Instagram] Picks del Dia (Instagram): {jpg_path}")
 
     print(f"  [Instagram] Pick del Día: {out_path}")
     return out_path
