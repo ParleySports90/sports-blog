@@ -40,7 +40,7 @@ def top_picks(predictions, n=3):
 
 def _nivel(conf):
     """Confianza % -> 1..5 puntos."""
-    return max(1, min(5, round((conf - 50) / 10)))
+    return max(1, min(5, int((conf - 50) // 10) + 1))
 
 
 def build_html(picks):
