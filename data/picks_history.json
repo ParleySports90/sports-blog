@@ -29641,9 +29641,9 @@
       "pick_label": "MIA -13.5",
       "pick_team": "Miami Heat",
       "confidence": 95,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "lost",
+      "home_score": 119,
+      "away_score": 107
     },
     {
       "id": "2026-12-20_NBA_Pelicans_vs_Spurs",
@@ -29673,9 +29673,9 @@
       "pick_label": "HOU 7.5",
       "pick_team": "Houston Rockets",
       "confidence": 82,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 108,
+      "away_score": 106
     },
     {
       "id": "2026-12-20_NHL_Senators_vs_Blackhawks",
@@ -29721,9 +29721,9 @@
       "pick_label": "TB 1.5",
       "pick_team": "Tampa Bay Lightning",
       "confidence": 73,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "lost",
+      "home_score": 4,
+      "away_score": 1
     },
     {
       "id": "2026-12-20_La Liga_Vallecano_vs_Málaga",
@@ -30012,19 +30012,147 @@
       "status": "won",
       "home_score": 1,
       "away_score": 0
+    },
+    {
+      "id": "2026-12-21_NBA_Nets_vs_Blazers",
+      "date": "2026-12-21",
+      "league": "NBA",
+      "sport": "basketball",
+      "home_team": "Brooklyn Nets",
+      "away_team": "Portland Trail Blazers",
+      "home_abbr": "BKN",
+      "away_abbr": "POR",
+      "pick_label": "POR ML",
+      "pick_team": "Portland Trail Blazers",
+      "confidence": 95,
+      "status": "pending",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "id": "2026-12-21_NBA_Pelicans_vs_Grizzlies",
+      "date": "2026-12-21",
+      "league": "NBA",
+      "sport": "basketball",
+      "home_team": "New Orleans Pelicans",
+      "away_team": "Memphis Grizzlies",
+      "home_abbr": "NO",
+      "away_abbr": "MEM",
+      "pick_label": "MEM ML",
+      "pick_team": "Memphis Grizzlies",
+      "confidence": 95,
+      "status": "pending",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "id": "2026-12-21_NBA_Spurs_vs_Bucks",
+      "date": "2026-12-21",
+      "league": "NBA",
+      "sport": "basketball",
+      "home_team": "San Antonio Spurs",
+      "away_team": "Milwaukee Bucks",
+      "home_abbr": "SA",
+      "away_abbr": "MIL",
+      "pick_label": "SA ML",
+      "pick_team": "San Antonio Spurs",
+      "confidence": 95,
+      "status": "pending",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "id": "2026-12-21_NHL_Canucks_vs_Mammoth",
+      "date": "2026-12-21",
+      "league": "NHL",
+      "sport": "hockey",
+      "home_team": "Vancouver Canucks",
+      "away_team": "Utah Mammoth",
+      "home_abbr": "VAN",
+      "away_abbr": "UTAH",
+      "pick_label": "UTAH 1.5",
+      "pick_team": "Utah Mammoth",
+      "confidence": 75,
+      "status": "pending",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "id": "2026-12-21_NHL_Leafs_vs_Capitals",
+      "date": "2026-12-21",
+      "league": "NHL",
+      "sport": "hockey",
+      "home_team": "Toronto Maple Leafs",
+      "away_team": "Washington Capitals",
+      "home_abbr": "TOR",
+      "away_abbr": "WSH",
+      "pick_label": "WSH 1.5",
+      "pick_team": "Washington Capitals",
+      "confidence": 65,
+      "status": "pending",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "id": "2026-12-21_NHL_Knights_vs_Hurricanes",
+      "date": "2026-12-21",
+      "league": "NHL",
+      "sport": "hockey",
+      "home_team": "Vegas Golden Knights",
+      "away_team": "Carolina Hurricanes",
+      "home_abbr": "VGK",
+      "away_abbr": "CAR",
+      "pick_label": "CAR 1.5",
+      "pick_team": "Carolina Hurricanes",
+      "confidence": 64,
+      "status": "pending",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "id": "2026-12-21_La Liga_Club_vs_Betis",
+      "date": "2026-12-21",
+      "league": "La Liga",
+      "sport": "futbol",
+      "home_team": "Athletic Club",
+      "away_team": "Real Betis",
+      "home_abbr": "ATH",
+      "away_abbr": "BET",
+      "pick_label": "BET ML",
+      "pick_team": "Real Betis",
+      "confidence": 76,
+      "status": "pending",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "id": "2026-12-21_Premier League_Chelsea_vs_Villa",
+      "date": "2026-12-21",
+      "league": "Premier League",
+      "sport": "futbol",
+      "home_team": "Chelsea",
+      "away_team": "Aston Villa",
+      "home_abbr": "CHE",
+      "away_abbr": "AVL",
+      "pick_label": "CHE ML",
+      "pick_team": "Chelsea",
+      "confidence": 68,
+      "status": "pending",
+      "home_score": null,
+      "away_score": null
     }
   ],
   "stats": {
-    "total": 1615,
-    "wins": 912,
-    "losses": 703,
-    "pending": 7,
-    "win_pct": 56.5,
-    "current_streak": "W8",
+    "total": 1618,
+    "wins": 913,
+    "losses": 705,
+    "pending": 12,
+    "win_pct": 56.4,
+    "current_streak": "L1",
     "by_sport": {
       "basketball": {
-        "w": 128,
-        "l": 94
+        "w": 129,
+        "l": 95
       },
       "baseball": {
         "w": 281,
@@ -30032,7 +30160,7 @@
       },
       "hockey": {
         "w": 135,
-        "l": 137
+        "l": 138
       },
       "futbol": {
         "w": 368,
