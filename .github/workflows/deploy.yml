@@ -13,6 +13,12 @@ on:
   push:
     branches: [master]
   workflow_dispatch:
+    inputs:
+      publicar:
+        description: 'Publicar ahora los Picks del Dia en Instagram y TikTok'
+        type: choice
+        options: ['no', 'picks']
+        default: 'no'
 
 permissions:
   contents: write
@@ -88,8 +94,22 @@ jobs:
           sleep 60
           python main.py ig-poll
 
+      - name: Revisar si los picks de hoy ya se publicaron
+        id: ya
+        if: (github.event_name == 'schedule' && github.event.schedule == '0 14 * * *') || (github.event_name == 'workflow_dispatch' && inputs.publicar == 'picks')
+        run: |
+          HOY=$(TZ=America/Caracas date +%F)
+          echo "hoy=$HOY" >> "$GITHUB_OUTPUT"
+          if [ -f data/picks_publicados.txt ] && grep -qx "$HOY" data/picks_publicados.txt; then
+            echo "Los picks de $HOY ya se publicaron; no se repiten."
+            echo "publicado=1" >> "$GITHUB_OUTPUT"
+          else
+            echo "publicado=0" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Publish Pick del Dia to Instagram
-        if: github.event_name == 'schedule' && github.event.schedule == '0 14 * * *'
+        id: ig_picks
+        if: steps.ya.outputs.publicado == '0'
         continue-on-error: true
         env:
           MAKE_WEBHOOK_URL: ${{ secrets.MAKE_WEBHOOK_URL }}
@@ -100,7 +120,8 @@ jobs:
           python main.py ig-publish
 
       - name: Publish Picks del Dia to TikTok
-        if: github.event_name == 'schedule' && github.event.schedule == '0 14 * * *'
+        id: tt_picks
+        if: steps.ya.outputs.publicado == '0'
         continue-on-error: true
         env:
           ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
@@ -132,10 +153,15 @@ jobs:
           sleep 60
           python main.py ig-stats
 
+      - name: Marcar los picks de hoy como publicados
+        if: steps.ig_picks.outcome == 'success' || steps.tt_picks.outcome == 'success'
+        run: echo "${{ steps.ya.outputs.hoy }}" >> data/picks_publicados.txt
+
       - name: Save picks history
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add data/picks_history.json
           [ -f data/odds_cache.json ] && git add data/odds_cache.json
+          [ -f data/picks_publicados.txt ] && git add data/picks_publicados.txt
           git diff --staged --quiet || (git commit -m "chore: update picks history [skip ci]" && git pull --rebase --autostash && git push)
