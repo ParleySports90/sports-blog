@@ -30111,9 +30111,9 @@
       "pick_label": "UTAH 1.5",
       "pick_team": "Utah Mammoth",
       "confidence": 75,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "lost",
+      "home_score": 5,
+      "away_score": 1
     },
     {
       "id": "2026-12-21_NHL_Leafs_vs_Capitals",
@@ -30143,9 +30143,9 @@
       "pick_label": "CAR 1.5",
       "pick_team": "Carolina Hurricanes",
       "confidence": 64,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "lost",
+      "home_score": 4,
+      "away_score": 1
     },
     {
       "id": "2026-12-21_La Liga_Club_vs_Betis",
@@ -30277,10 +30277,10 @@
     }
   ],
   "stats": {
-    "total": 1628,
+    "total": 1630,
     "wins": 917,
-    "losses": 711,
-    "pending": 8,
+    "losses": 713,
+    "pending": 6,
     "win_pct": 56.3,
     "current_streak": "L1",
     "by_sport": {
@@ -30294,7 +30294,7 @@
       },
       "hockey": {
         "w": 136,
-        "l": 141
+        "l": 143
       },
       "futbol": {
         "w": 368,
