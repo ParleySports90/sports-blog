@@ -30232,9 +30232,9 @@
       "pick_label": "TOR ML",
       "pick_team": "Toronto Raptors",
       "confidence": 58,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "lost",
+      "home_score": 109,
+      "away_score": 102
     },
     {
       "id": "2026-12-22_NHL_Wild_vs_Kings",
@@ -30334,16 +30334,16 @@
     }
   ],
   "stats": {
-    "total": 1630,
+    "total": 1631,
     "wins": 917,
-    "losses": 713,
-    "pending": 9,
-    "win_pct": 56.3,
-    "current_streak": "L1",
+    "losses": 714,
+    "pending": 8,
+    "win_pct": 56.2,
+    "current_streak": "L2",
     "by_sport": {
       "basketball": {
         "w": 132,
-        "l": 96
+        "l": 97
       },
       "baseball": {
         "w": 281,
