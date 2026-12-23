@@ -30218,7 +30218,8 @@
       "confidence": 72,
       "status": "lost",
       "home_score": 118,
-      "away_score": 128
+      "away_score": 128,
+      "ig_posted": true
     },
     {
       "id": "2026-12-22_NBA_Wizards_vs_Raptors",
@@ -30234,7 +30235,8 @@
       "confidence": 58,
       "status": "lost",
       "home_score": 109,
-      "away_score": 102
+      "away_score": 102,
+      "ig_posted": true
     },
     {
       "id": "2026-12-22_NHL_Wild_vs_Kings",
@@ -30250,7 +30252,8 @@
       "confidence": 75,
       "status": "lost",
       "home_score": 3,
-      "away_score": 9
+      "away_score": 9,
+      "ig_posted": true
     },
     {
       "id": "2026-12-22_NHL_Stars_vs_Flames",
@@ -30266,7 +30269,8 @@
       "confidence": 71,
       "status": "won",
       "home_score": 5,
-      "away_score": 2
+      "away_score": 2,
+      "ig_posted": true
     },
     {
       "id": "2026-12-22_NHL_Ducks_vs_Knights",
@@ -30282,7 +30286,8 @@
       "confidence": 71,
       "status": "lost",
       "home_score": 3,
-      "away_score": 1
+      "away_score": 1,
+      "ig_posted": true
     },
     {
       "id": "2026-12-23_NBA_Nets_vs_Spurs",
