@@ -29708,7 +29708,7 @@
       "pick_label": "OTT -1.5",
       "pick_team": "Ottawa Senators",
       "confidence": 75,
-      "status": "pending",
+      "status": "expired",
       "home_score": null,
       "away_score": null
     },
@@ -30333,9 +30333,9 @@
       "pick_label": "MIA ML",
       "pick_team": "Miami Heat",
       "confidence": 94,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "lost",
+      "home_score": 110,
+      "away_score": 143
     },
     {
       "id": "2026-12-23_NBA_Kings_vs_Mavericks",
@@ -30355,16 +30355,16 @@
     }
   ],
   "stats": {
-    "total": 1635,
+    "total": 1636,
     "wins": 918,
-    "losses": 717,
-    "pending": 5,
+    "losses": 718,
+    "pending": 3,
     "win_pct": 56.1,
-    "current_streak": "L3",
+    "current_streak": "L4",
     "by_sport": {
       "basketball": {
         "w": 132,
-        "l": 98
+        "l": 99
       },
       "baseball": {
         "w": 281,
