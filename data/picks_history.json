@@ -30301,9 +30301,9 @@
       "pick_label": "SA 11.5",
       "pick_team": "San Antonio Spurs",
       "confidence": 95,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 90,
+      "away_score": 94
     },
     {
       "id": "2026-12-23_NBA_Bucks_vs_Timberwolves",
@@ -30317,9 +30317,9 @@
       "pick_label": "MIN ML",
       "pick_team": "Minnesota Timberwolves",
       "confidence": 95,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 96,
+      "away_score": 104
     },
     {
       "id": "2026-12-23_NBA_Heat_vs_Bulls",
@@ -30349,21 +30349,21 @@
       "pick_label": "DAL 5.5",
       "pick_team": "Dallas Mavericks",
       "confidence": 95,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 111,
+      "away_score": 117
     }
   ],
   "stats": {
-    "total": 1636,
-    "wins": 918,
+    "total": 1639,
+    "wins": 921,
     "losses": 718,
-    "pending": 3,
-    "win_pct": 56.1,
-    "current_streak": "L4",
+    "pending": 0,
+    "win_pct": 56.2,
+    "current_streak": "W2",
     "by_sport": {
       "basketball": {
-        "w": 132,
+        "w": 135,
         "l": 99
       },
       "baseball": {
