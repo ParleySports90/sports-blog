@@ -30303,7 +30303,8 @@
       "confidence": 95,
       "status": "won",
       "home_score": 90,
-      "away_score": 94
+      "away_score": 94,
+      "ig_posted": true
     },
     {
       "id": "2026-12-23_NBA_Bucks_vs_Timberwolves",
@@ -30319,7 +30320,8 @@
       "confidence": 95,
       "status": "won",
       "home_score": 96,
-      "away_score": 104
+      "away_score": 104,
+      "ig_posted": true
     },
     {
       "id": "2026-12-23_NBA_Heat_vs_Bulls",
@@ -30335,7 +30337,8 @@
       "confidence": 94,
       "status": "lost",
       "home_score": 110,
-      "away_score": 143
+      "away_score": 143,
+      "ig_posted": true
     },
     {
       "id": "2026-12-23_NBA_Kings_vs_Mavericks",
@@ -30351,7 +30354,8 @@
       "confidence": 95,
       "status": "won",
       "home_score": 111,
-      "away_score": 117
+      "away_score": 117,
+      "ig_posted": true
     }
   ],
   "stats": {
