@@ -30369,9 +30369,9 @@
       "pick_label": "SA 5.5",
       "pick_team": "San Antonio Spurs",
       "confidence": 93,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 91,
+      "away_score": 93
     },
     {
       "id": "2026-12-25_NBA_Celtics_vs_Heat",
@@ -30404,18 +30404,34 @@
       "status": "pending",
       "home_score": null,
       "away_score": null
+    },
+    {
+      "id": "2026-12-25_NBA_Lakers_vs_76ers",
+      "date": "2026-12-25",
+      "league": "NBA",
+      "sport": "basketball",
+      "home_team": "Los Angeles Lakers",
+      "away_team": "Philadelphia 76ers",
+      "home_abbr": "LAL",
+      "away_abbr": "PHI",
+      "pick_label": "LAL -1.5",
+      "pick_team": "Los Angeles Lakers",
+      "confidence": 68,
+      "status": "pending",
+      "home_score": null,
+      "away_score": null
     }
   ],
   "stats": {
-    "total": 1639,
-    "wins": 921,
+    "total": 1640,
+    "wins": 922,
     "losses": 718,
     "pending": 3,
     "win_pct": 56.2,
-    "current_streak": "W2",
+    "current_streak": "W3",
     "by_sport": {
       "basketball": {
-        "w": 135,
+        "w": 136,
         "l": 99
       },
       "baseball": {
