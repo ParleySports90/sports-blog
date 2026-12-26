@@ -30401,9 +30401,9 @@
       "pick_label": "MIN -5.5",
       "pick_team": "Minnesota Timberwolves",
       "confidence": 70,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "lost",
+      "home_score": 107,
+      "away_score": 114
     },
     {
       "id": "2026-12-25_NBA_Lakers_vs_76ers",
@@ -30433,9 +30433,9 @@
       "pick_label": "GS 4.5",
       "pick_team": "Golden State Warriors",
       "confidence": 64,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "lost",
+      "home_score": 108,
+      "away_score": 116
     },
     {
       "id": "2026-12-26_NBA_Clippers_vs_Grizzlies",
@@ -30647,16 +30647,16 @@
     }
   ],
   "stats": {
-    "total": 1642,
+    "total": 1644,
     "wins": 923,
-    "losses": 719,
-    "pending": 15,
-    "win_pct": 56.2,
+    "losses": 721,
+    "pending": 13,
+    "win_pct": 56.1,
     "current_streak": "W2",
     "by_sport": {
       "basketball": {
         "w": 137,
-        "l": 100
+        "l": 102
       },
       "baseball": {
         "w": 281,
