@@ -30371,7 +30371,8 @@
       "confidence": 93,
       "status": "won",
       "home_score": 91,
-      "away_score": 93
+      "away_score": 93,
+      "ig_posted": true
     },
     {
       "id": "2026-12-25_NBA_Celtics_vs_Heat",
@@ -30387,7 +30388,8 @@
       "confidence": 72,
       "status": "won",
       "home_score": 131,
-      "away_score": 85
+      "away_score": 85,
+      "ig_posted": true
     },
     {
       "id": "2026-12-25_NBA_Timberwolves_vs_Thunder",
@@ -30403,7 +30405,8 @@
       "confidence": 70,
       "status": "lost",
       "home_score": 107,
-      "away_score": 114
+      "away_score": 114,
+      "ig_posted": true
     },
     {
       "id": "2026-12-25_NBA_Lakers_vs_76ers",
@@ -30419,7 +30422,8 @@
       "confidence": 68,
       "status": "lost",
       "home_score": 104,
-      "away_score": 126
+      "away_score": 126,
+      "ig_posted": true
     },
     {
       "id": "2026-12-25_NBA_Warriors_vs_Nuggets",
@@ -30435,7 +30439,8 @@
       "confidence": 64,
       "status": "lost",
       "home_score": 108,
-      "away_score": 116
+      "away_score": 116,
+      "ig_posted": true
     },
     {
       "id": "2026-12-26_NBA_Clippers_vs_Grizzlies",
@@ -30609,9 +30614,10 @@
       "pick_label": "LEE ML",
       "pick_team": "Leeds United",
       "confidence": 58,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "lost",
+      "home_score": 2,
+      "away_score": 0,
+      "ig_posted": true
     },
     {
       "id": "2026-12-26_Premier League_Everton_vs_Sunderland",
@@ -30647,12 +30653,12 @@
     }
   ],
   "stats": {
-    "total": 1644,
+    "total": 1645,
     "wins": 923,
-    "losses": 721,
-    "pending": 13,
+    "losses": 722,
+    "pending": 12,
     "win_pct": 56.1,
-    "current_streak": "W2",
+    "current_streak": "L1",
     "by_sport": {
       "basketball": {
         "w": 137,
@@ -30668,7 +30674,7 @@
       },
       "futbol": {
         "w": 368,
-        "l": 213
+        "l": 214
       }
     }
   }
