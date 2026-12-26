@@ -30470,9 +30470,9 @@
       "pick_label": "ATL -4.5",
       "pick_team": "Atlanta Hawks",
       "confidence": 90,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "lost",
+      "home_score": 107,
+      "away_score": 111
     },
     {
       "id": "2026-12-26_NBA_Wizards_vs_Blazers",
@@ -30486,9 +30486,9 @@
       "pick_label": "POR 5.5",
       "pick_team": "Portland Trail Blazers",
       "confidence": 80,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "lost",
+      "home_score": 123,
+      "away_score": 113
     },
     {
       "id": "2026-12-26_NHL_Hurricanes_vs_Penguins",
@@ -30598,9 +30598,9 @@
       "pick_label": "MNC ML",
       "pick_team": "Manchester City",
       "confidence": 67,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 1,
+      "away_score": 2
     },
     {
       "id": "2026-12-26_Premier League_Villa_vs_United",
@@ -30650,19 +30650,51 @@
       "status": "lost",
       "home_score": 1,
       "away_score": 0
+    },
+    {
+      "id": "2026-12-26_NBA_Jazz_vs_Pacers",
+      "date": "2026-12-26",
+      "league": "NBA",
+      "sport": "basketball",
+      "home_team": "Utah Jazz",
+      "away_team": "Indiana Pacers",
+      "home_abbr": "UTAH",
+      "away_abbr": "IND",
+      "pick_label": "IND ML",
+      "pick_team": "Indiana Pacers",
+      "confidence": 79,
+      "status": "pending",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "id": "2026-12-26_NBA_Bulls_vs_Pistons",
+      "date": "2026-12-26",
+      "league": "NBA",
+      "sport": "basketball",
+      "home_team": "Chicago Bulls",
+      "away_team": "Detroit Pistons",
+      "home_abbr": "CHI",
+      "away_abbr": "DET",
+      "pick_label": "DET 4.5",
+      "pick_team": "Detroit Pistons",
+      "confidence": 74,
+      "status": "pending",
+      "home_score": null,
+      "away_score": null
     }
   ],
   "stats": {
-    "total": 1648,
-    "wins": 924,
-    "losses": 724,
-    "pending": 7,
-    "win_pct": 56.1,
-    "current_streak": "W1",
+    "total": 1651,
+    "wins": 925,
+    "losses": 726,
+    "pending": 6,
+    "win_pct": 56.0,
+    "current_streak": "L2",
     "by_sport": {
       "basketball": {
         "w": 137,
-        "l": 102
+        "l": 104
       },
       "baseball": {
         "w": 281,
@@ -30673,7 +30705,7 @@
         "l": 145
       },
       "futbol": {
-        "w": 369,
+        "w": 370,
         "l": 216
       }
     }
