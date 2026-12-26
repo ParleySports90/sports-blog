@@ -30582,9 +30582,9 @@
       "pick_label": "LIV ML",
       "pick_team": "Liverpool",
       "confidence": 67,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "push",
+      "home_score": 1,
+      "away_score": 1
     },
     {
       "id": "2026-12-26_Premier League_United_vs_City",
@@ -30656,7 +30656,7 @@
     "total": 1648,
     "wins": 924,
     "losses": 724,
-    "pending": 8,
+    "pending": 7,
     "win_pct": 56.1,
     "current_streak": "W1",
     "by_sport": {
