@@ -30550,9 +30550,9 @@
       "pick_label": "BHA ML",
       "pick_team": "Brighton & Hove Albion",
       "confidence": 85,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 0,
+      "away_score": 4
     },
     {
       "id": "2026-12-26_Premier League_Town_vs_Brentford",
@@ -30566,9 +30566,9 @@
       "pick_label": "BRE ML",
       "pick_team": "Brentford",
       "confidence": 76,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "push",
+      "home_score": 0,
+      "away_score": 0
     },
     {
       "id": "2026-12-26_Premier League_City_vs_Liverpool",
@@ -30631,9 +30631,9 @@
       "pick_label": "EVE ML",
       "pick_team": "Everton",
       "confidence": 58,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "lost",
+      "home_score": 0,
+      "away_score": 2
     },
     {
       "id": "2026-12-26_Premier League_Hotspur_vs_Bournemouth",
@@ -30647,18 +30647,18 @@
       "pick_label": "BOU ML",
       "pick_team": "AFC Bournemouth",
       "confidence": 58,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "lost",
+      "home_score": 1,
+      "away_score": 0
     }
   ],
   "stats": {
-    "total": 1645,
-    "wins": 923,
-    "losses": 722,
-    "pending": 12,
+    "total": 1648,
+    "wins": 924,
+    "losses": 724,
+    "pending": 8,
     "win_pct": 56.1,
-    "current_streak": "L1",
+    "current_streak": "W1",
     "by_sport": {
       "basketball": {
         "w": 137,
@@ -30673,8 +30673,8 @@
         "l": 145
       },
       "futbol": {
-        "w": 368,
-        "l": 214
+        "w": 369,
+        "l": 216
       }
     }
   }
