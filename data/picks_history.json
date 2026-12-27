@@ -30454,9 +30454,9 @@
       "pick_label": "MEM 8.5",
       "pick_team": "Memphis Grizzlies",
       "confidence": 95,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 100,
+      "away_score": 122
     },
     {
       "id": "2026-12-26_NBA_Hawks_vs_Hornets",
@@ -30502,9 +30502,9 @@
       "pick_label": "CAR -1.5",
       "pick_team": "Carolina Hurricanes",
       "confidence": 75,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 8,
+      "away_score": 2
     },
     {
       "id": "2026-12-26_NHL_Canadiens_vs_Leafs",
@@ -30518,9 +30518,9 @@
       "pick_label": "MTL -1.5",
       "pick_team": "Montreal Canadiens",
       "confidence": 73,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "lost",
+      "home_score": 3,
+      "away_score": 2
     },
     {
       "id": "2026-12-26_NHL_Predators_vs_Wings",
@@ -30534,9 +30534,9 @@
       "pick_label": "NSH -1.5",
       "pick_team": "Nashville Predators",
       "confidence": 71,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 3,
+      "away_score": 1
     },
     {
       "id": "2026-12-26_Premier League_Fulham_vs_Albion",
@@ -30679,9 +30679,9 @@
       "pick_label": "DET 4.5",
       "pick_team": "Detroit Pistons",
       "confidence": 74,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 106,
+      "away_score": 115
     },
     {
       "id": "2026-12-27_NBA_Heat_vs_Hornets",
@@ -30829,15 +30829,15 @@
     }
   ],
   "stats": {
-    "total": 1652,
-    "wins": 926,
-    "losses": 726,
-    "pending": 14,
+    "total": 1657,
+    "wins": 930,
+    "losses": 727,
+    "pending": 9,
     "win_pct": 56.1,
-    "current_streak": "L2",
+    "current_streak": "W1",
     "by_sport": {
       "basketball": {
-        "w": 138,
+        "w": 140,
         "l": 104
       },
       "baseball": {
@@ -30845,8 +30845,8 @@
         "l": 261
       },
       "hockey": {
-        "w": 137,
-        "l": 145
+        "w": 139,
+        "l": 146
       },
       "futbol": {
         "w": 370,
