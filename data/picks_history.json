@@ -30836,18 +30836,18 @@
       "pick_label": "NFO ML",
       "pick_team": "Nottingham Forest",
       "confidence": 67,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "lost",
+      "home_score": 2,
+      "away_score": 0
     }
   ],
   "stats": {
-    "total": 1658,
+    "total": 1659,
     "wins": 931,
-    "losses": 727,
-    "pending": 8,
-    "win_pct": 56.2,
-    "current_streak": "W2",
+    "losses": 728,
+    "pending": 7,
+    "win_pct": 56.1,
+    "current_streak": "W1",
     "by_sport": {
       "basketball": {
         "w": 140,
@@ -30863,7 +30863,7 @@
       },
       "futbol": {
         "w": 371,
-        "l": 216
+        "l": 217
       }
     }
   }
