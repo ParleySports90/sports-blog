@@ -30456,7 +30456,8 @@
       "confidence": 95,
       "status": "won",
       "home_score": 100,
-      "away_score": 122
+      "away_score": 122,
+      "ig_posted": true
     },
     {
       "id": "2026-12-26_NBA_Hawks_vs_Hornets",
@@ -30472,7 +30473,8 @@
       "confidence": 90,
       "status": "lost",
       "home_score": 107,
-      "away_score": 111
+      "away_score": 111,
+      "ig_posted": true
     },
     {
       "id": "2026-12-26_NBA_Wizards_vs_Blazers",
@@ -30488,7 +30490,8 @@
       "confidence": 80,
       "status": "lost",
       "home_score": 123,
-      "away_score": 113
+      "away_score": 113,
+      "ig_posted": true
     },
     {
       "id": "2026-12-26_NHL_Hurricanes_vs_Penguins",
@@ -30504,7 +30507,8 @@
       "confidence": 75,
       "status": "won",
       "home_score": 8,
-      "away_score": 2
+      "away_score": 2,
+      "ig_posted": true
     },
     {
       "id": "2026-12-26_NHL_Canadiens_vs_Leafs",
@@ -30520,7 +30524,8 @@
       "confidence": 73,
       "status": "lost",
       "home_score": 3,
-      "away_score": 2
+      "away_score": 2,
+      "ig_posted": true
     },
     {
       "id": "2026-12-26_NHL_Predators_vs_Wings",
@@ -30536,7 +30541,8 @@
       "confidence": 71,
       "status": "won",
       "home_score": 3,
-      "away_score": 1
+      "away_score": 1,
+      "ig_posted": true
     },
     {
       "id": "2026-12-26_Premier League_Fulham_vs_Albion",
@@ -30552,7 +30558,8 @@
       "confidence": 85,
       "status": "won",
       "home_score": 0,
-      "away_score": 4
+      "away_score": 4,
+      "ig_posted": true
     },
     {
       "id": "2026-12-26_Premier League_Town_vs_Brentford",
@@ -30600,7 +30607,8 @@
       "confidence": 67,
       "status": "won",
       "home_score": 1,
-      "away_score": 2
+      "away_score": 2,
+      "ig_posted": true
     },
     {
       "id": "2026-12-26_Premier League_Villa_vs_United",
@@ -30633,7 +30641,8 @@
       "confidence": 58,
       "status": "lost",
       "home_score": 0,
-      "away_score": 2
+      "away_score": 2,
+      "ig_posted": true
     },
     {
       "id": "2026-12-26_Premier League_Hotspur_vs_Bournemouth",
@@ -30649,7 +30658,8 @@
       "confidence": 58,
       "status": "lost",
       "home_score": 1,
-      "away_score": 0
+      "away_score": 0,
+      "ig_posted": true
     },
     {
       "id": "2026-12-26_NBA_Jazz_vs_Pacers",
@@ -30665,7 +30675,8 @@
       "confidence": 79,
       "status": "won",
       "home_score": 114,
-      "away_score": 118
+      "away_score": 118,
+      "ig_posted": true
     },
     {
       "id": "2026-12-26_NBA_Bulls_vs_Pistons",
@@ -30681,7 +30692,8 @@
       "confidence": 74,
       "status": "won",
       "home_score": 106,
-      "away_score": 115
+      "away_score": 115,
+      "ig_posted": true
     },
     {
       "id": "2026-12-27_NBA_Heat_vs_Hornets",
@@ -30807,9 +30819,10 @@
       "pick_label": "CHE ML",
       "pick_team": "Chelsea",
       "confidence": 67,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 1,
+      "away_score": 3,
+      "ig_posted": true
     },
     {
       "id": "2026-12-27_Premier League_United_vs_Forest",
@@ -30829,12 +30842,12 @@
     }
   ],
   "stats": {
-    "total": 1657,
-    "wins": 930,
+    "total": 1658,
+    "wins": 931,
     "losses": 727,
-    "pending": 9,
-    "win_pct": 56.1,
-    "current_streak": "W1",
+    "pending": 8,
+    "win_pct": 56.2,
+    "current_streak": "W2",
     "by_sport": {
       "basketball": {
         "w": 140,
@@ -30849,7 +30862,7 @@
         "l": 146
       },
       "futbol": {
-        "w": 370,
+        "w": 371,
         "l": 216
       }
     }
