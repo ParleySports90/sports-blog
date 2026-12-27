@@ -30739,9 +30739,9 @@
       "pick_label": "HOU -14.5",
       "pick_team": "Houston Rockets",
       "confidence": 87,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "lost",
+      "home_score": 102,
+      "away_score": 119
     },
     {
       "id": "2026-12-27_NHL_Jackets_vs_Oilers",
@@ -30803,9 +30803,9 @@
       "pick_label": "ARS ML",
       "pick_team": "Arsenal",
       "confidence": 85,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "push",
+      "home_score": 1,
+      "away_score": 1
     },
     {
       "id": "2026-12-27_Premier League_City_vs_Chelsea",
@@ -30839,19 +30839,35 @@
       "status": "lost",
       "home_score": 2,
       "away_score": 0
+    },
+    {
+      "id": "2026-12-27_NBA_Magic_vs_Bucks",
+      "date": "2026-12-27",
+      "league": "NBA",
+      "sport": "basketball",
+      "home_team": "Orlando Magic",
+      "away_team": "Milwaukee Bucks",
+      "home_abbr": "ORL",
+      "away_abbr": "MIL",
+      "pick_label": "ORL ML",
+      "pick_team": "Orlando Magic",
+      "confidence": 87,
+      "status": "pending",
+      "home_score": null,
+      "away_score": null
     }
   ],
   "stats": {
-    "total": 1659,
+    "total": 1660,
     "wins": 931,
-    "losses": 728,
-    "pending": 7,
+    "losses": 729,
+    "pending": 6,
     "win_pct": 56.1,
-    "current_streak": "W1",
+    "current_streak": "L1",
     "by_sport": {
       "basketball": {
         "w": 140,
-        "l": 104
+        "l": 105
       },
       "baseball": {
         "w": 281,
