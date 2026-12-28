@@ -30709,7 +30709,8 @@
       "confidence": 94,
       "status": "lost",
       "home_score": 123,
-      "away_score": 129
+      "away_score": 129,
+      "ig_posted": true
     },
     {
       "id": "2026-12-27_NBA_Clippers_vs_76ers",
@@ -30725,7 +30726,8 @@
       "confidence": 89,
       "status": "won",
       "home_score": 117,
-      "away_score": 119
+      "away_score": 119,
+      "ig_posted": true
     },
     {
       "id": "2026-12-27_NBA_Rockets_vs_Thunder",
@@ -30741,7 +30743,8 @@
       "confidence": 87,
       "status": "lost",
       "home_score": 102,
-      "away_score": 119
+      "away_score": 119,
+      "ig_posted": true
     },
     {
       "id": "2026-12-27_NHL_Jackets_vs_Oilers",
@@ -30757,7 +30760,8 @@
       "confidence": 75,
       "status": "won",
       "home_score": 3,
-      "away_score": 4
+      "away_score": 4,
+      "ig_posted": true
     },
     {
       "id": "2026-12-27_NHL_Ducks_vs_Avalanche",
@@ -30773,7 +30777,8 @@
       "confidence": 70,
       "status": "won",
       "home_score": 4,
-      "away_score": 3
+      "away_score": 3,
+      "ig_posted": true
     },
     {
       "id": "2026-12-27_NHL_Devils_vs_Bruins",
@@ -30789,7 +30794,8 @@
       "confidence": 68,
       "status": "lost",
       "home_score": 1,
-      "away_score": 4
+      "away_score": 4,
+      "ig_posted": true
     },
     {
       "id": "2026-12-27_Premier League_Palace_vs_Arsenal",
@@ -30838,7 +30844,8 @@
       "confidence": 67,
       "status": "lost",
       "home_score": 2,
-      "away_score": 0
+      "away_score": 0,
+      "ig_posted": true
     },
     {
       "id": "2026-12-27_NBA_Magic_vs_Bucks",
@@ -30854,7 +30861,8 @@
       "confidence": 87,
       "status": "won",
       "home_score": 113,
-      "away_score": 92
+      "away_score": 92,
+      "ig_posted": true
     },
     {
       "id": "2026-12-28_NBA_Celtics_vs_Cavaliers",
