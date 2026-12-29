@@ -30876,9 +30876,9 @@
       "pick_label": "BOS ML",
       "pick_team": "Boston Celtics",
       "confidence": 95,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 134,
+      "away_score": 120
     },
     {
       "id": "2026-12-28_NBA_Raptors_vs_Pelicans",
@@ -30892,9 +30892,9 @@
       "pick_label": "TOR -5.5",
       "pick_team": "Toronto Raptors",
       "confidence": 73,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 108,
+      "away_score": 95
     },
     {
       "id": "2026-12-28_NBA_Nuggets_vs_Timberwolves",
@@ -31106,15 +31106,15 @@
     }
   ],
   "stats": {
-    "total": 1668,
-    "wins": 936,
+    "total": 1670,
+    "wins": 938,
     "losses": 732,
-    "pending": 13,
-    "win_pct": 56.1,
-    "current_streak": "W1",
+    "pending": 11,
+    "win_pct": 56.2,
+    "current_streak": "W3",
     "by_sport": {
       "basketball": {
-        "w": 142,
+        "w": 144,
         "l": 106
       },
       "baseball": {
