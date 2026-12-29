@@ -30908,9 +30908,9 @@
       "pick_label": "MIN ML",
       "pick_team": "Minnesota Timberwolves",
       "confidence": 73,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 101,
+      "away_score": 113
     },
     {
       "id": "2026-12-28_NHL_Canucks_vs_Kings",
@@ -30924,9 +30924,9 @@
       "pick_label": "LA 1.5",
       "pick_team": "Los Angeles Kings",
       "confidence": 75,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 2,
+      "away_score": 3
     },
     {
       "id": "2026-12-28_NHL_Hurricanes_vs_Lightning",
@@ -31106,15 +31106,15 @@
     }
   ],
   "stats": {
-    "total": 1670,
-    "wins": 938,
+    "total": 1672,
+    "wins": 940,
     "losses": 732,
-    "pending": 11,
+    "pending": 9,
     "win_pct": 56.2,
-    "current_streak": "W3",
+    "current_streak": "W5",
     "by_sport": {
       "basketball": {
-        "w": 144,
+        "w": 145,
         "l": 106
       },
       "baseball": {
@@ -31122,7 +31122,7 @@
         "l": 261
       },
       "hockey": {
-        "w": 142,
+        "w": 143,
         "l": 148
       },
       "futbol": {
