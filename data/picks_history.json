@@ -31010,9 +31010,9 @@
       "pick_label": "IND -6.5",
       "pick_team": "Indiana Pacers",
       "confidence": 94,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "lost",
+      "home_score": 120,
+      "away_score": 118
     },
     {
       "id": "2026-12-29_NHL_Penguins_vs_Hurricanes",
@@ -31026,9 +31026,9 @@
       "pick_label": "CAR 1.5",
       "pick_team": "Carolina Hurricanes",
       "confidence": 75,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 4,
+      "away_score": 7
     },
     {
       "id": "2026-12-29_NHL_Blackhawks_vs_Knights",
@@ -31320,23 +31320,23 @@
     }
   ],
   "stats": {
-    "total": 1673,
-    "wins": 941,
-    "losses": 732,
-    "pending": 19,
+    "total": 1675,
+    "wins": 942,
+    "losses": 733,
+    "pending": 17,
     "win_pct": 56.2,
-    "current_streak": "W6",
+    "current_streak": "L1",
     "by_sport": {
       "basketball": {
         "w": 145,
-        "l": 106
+        "l": 107
       },
       "baseball": {
         "w": 281,
         "l": 261
       },
       "hockey": {
-        "w": 143,
+        "w": 144,
         "l": 148
       },
       "futbol": {
