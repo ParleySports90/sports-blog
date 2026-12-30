@@ -31225,9 +31225,9 @@
       "pick_label": "ARS ML",
       "pick_team": "Arsenal",
       "confidence": 85,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 1,
+      "away_score": 2
     },
     {
       "id": "2026-12-30_Premier League_Town_vs_Chelsea",
@@ -31257,9 +31257,9 @@
       "pick_label": "BOU ML",
       "pick_team": "AFC Bournemouth",
       "confidence": 74,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 0,
+      "away_score": 2
     },
     {
       "id": "2026-12-30_Premier League_United_vs_Forest",
@@ -31273,9 +31273,9 @@
       "pick_label": "NEW ML",
       "pick_team": "Newcastle United",
       "confidence": 74,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "push",
+      "home_score": 2,
+      "away_score": 2
     },
     {
       "id": "2026-12-30_Premier League_City_vs_Brentford",
@@ -31289,9 +31289,9 @@
       "pick_label": "BRE ML",
       "pick_team": "Brentford",
       "confidence": 58,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 1,
+      "away_score": 3
     },
     {
       "id": "2026-12-30_Premier League_United_vs_Sunderland",
@@ -31305,9 +31305,9 @@
       "pick_label": "SUN ML",
       "pick_team": "Sunderland",
       "confidence": 58,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "lost",
+      "home_score": 2,
+      "away_score": 0
     },
     {
       "id": "2026-12-30_Premier League_Villa_vs_Liverpool",
@@ -31327,12 +31327,12 @@
     }
   ],
   "stats": {
-    "total": 1679,
-    "wins": 944,
-    "losses": 735,
-    "pending": 13,
-    "win_pct": 56.2,
-    "current_streak": "L1",
+    "total": 1683,
+    "wins": 947,
+    "losses": 736,
+    "pending": 8,
+    "win_pct": 56.3,
+    "current_streak": "W3",
     "by_sport": {
       "basketball": {
         "w": 146,
@@ -31347,8 +31347,8 @@
         "l": 149
       },
       "futbol": {
-        "w": 372,
-        "l": 217
+        "w": 375,
+        "l": 218
       }
     }
   }
