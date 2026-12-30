@@ -30980,7 +30980,8 @@
       "confidence": 95,
       "status": "lost",
       "home_score": 116,
-      "away_score": 104
+      "away_score": 104,
+      "ig_posted": true
     },
     {
       "id": "2026-12-29_NBA_Kings_vs_76ers",
@@ -30996,7 +30997,8 @@
       "confidence": 95,
       "status": "won",
       "home_score": 85,
-      "away_score": 128
+      "away_score": 128,
+      "ig_posted": true
     },
     {
       "id": "2026-12-29_NBA_Pacers_vs_Clippers",
@@ -31012,7 +31014,8 @@
       "confidence": 94,
       "status": "lost",
       "home_score": 120,
-      "away_score": 118
+      "away_score": 118,
+      "ig_posted": true
     },
     {
       "id": "2026-12-29_NHL_Penguins_vs_Hurricanes",
@@ -31028,7 +31031,8 @@
       "confidence": 75,
       "status": "won",
       "home_score": 4,
-      "away_score": 7
+      "away_score": 7,
+      "ig_posted": true
     },
     {
       "id": "2026-12-29_NHL_Blackhawks_vs_Knights",
@@ -31044,7 +31048,8 @@
       "confidence": 75,
       "status": "won",
       "home_score": 2,
-      "away_score": 5
+      "away_score": 5,
+      "ig_posted": true
     },
     {
       "id": "2026-12-29_NHL_Ducks_vs_Leafs",
@@ -31060,7 +31065,8 @@
       "confidence": 64,
       "status": "lost",
       "home_score": 2,
-      "away_score": 5
+      "away_score": 5,
+      "ig_posted": true
     },
     {
       "id": "2026-12-29_Premier League_Everton_vs_City",
@@ -31108,7 +31114,8 @@
       "confidence": 58,
       "status": "won",
       "home_score": 0,
-      "away_score": 5
+      "away_score": 5,
+      "ig_posted": true
     },
     {
       "id": "2026-12-30_NBA_Pistons_vs_Pelicans",
