@@ -30978,9 +30978,9 @@
       "pick_label": "OKC -12.5",
       "pick_team": "Oklahoma City Thunder",
       "confidence": 95,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "lost",
+      "home_score": 116,
+      "away_score": 104
     },
     {
       "id": "2026-12-29_NBA_Kings_vs_76ers",
@@ -30994,9 +30994,9 @@
       "pick_label": "PHI ML",
       "pick_team": "Philadelphia 76ers",
       "confidence": 95,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 85,
+      "away_score": 128
     },
     {
       "id": "2026-12-29_NBA_Pacers_vs_Clippers",
@@ -31042,9 +31042,9 @@
       "pick_label": "VGK 1.5",
       "pick_team": "Vegas Golden Knights",
       "confidence": 75,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 2,
+      "away_score": 5
     },
     {
       "id": "2026-12-29_NHL_Ducks_vs_Leafs",
@@ -31058,9 +31058,9 @@
       "pick_label": "ANA -1.5",
       "pick_team": "Anaheim Ducks",
       "confidence": 64,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "lost",
+      "home_score": 2,
+      "away_score": 5
     },
     {
       "id": "2026-12-29_Premier League_Everton_vs_City",
@@ -31320,24 +31320,24 @@
     }
   ],
   "stats": {
-    "total": 1675,
-    "wins": 942,
-    "losses": 733,
-    "pending": 17,
+    "total": 1679,
+    "wins": 944,
+    "losses": 735,
+    "pending": 13,
     "win_pct": 56.2,
     "current_streak": "L1",
     "by_sport": {
       "basketball": {
-        "w": 145,
-        "l": 107
+        "w": 146,
+        "l": 108
       },
       "baseball": {
         "w": 281,
         "l": 261
       },
       "hockey": {
-        "w": 144,
-        "l": 148
+        "w": 145,
+        "l": 149
       },
       "futbol": {
         "w": 372,
