@@ -31397,9 +31397,9 @@
       "pick_label": "OTT -1.5",
       "pick_team": "Ottawa Senators",
       "confidence": 75,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 6,
+      "away_score": 3
     },
     {
       "id": "2026-12-31_NHL_Wings_vs_Hurricanes",
@@ -31432,15 +31432,47 @@
       "status": "pending",
       "home_score": null,
       "away_score": null
+    },
+    {
+      "id": "2026-12-31_NHL_Mammoth_vs_Avalanche",
+      "date": "2026-12-31",
+      "league": "NHL",
+      "sport": "hockey",
+      "home_team": "Utah Mammoth",
+      "away_team": "Colorado Avalanche",
+      "home_abbr": "UTAH",
+      "away_abbr": "COL",
+      "pick_label": "COL 1.5",
+      "pick_team": "Colorado Avalanche",
+      "confidence": 61,
+      "status": "pending",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "id": "2026-12-31_NHL_Flames_vs_Jets",
+      "date": "2026-12-31",
+      "league": "NHL",
+      "sport": "hockey",
+      "home_team": "Calgary Flames",
+      "away_team": "Winnipeg Jets",
+      "home_abbr": "CGY",
+      "away_abbr": "WPG",
+      "pick_label": "WPG 1.5",
+      "pick_team": "Winnipeg Jets",
+      "confidence": 61,
+      "status": "pending",
+      "home_score": null,
+      "away_score": null
     }
   ],
   "stats": {
-    "total": 1691,
-    "wins": 953,
+    "total": 1692,
+    "wins": 954,
     "losses": 738,
-    "pending": 6,
+    "pending": 7,
     "win_pct": 56.4,
-    "current_streak": "W3",
+    "current_streak": "W4",
     "by_sport": {
       "basketball": {
         "w": 149,
@@ -31451,7 +31483,7 @@
         "l": 261
       },
       "hockey": {
-        "w": 146,
+        "w": 147,
         "l": 151
       },
       "futbol": {
