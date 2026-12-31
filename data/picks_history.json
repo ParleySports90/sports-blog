@@ -31241,9 +31241,9 @@
       "pick_label": "CHE ML",
       "pick_team": "Chelsea",
       "confidence": 85,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 0,
+      "away_score": 4
     },
     {
       "id": "2026-12-30_Premier League_Palace_vs_Bournemouth",
@@ -31321,18 +31321,114 @@
       "pick_label": "LIV ML",
       "pick_team": "Liverpool",
       "confidence": 58,
+      "status": "won",
+      "home_score": 2,
+      "away_score": 5
+    },
+    {
+      "id": "2026-12-31_NBA_Hawks_vs_Bucks",
+      "date": "2026-12-31",
+      "league": "NBA",
+      "sport": "basketball",
+      "home_team": "Atlanta Hawks",
+      "away_team": "Milwaukee Bucks",
+      "home_abbr": "ATL",
+      "away_abbr": "MIL",
+      "pick_label": "ATL -9.5",
+      "pick_team": "Atlanta Hawks",
+      "confidence": 95,
+      "status": "pending",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "id": "2026-12-31_NBA_Cavaliers_vs_Clippers",
+      "date": "2026-12-31",
+      "league": "NBA",
+      "sport": "basketball",
+      "home_team": "Cleveland Cavaliers",
+      "away_team": "LA Clippers",
+      "home_abbr": "CLE",
+      "away_abbr": "LAC",
+      "pick_label": "CLE -11.5",
+      "pick_team": "Cleveland Cavaliers",
+      "confidence": 95,
+      "status": "pending",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "id": "2026-12-31_NBA_Pelicans_vs_Lakers",
+      "date": "2026-12-31",
+      "league": "NBA",
+      "sport": "basketball",
+      "home_team": "New Orleans Pelicans",
+      "away_team": "Los Angeles Lakers",
+      "home_abbr": "NO",
+      "away_abbr": "LAL",
+      "pick_label": "LAL ML",
+      "pick_team": "Los Angeles Lakers",
+      "confidence": 95,
+      "status": "pending",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "id": "2026-12-31_NHL_Senators_vs_Penguins",
+      "date": "2026-12-31",
+      "league": "NHL",
+      "sport": "hockey",
+      "home_team": "Ottawa Senators",
+      "away_team": "Pittsburgh Penguins",
+      "home_abbr": "OTT",
+      "away_abbr": "PIT",
+      "pick_label": "OTT -1.5",
+      "pick_team": "Ottawa Senators",
+      "confidence": 75,
+      "status": "pending",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "id": "2026-12-31_NHL_Wings_vs_Hurricanes",
+      "date": "2026-12-31",
+      "league": "NHL",
+      "sport": "hockey",
+      "home_team": "Detroit Red Wings",
+      "away_team": "Carolina Hurricanes",
+      "home_abbr": "DET",
+      "away_abbr": "CAR",
+      "pick_label": "CAR 1.5",
+      "pick_team": "Carolina Hurricanes",
+      "confidence": 75,
+      "status": "pending",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "id": "2026-12-31_NHL_Knights_vs_Blues",
+      "date": "2026-12-31",
+      "league": "NHL",
+      "sport": "hockey",
+      "home_team": "Vegas Golden Knights",
+      "away_team": "St. Louis Blues",
+      "home_abbr": "VGK",
+      "away_abbr": "STL",
+      "pick_label": "VGK -1.5",
+      "pick_team": "Vegas Golden Knights",
+      "confidence": 63,
       "status": "pending",
       "home_score": null,
       "away_score": null
     }
   ],
   "stats": {
-    "total": 1683,
-    "wins": 947,
+    "total": 1685,
+    "wins": 949,
     "losses": 736,
-    "pending": 8,
+    "pending": 12,
     "win_pct": 56.3,
-    "current_streak": "W3",
+    "current_streak": "W4",
     "by_sport": {
       "basketball": {
         "w": 146,
@@ -31347,7 +31443,7 @@
         "l": 149
       },
       "futbol": {
-        "w": 375,
+        "w": 377,
         "l": 218
       }
     }
