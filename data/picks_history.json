@@ -31129,9 +31129,9 @@
       "pick_label": "DET -9.5",
       "pick_team": "Detroit Pistons",
       "confidence": 88,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 115,
+      "away_score": 97
     },
     {
       "id": "2026-12-30_NBA_Jazz_vs_Knicks",
@@ -31423,15 +31423,15 @@
     }
   ],
   "stats": {
-    "total": 1685,
-    "wins": 949,
+    "total": 1686,
+    "wins": 950,
     "losses": 736,
-    "pending": 12,
+    "pending": 11,
     "win_pct": 56.3,
-    "current_streak": "W4",
+    "current_streak": "W5",
     "by_sport": {
       "basketball": {
-        "w": 146,
+        "w": 147,
         "l": 108
       },
       "baseball": {
