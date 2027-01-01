@@ -31565,9 +31565,9 @@
       "pick_label": "BOS +1.5",
       "pick_team": "Boston Bruins",
       "confidence": 67,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 3,
+      "away_score": 2
     },
     {
       "id": "2027-01-01_Premier League_United_vs_Everton",
@@ -31584,15 +31584,31 @@
       "status": "won",
       "home_score": 3,
       "away_score": 1
+    },
+    {
+      "id": "2027-01-01_NHL_Sharks_vs_Flyers",
+      "date": "2027-01-01",
+      "league": "NHL",
+      "sport": "hockey",
+      "home_team": "San Jose Sharks",
+      "away_team": "Philadelphia Flyers",
+      "home_abbr": "SJ",
+      "away_abbr": "PHI",
+      "pick_label": "SJ -1.5",
+      "pick_team": "San Jose Sharks",
+      "confidence": 60,
+      "status": "pending",
+      "home_score": null,
+      "away_score": null
     }
   ],
   "stats": {
-    "total": 1700,
-    "wins": 960,
+    "total": 1701,
+    "wins": 961,
     "losses": 740,
     "pending": 6,
     "win_pct": 56.5,
-    "current_streak": "W6",
+    "current_streak": "W7",
     "by_sport": {
       "basketball": {
         "w": 152,
@@ -31603,7 +31619,7 @@
         "l": 261
       },
       "hockey": {
-        "w": 149,
+        "w": 150,
         "l": 153
       },
       "futbol": {
