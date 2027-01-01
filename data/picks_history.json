@@ -31381,9 +31381,9 @@
       "pick_label": "LAL ML",
       "pick_team": "Los Angeles Lakers",
       "confidence": 95,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 111,
+      "away_score": 116
     },
     {
       "id": "2026-12-31_NHL_Senators_vs_Penguins",
@@ -31461,9 +31461,9 @@
       "pick_label": "WPG 1.5",
       "pick_team": "Winnipeg Jets",
       "confidence": 61,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "lost",
+      "home_score": 5,
+      "away_score": 2
     },
     {
       "id": "2027-01-01_NBA_Wizards_vs_Spurs",
@@ -31579,15 +31579,15 @@
     }
   ],
   "stats": {
-    "total": 1697,
-    "wins": 958,
-    "losses": 739,
-    "pending": 9,
-    "win_pct": 56.5,
-    "current_streak": "W4",
+    "total": 1699,
+    "wins": 959,
+    "losses": 740,
+    "pending": 7,
+    "win_pct": 56.4,
+    "current_streak": "W5",
     "by_sport": {
       "basketball": {
-        "w": 151,
+        "w": 152,
         "l": 108
       },
       "baseball": {
@@ -31596,7 +31596,7 @@
       },
       "hockey": {
         "w": 149,
-        "l": 152
+        "l": 153
       },
       "futbol": {
         "w": 377,
