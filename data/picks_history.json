@@ -31445,9 +31445,9 @@
       "pick_label": "COL 1.5",
       "pick_team": "Colorado Avalanche",
       "confidence": 61,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 2,
+      "away_score": 1
     },
     {
       "id": "2026-12-31_NHL_Flames_vs_Jets",
@@ -31579,11 +31579,11 @@
     }
   ],
   "stats": {
-    "total": 1696,
-    "wins": 957,
+    "total": 1697,
+    "wins": 958,
     "losses": 739,
-    "pending": 10,
-    "win_pct": 56.4,
+    "pending": 9,
+    "win_pct": 56.5,
     "current_streak": "W4",
     "by_sport": {
       "basketball": {
@@ -31595,7 +31595,7 @@
         "l": 261
       },
       "hockey": {
-        "w": 148,
+        "w": 149,
         "l": 152
       },
       "futbol": {
