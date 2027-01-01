@@ -31351,7 +31351,8 @@
       "confidence": 95,
       "status": "won",
       "home_score": 128,
-      "away_score": 111
+      "away_score": 111,
+      "ig_posted": true
     },
     {
       "id": "2026-12-31_NBA_Cavaliers_vs_Clippers",
@@ -31367,7 +31368,8 @@
       "confidence": 95,
       "status": "won",
       "home_score": 135,
-      "away_score": 123
+      "away_score": 123,
+      "ig_posted": true
     },
     {
       "id": "2026-12-31_NBA_Pelicans_vs_Lakers",
@@ -31383,7 +31385,8 @@
       "confidence": 95,
       "status": "won",
       "home_score": 111,
-      "away_score": 116
+      "away_score": 116,
+      "ig_posted": true
     },
     {
       "id": "2026-12-31_NHL_Senators_vs_Penguins",
@@ -31399,7 +31402,8 @@
       "confidence": 75,
       "status": "won",
       "home_score": 6,
-      "away_score": 3
+      "away_score": 3,
+      "ig_posted": true
     },
     {
       "id": "2026-12-31_NHL_Wings_vs_Hurricanes",
@@ -31415,7 +31419,8 @@
       "confidence": 75,
       "status": "won",
       "home_score": 3,
-      "away_score": 5
+      "away_score": 5,
+      "ig_posted": true
     },
     {
       "id": "2026-12-31_NHL_Knights_vs_Blues",
@@ -31431,7 +31436,8 @@
       "confidence": 63,
       "status": "lost",
       "home_score": 2,
-      "away_score": 4
+      "away_score": 4,
+      "ig_posted": true
     },
     {
       "id": "2026-12-31_NHL_Mammoth_vs_Avalanche",
@@ -31447,7 +31453,8 @@
       "confidence": 61,
       "status": "won",
       "home_score": 2,
-      "away_score": 1
+      "away_score": 1,
+      "ig_posted": true
     },
     {
       "id": "2026-12-31_NHL_Flames_vs_Jets",
@@ -31463,7 +31470,8 @@
       "confidence": 61,
       "status": "lost",
       "home_score": 5,
-      "away_score": 2
+      "away_score": 2,
+      "ig_posted": true
     },
     {
       "id": "2027-01-01_NBA_Wizards_vs_Spurs",
