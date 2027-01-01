@@ -31349,9 +31349,9 @@
       "pick_label": "ATL -9.5",
       "pick_team": "Atlanta Hawks",
       "confidence": 95,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 128,
+      "away_score": 111
     },
     {
       "id": "2026-12-31_NBA_Cavaliers_vs_Clippers",
@@ -31365,9 +31365,9 @@
       "pick_label": "CLE -11.5",
       "pick_team": "Cleveland Cavaliers",
       "confidence": 95,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 135,
+      "away_score": 123
     },
     {
       "id": "2026-12-31_NBA_Pelicans_vs_Lakers",
@@ -31413,9 +31413,9 @@
       "pick_label": "CAR 1.5",
       "pick_team": "Carolina Hurricanes",
       "confidence": 75,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 3,
+      "away_score": 5
     },
     {
       "id": "2026-12-31_NHL_Knights_vs_Blues",
@@ -31429,9 +31429,9 @@
       "pick_label": "VGK -1.5",
       "pick_team": "Vegas Golden Knights",
       "confidence": 63,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "lost",
+      "home_score": 2,
+      "away_score": 4
     },
     {
       "id": "2026-12-31_NHL_Mammoth_vs_Avalanche",
@@ -31464,18 +31464,130 @@
       "status": "pending",
       "home_score": null,
       "away_score": null
+    },
+    {
+      "id": "2027-01-01_NBA_Wizards_vs_Spurs",
+      "date": "2027-01-01",
+      "league": "NBA",
+      "sport": "basketball",
+      "home_team": "Washington Wizards",
+      "away_team": "San Antonio Spurs",
+      "home_abbr": "WSH",
+      "away_abbr": "SA",
+      "pick_label": "SA ML",
+      "pick_team": "San Antonio Spurs",
+      "confidence": 95,
+      "status": "pending",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "id": "2027-01-01_NBA_Bucks_vs_76ers",
+      "date": "2027-01-01",
+      "league": "NBA",
+      "sport": "basketball",
+      "home_team": "Milwaukee Bucks",
+      "away_team": "Philadelphia 76ers",
+      "home_abbr": "MIL",
+      "away_abbr": "PHI",
+      "pick_label": "PHI ML",
+      "pick_team": "Philadelphia 76ers",
+      "confidence": 95,
+      "status": "pending",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "id": "2027-01-01_NBA_Jazz_vs_Celtics",
+      "date": "2027-01-01",
+      "league": "NBA",
+      "sport": "basketball",
+      "home_team": "Utah Jazz",
+      "away_team": "Boston Celtics",
+      "home_abbr": "UTAH",
+      "away_abbr": "BOS",
+      "pick_label": "BOS +6.5",
+      "pick_team": "Boston Celtics",
+      "confidence": 95,
+      "status": "pending",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "id": "2027-01-01_NHL_Penguins_vs_Wild",
+      "date": "2027-01-01",
+      "league": "NHL",
+      "sport": "hockey",
+      "home_team": "Pittsburgh Penguins",
+      "away_team": "Minnesota Wild",
+      "home_abbr": "PIT",
+      "away_abbr": "MIN",
+      "pick_label": "MIN +1.5",
+      "pick_team": "Minnesota Wild",
+      "confidence": 77,
+      "status": "pending",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "id": "2027-01-01_NHL_Ducks_vs_Devils",
+      "date": "2027-01-01",
+      "league": "NHL",
+      "sport": "hockey",
+      "home_team": "Anaheim Ducks",
+      "away_team": "New Jersey Devils",
+      "home_abbr": "ANA",
+      "away_abbr": "NJ",
+      "pick_label": "NJ +1.5",
+      "pick_team": "New Jersey Devils",
+      "confidence": 68,
+      "status": "pending",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "id": "2027-01-01_NHL_Blackhawks_vs_Bruins",
+      "date": "2027-01-01",
+      "league": "NHL",
+      "sport": "hockey",
+      "home_team": "Chicago Blackhawks",
+      "away_team": "Boston Bruins",
+      "home_abbr": "CHI",
+      "away_abbr": "BOS",
+      "pick_label": "BOS +1.5",
+      "pick_team": "Boston Bruins",
+      "confidence": 67,
+      "status": "pending",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "id": "2027-01-01_Premier League_United_vs_Everton",
+      "date": "2027-01-01",
+      "league": "Premier League",
+      "sport": "futbol",
+      "home_team": "Leeds United",
+      "away_team": "Everton",
+      "home_abbr": "LEE",
+      "away_abbr": "EVE",
+      "pick_label": "LEE ML",
+      "pick_team": "Leeds United",
+      "confidence": 81,
+      "status": "pending",
+      "home_score": null,
+      "away_score": null
     }
   ],
   "stats": {
-    "total": 1692,
-    "wins": 954,
-    "losses": 738,
-    "pending": 7,
+    "total": 1696,
+    "wins": 957,
+    "losses": 739,
+    "pending": 10,
     "win_pct": 56.4,
     "current_streak": "W4",
     "by_sport": {
       "basketball": {
-        "w": 149,
+        "w": 151,
         "l": 108
       },
       "baseball": {
@@ -31483,8 +31595,8 @@
         "l": 261
       },
       "hockey": {
-        "w": 147,
-        "l": 151
+        "w": 148,
+        "l": 152
       },
       "futbol": {
         "w": 377,
