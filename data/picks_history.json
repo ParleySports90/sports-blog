@@ -31581,18 +31581,18 @@
       "pick_label": "LEE ML",
       "pick_team": "Leeds United",
       "confidence": 81,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 3,
+      "away_score": 1
     }
   ],
   "stats": {
-    "total": 1699,
-    "wins": 959,
+    "total": 1700,
+    "wins": 960,
     "losses": 740,
-    "pending": 7,
-    "win_pct": 56.4,
-    "current_streak": "W5",
+    "pending": 6,
+    "win_pct": 56.5,
+    "current_streak": "W6",
     "by_sport": {
       "basketball": {
         "w": 152,
@@ -31607,7 +31607,7 @@
         "l": 153
       },
       "futbol": {
-        "w": 377,
+        "w": 378,
         "l": 218
       }
     }
