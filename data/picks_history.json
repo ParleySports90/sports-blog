@@ -31767,9 +31767,9 @@
       "pick_label": "ARS ML",
       "pick_team": "Arsenal",
       "confidence": 85,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 2,
+      "away_score": 0
     },
     {
       "id": "2027-01-02_Serie A_Fiorentina_vs_Lazio",
@@ -31816,9 +31816,9 @@
       "pick_label": "BRE ML",
       "pick_team": "Brentford",
       "confidence": 81,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "push",
+      "home_score": 4,
+      "away_score": 4
     },
     {
       "id": "2027-01-02_Premier League_Liverpool_vs_City",
@@ -31832,9 +31832,9 @@
       "pick_label": "LIV ML",
       "pick_team": "Liverpool",
       "confidence": 81,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 2,
+      "away_score": 1
     },
     {
       "id": "2027-01-02_Ligue 1_Brest_vs_Marseille",
@@ -31848,9 +31848,9 @@
       "pick_label": "OLM ML",
       "pick_team": "Marseille",
       "confidence": 80,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "lost",
+      "home_score": 2,
+      "away_score": 1
     },
     {
       "id": "2027-01-02_Ligue 1_Lorient_vs_Auxerre",
@@ -31928,9 +31928,9 @@
       "pick_label": "ROMA ML",
       "pick_team": "AS Roma",
       "confidence": 67,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 2,
+      "away_score": 1
     },
     {
       "id": "2027-01-02_La Liga_Levante_vs_Valencia",
@@ -31944,9 +31944,9 @@
       "pick_label": "VAL ML",
       "pick_team": "Valencia",
       "confidence": 66,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "push",
+      "home_score": 0,
+      "away_score": 0
     },
     {
       "id": "2027-01-02_Premier League_Forest_vs_Fulham",
@@ -31960,18 +31960,34 @@
       "pick_label": "NFO ML",
       "pick_team": "Nottingham Forest",
       "confidence": 65,
+      "status": "won",
+      "home_score": 1,
+      "away_score": 0
+    },
+    {
+      "id": "2027-01-02_Ligue 1_Toulouse_vs_Angers",
+      "date": "2027-01-02",
+      "league": "Ligue 1",
+      "sport": "futbol",
+      "home_team": "Toulouse",
+      "away_team": "Angers",
+      "home_abbr": "TOU",
+      "away_abbr": "ANG",
+      "pick_label": "TOU ML",
+      "pick_team": "Toulouse",
+      "confidence": 60,
       "status": "pending",
       "home_score": null,
       "away_score": null
     }
   ],
   "stats": {
-    "total": 1710,
-    "wins": 967,
-    "losses": 743,
-    "pending": 19,
-    "win_pct": 56.5,
-    "current_streak": "W2",
+    "total": 1715,
+    "wins": 971,
+    "losses": 744,
+    "pending": 13,
+    "win_pct": 56.6,
+    "current_streak": "W3",
     "by_sport": {
       "basketball": {
         "w": 155,
@@ -31986,8 +32002,8 @@
         "l": 155
       },
       "futbol": {
-        "w": 380,
-        "l": 219
+        "w": 384,
+        "l": 220
       }
     }
   }
