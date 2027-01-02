@@ -31487,7 +31487,8 @@
       "confidence": 95,
       "status": "won",
       "home_score": 101,
-      "away_score": 120
+      "away_score": 120,
+      "ig_posted": true
     },
     {
       "id": "2027-01-01_NBA_Bucks_vs_76ers",
@@ -31503,7 +31504,8 @@
       "confidence": 95,
       "status": "won",
       "home_score": 101,
-      "away_score": 113
+      "away_score": 113,
+      "ig_posted": true
     },
     {
       "id": "2027-01-01_NBA_Jazz_vs_Celtics",
@@ -31519,7 +31521,8 @@
       "confidence": 95,
       "status": "won",
       "home_score": 107,
-      "away_score": 121
+      "away_score": 121,
+      "ig_posted": true
     },
     {
       "id": "2027-01-01_NHL_Penguins_vs_Wild",
@@ -31535,7 +31538,8 @@
       "confidence": 77,
       "status": "won",
       "home_score": 2,
-      "away_score": 5
+      "away_score": 5,
+      "ig_posted": true
     },
     {
       "id": "2027-01-01_NHL_Ducks_vs_Devils",
@@ -31551,7 +31555,8 @@
       "confidence": 68,
       "status": "lost",
       "home_score": 3,
-      "away_score": 1
+      "away_score": 1,
+      "ig_posted": true
     },
     {
       "id": "2027-01-01_NHL_Blackhawks_vs_Bruins",
@@ -31567,7 +31572,8 @@
       "confidence": 67,
       "status": "won",
       "home_score": 3,
-      "away_score": 2
+      "away_score": 2,
+      "ig_posted": true
     },
     {
       "id": "2027-01-01_Premier League_United_vs_Everton",
@@ -31583,7 +31589,8 @@
       "confidence": 81,
       "status": "won",
       "home_score": 3,
-      "away_score": 1
+      "away_score": 1,
+      "ig_posted": true
     },
     {
       "id": "2027-01-01_NHL_Sharks_vs_Flyers",
@@ -31599,7 +31606,8 @@
       "confidence": 60,
       "status": "lost",
       "home_score": 1,
-      "away_score": 2
+      "away_score": 2,
+      "ig_posted": true
     },
     {
       "id": "2027-01-02_NBA_Pelicans_vs_Heat",
@@ -31709,9 +31717,10 @@
       "pick_label": "ATM ML",
       "pick_team": "Atlético Madrid",
       "confidence": 85,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 1,
+      "away_score": 2,
+      "ig_posted": true
     },
     {
       "id": "2027-01-02_La Liga_Espanyol_vs_Barcelona",
@@ -31741,9 +31750,10 @@
       "pick_label": "BHA ML",
       "pick_team": "Brighton & Hove Albion",
       "confidence": 85,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 4,
+      "away_score": 2,
+      "ig_posted": true
     },
     {
       "id": "2027-01-02_Premier League_Arsenal_vs_Town",
@@ -31773,9 +31783,10 @@
       "pick_label": "LAZ ML",
       "pick_team": "Lazio",
       "confidence": 85,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "lost",
+      "home_score": 5,
+      "away_score": 2,
+      "ig_posted": true
     },
     {
       "id": "2027-01-02_Serie A_Monza_vs_Milan",
@@ -31904,15 +31915,63 @@
       "status": "pending",
       "home_score": null,
       "away_score": null
+    },
+    {
+      "id": "2027-01-02_Serie A_Roma_vs_Frosinone",
+      "date": "2027-01-02",
+      "league": "Serie A",
+      "sport": "futbol",
+      "home_team": "AS Roma",
+      "away_team": "Frosinone",
+      "home_abbr": "ROMA",
+      "away_abbr": "FRO",
+      "pick_label": "ROMA ML",
+      "pick_team": "AS Roma",
+      "confidence": 67,
+      "status": "pending",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "id": "2027-01-02_La Liga_Levante_vs_Valencia",
+      "date": "2027-01-02",
+      "league": "La Liga",
+      "sport": "futbol",
+      "home_team": "Levante",
+      "away_team": "Valencia",
+      "home_abbr": "LEV",
+      "away_abbr": "VAL",
+      "pick_label": "VAL ML",
+      "pick_team": "Valencia",
+      "confidence": 66,
+      "status": "pending",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "id": "2027-01-02_Premier League_Forest_vs_Fulham",
+      "date": "2027-01-02",
+      "league": "Premier League",
+      "sport": "futbol",
+      "home_team": "Nottingham Forest",
+      "away_team": "Fulham",
+      "home_abbr": "NFO",
+      "away_abbr": "FUL",
+      "pick_label": "NFO ML",
+      "pick_team": "Nottingham Forest",
+      "confidence": 65,
+      "status": "pending",
+      "home_score": null,
+      "away_score": null
     }
   ],
   "stats": {
-    "total": 1707,
-    "wins": 965,
-    "losses": 742,
+    "total": 1710,
+    "wins": 967,
+    "losses": 743,
     "pending": 19,
     "win_pct": 56.5,
-    "current_streak": "W4",
+    "current_streak": "W2",
     "by_sport": {
       "basketball": {
         "w": 155,
@@ -31927,8 +31986,8 @@
         "l": 155
       },
       "futbol": {
-        "w": 378,
-        "l": 218
+        "w": 380,
+        "l": 219
       }
     }
   }
