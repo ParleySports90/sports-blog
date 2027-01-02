@@ -31533,9 +31533,9 @@
       "pick_label": "MIN +1.5",
       "pick_team": "Minnesota Wild",
       "confidence": 77,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 2,
+      "away_score": 5
     },
     {
       "id": "2027-01-01_NHL_Ducks_vs_Devils",
@@ -31907,12 +31907,12 @@
     }
   ],
   "stats": {
-    "total": 1704,
-    "wins": 962,
+    "total": 1705,
+    "wins": 963,
     "losses": 742,
-    "pending": 22,
+    "pending": 21,
     "win_pct": 56.5,
-    "current_streak": "W1",
+    "current_streak": "W2",
     "by_sport": {
       "basketball": {
         "w": 153,
@@ -31923,7 +31923,7 @@
         "l": 261
       },
       "hockey": {
-        "w": 150,
+        "w": 151,
         "l": 155
       },
       "futbol": {
