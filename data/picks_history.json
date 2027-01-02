@@ -31501,9 +31501,9 @@
       "pick_label": "PHI ML",
       "pick_team": "Philadelphia 76ers",
       "confidence": 95,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 101,
+      "away_score": 113
     },
     {
       "id": "2027-01-01_NBA_Jazz_vs_Celtics",
@@ -31517,9 +31517,9 @@
       "pick_label": "BOS +6.5",
       "pick_team": "Boston Celtics",
       "confidence": 95,
-      "status": "pending",
-      "home_score": null,
-      "away_score": null
+      "status": "won",
+      "home_score": 107,
+      "away_score": 121
     },
     {
       "id": "2027-01-01_NHL_Penguins_vs_Wild",
@@ -31907,15 +31907,15 @@
     }
   ],
   "stats": {
-    "total": 1705,
-    "wins": 963,
+    "total": 1707,
+    "wins": 965,
     "losses": 742,
-    "pending": 21,
+    "pending": 19,
     "win_pct": 56.5,
-    "current_streak": "W2",
+    "current_streak": "W4",
     "by_sport": {
       "basketball": {
-        "w": 153,
+        "w": 155,
         "l": 108
       },
       "baseball": {
